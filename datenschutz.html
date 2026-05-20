@@ -1,0 +1,546 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datenschutz | Frontida Pflegedienst</title>
+    <meta name="description" content="Datenschutzerklärung des Frontida Pflegedienstes in Backnang – Informationen zur Erhebung und Verarbeitung personenbezogener Daten.">
+    <meta property="og:title" content="Datenschutz | Frontida Pflegedienst">
+    <meta property="og:description" content="Datenschutzerklärung des Frontida Pflegedienstes in Backnang – Informationen zur Erhebung und Verarbeitung personenbezogener Daten.">
+    <meta property="og:url" content="https://www.frontida-pflegedienst.de/datenschutz.html">
+    <meta property="og:type" content="website">
+    <style>
+        /* =========================================
+           1. GRUNDLAGEN & VARIABLEN
+           ========================================= */
+        @font-face {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 400; 
+            src: url('fonts/Open-Sans.woff2') format('woff2');
+        }
+
+        :root {
+            --blue:         #2564AE;
+            --blue-mid:     #3F6EA0;
+            --blue-light:   #6096C4;
+            --blue-bg:      #EDF4FB;
+            --orange:       #F47522;
+            --orange-dark:  #C4601A;
+            --orange-light: #F5A05A;
+            --gray-bg:      #F5F7FA;
+            --gray-light:   #EDF0F4;
+            --border:       #DDE2E9;
+            --white:        #FFFFFF;
+            --shadow:       0 2px 16px rgba(0,0,0,0.08);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        
+        body { font-family: 'Open Sans', sans-serif; color: #4E5151; background-color: #FFFFFF; font-size: 15px; line-height: 1.6; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Open Sans', sans-serif; }
+
+  /* TOP BAR */
+  .topbar { background:var(--blue); color:rgba(255,255,255,0.85); font-size:0.8rem; padding:0.45rem 5%; display:flex; justify-content:space-between; align-items:center; }
+  .topbar a { color:#ffffff; text-decoration:none; font-weight:600; }
+  .topbar a:hover { color:white; }
+
+  /* NAV */
+  header { position:sticky; top:0; z-index:200; background:var(--white); box-shadow:0 2px 12px rgba(0,0,0,0.08); }
+  nav { display:flex; align-items:center; justify-content:space-between; padding:0 5%; height:100px; }
+  .nav-logo { display:flex; align-items:center; text-decoration:none; }
+  .nav-logo img { height:130px; display:block; }
+  .nav-logo-text { font-size:1.15rem; font-weight:600; color:var(--blue); line-height:1.2; }
+  .nav-logo-text span { color:var(--orange); display:block; font-size:0.75rem; font-weight:400; letter-spacing:0.05em; }
+  .nav-links { display:flex; list-style:none; gap:0; height:100px; align-items:center; }
+  .nav-links a { display:flex; align-items:center; height:90px; padding:0 1rem; text-decoration:none; color:var(--text, #2A2A2A); font-size:0.84rem; font-weight:600; transition:color 0.2s; white-space:nowrap; border-bottom:3px solid transparent; }
+  .nav-links a:hover { color:var(--blue); border-bottom-color:var(--blue); }
+  .nav-links a.active { color: #2564AE; border-bottom-color: #2564AE; }
+  .nav-cta { background:var(--blue); border-radius:6px; margin-left:0.5rem; }
+  .nav-links a.nav-cta { color:white; transition:background 0.2s; }
+  .nav-orange { background:var(--orange); border-radius:6px; margin-left:0.3rem; }
+  .nav-links a.nav-orange { color:white; }
+
+  /* === BURGER MENU === */
+  .burger {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.7rem;
+    cursor: pointer;
+    color: var(--blue, #2D4F7A);
+    padding: 0.3rem 0.5rem;
+    line-height: 1;
+    z-index: 1100;
+  }
+  .nav-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+    z-index: 999;
+    opacity: 0;
+    animation: navOverlayIn 0.25s ease forwards;
+  }
+  body.menu-open header { z-index: 1500; }
+  @keyframes navOverlayIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+  @keyframes navCardIn {
+    from { opacity: 0; transform: translate(-50%, -50%) scale(0.94); }
+    to   { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  }
+
+  @media (max-width: 1300px) {
+    .burger { display: block; }
+    .nav-links {
+      display: none;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 90%;
+      max-width: 420px;
+      max-height: 85vh;
+      overflow-y: auto;
+      background: var(--white, #FFFFFF);
+      border-radius: 18px;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.28);
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: flex-start;
+      gap: 0.4rem;
+      height: auto;
+      padding: 1.2rem;
+      z-index: 1000;
+    }
+    .nav-links.open {
+      display: flex;
+      animation: navCardIn 0.28s ease forwards;
+    }
+    .nav-links li { width: 100%; text-align: center; list-style: none; }
+    .nav-links a {
+      display: block;
+      height: auto;
+      padding: 0.85rem 1.1rem;
+      font-size: 1rem;
+      font-weight: 600;
+      background: var(--gray-bg, #F5F7FA);
+      color: var(--text, #2A2A2A);
+      border-radius: 10px;
+      border-bottom: none;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: var(--blue-bg, #EDF4FB);
+      color: var(--blue, #2564AE);
+    }
+    .nav-links a.nav-cta {
+      background: var(--blue, #2564AE);
+      color: #fff;
+    }
+    .nav-links a.nav-cta:hover {
+      background: var(--blue-mid, #3F6EA0);
+      color: #fff;
+    }
+    .nav-links a.nav-orange {
+      background: var(--orange, #F47522);
+      color: #fff;
+    }
+    .nav-links a.nav-orange:hover {
+      background: var(--orange-dark, #C4601A);
+      color: #fff;
+    }
+    nav { height: 70px; }
+    .nav-logo img { height: 80px; max-height: 80px; }
+  }
+
+        /* =========================================
+           3. DATENSCHUTZ TEXT
+           ========================================= */
+        .content-area {
+            padding: 4rem 10%; 
+            background: #FFFFFF;
+            min-height: 50vh; /* Sorgt dafür, dass der Kasten immer eine Grundhöhe hat */
+        }
+
+        .content-area h1 { color: #4E5151; margin-bottom: 2rem; font-size: 2.2rem; border-bottom: 2px solid #4E5151; padding-bottom: 1rem; }
+        .content-area h2 { color: #4E5151; font-size: 1.25rem; margin-top: 2.5rem; margin-bottom: 0.8rem; font-weight: 700; }
+        .content-area h3 { color: #4E5151; font-size: 1.05rem; margin-top: 1.5rem; margin-bottom: 0.5rem; font-weight: 600; }
+        .content-area p { color: #4E5151; margin-bottom: 1.2rem; font-weight: 400; }
+        .content-area strong { color: #4E5151; font-weight: 700; }
+        .content-area a { color: #4E5151; text-decoration: underline; font-weight: 600; }
+        .content-area a:hover { text-decoration: none; }
+        
+        .back-link { display: inline-flex; align-items: center; margin-bottom: 2rem; font-weight: 600; font-size: 0.95rem; color: #4E5151; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+
+        @media (max-width: 768px) {
+            .topbar { font-size: 0.72rem; }
+            .content-area { padding: 3rem 5%; }
+        }
+
+        /* =========================================
+           4. FOOTER 
+           ========================================= */
+        footer { background: #EEF4FB; color: #1a1a1a; padding: 2rem 5% 1.2rem; }
+        .footer-grid { display: grid; grid-template-columns: 3.5fr 1fr 1fr; gap: 3rem; margin-bottom: 1.8rem; }
+        .footer-brand img { height: 180px; margin-bottom: 0.8rem; }
+        .footer-brand p { font-size: 0.85rem; line-height: 1.7; font-weight: 300; }
+        .footer-col h5 { color: #1C3A6E; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1rem; }
+        .footer-col p, .footer-col a { display: block; font-size: 0.84rem; color: #1a1a1a; text-decoration: none; margin-bottom: 0.5rem; line-height: 1.6; }
+        .footer-col a:hover { color: var(--orange-light); }
+        .footer-col .phone-big { font-size: 1.15rem; font-weight: 700; color: #1C3A6E; }
+        .footer-social { display: flex; gap: 0.7rem; margin-top: 1rem; }
+        .footer-social a { width: 50px; height: 50px; background: transparent; border: none; border-radius: 7px; display: flex; align-items: center; justify-content: center; text-decoration: none; transition: transform 0.2s ease;}
+        .footer-social a img { width: 45px; height: 45px; display: block; }
+        .footer-social a:hover { background: transparent; transform: scale(1.3); }
+        .footer-bottom { border-top: 1px solid rgba(45,79,122,0.2); padding-top: 1.2rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.77rem; flex-wrap: wrap; gap: 0.5rem; }
+        .footer-bottom a { color: #666; text-decoration: none; margin-left: 1rem; }
+        .footer-bottom a:hover { color: var(--orange-light); }
+        .footer-col button.cx-cookie-link { display:block; font-size:0.84rem; color:#1a1a1a; background:none; border:none; padding:0; margin-bottom:0.5rem; line-height:1.6; cursor:pointer; font-family:inherit; text-align:left; }
+        .footer-col button.cx-cookie-link:hover { color:var(--orange-light); }
+        .footer-bottom button.cx-cookie-link { color:#666; background:none; border:none; padding:0; margin-left:1rem; cursor:pointer; font-family:inherit; font-size:inherit; }
+        .footer-bottom button.cx-cookie-link:hover { color:var(--orange-light); }
+        @media (min-width: 769px) {
+            .footer-grid .footer-col:last-child { margin-left: 9rem; }
+        }
+
+        @media (max-width: 900px) {
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 768px) {
+            .footer-grid { grid-template-columns: 1fr; }
+        }
+        @media (min-width: 1301px) {
+            .nav-links a.nav-cta { padding: 0.6rem 1.3rem; height: auto; border-bottom: none; }
+            .nav-links a.nav-cta:hover { background: var(--blue-mid); border-bottom: none; }
+            .nav-links a.nav-orange { padding: 0.6rem 1.3rem; height: auto; border-bottom: none; }
+            .nav-links a.nav-orange:hover { background: var(--orange-dark); border-bottom: none; }
+        }
+        :root h1, :root h2, :root h3, :root h4, :root h5, :root h6 { font-family: 'Open Sans', sans-serif; }
+
+  /* COOKIE BANNER */
+  #cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0 -5px 20px rgba(0,0,0,0.1);
+    z-index: 10000;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 3px solid var(--blue);
+    animation: slideUp 0.4s ease-out;
+  }
+  @keyframes slideUp {
+    from { transform: translateY(100%); opacity: 0; }
+    to   { transform: translateY(0);   opacity: 1; }
+  }
+  #cookie-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    gap: 2rem;
+  }
+  #cookie-text { flex: 1; min-width: 260px; }
+  #cookie-text strong {
+    display: block;
+    color: #1a1a1a;
+    font-size: 0.95rem;
+    margin-bottom: 0.35rem;
+    font-family: 'Open Sans', sans-serif;
+  }
+  #cookie-text p {
+    color: #555555;
+    font-size: 0.82rem;
+    line-height: 1.6;
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 300;
+  }
+  #cookie-btns {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+  }
+  #btn-accept {
+    background: var(--blue);
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 600;
+    transition: background 0.2s;
+  }
+  #btn-accept:hover { background: #C4601A; }
+  #btn-reject {
+    background: transparent;
+    color: #555;
+    padding: 0.6rem 1.2rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Open Sans', sans-serif;
+    transition: all 0.2s;
+  }
+  #btn-reject:hover { background: #f0f0f0; color: #1a1a1a; }
+  #btn-more, .cookie-link {
+    color: var(--blue);
+    font-size: 0.82rem;
+    text-decoration: underline;
+    white-space: nowrap;
+    font-family: 'Open Sans', sans-serif;
+  }
+  #btn-more:hover, .cookie-link:hover { color: var(--orange); }
+  @media(max-width: 600px) {
+    #cookie-box { flex-direction: column; gap: 1.2rem; text-align: center; }
+    #cookie-btns { flex-direction: column; width: 100%; gap: 0.8rem; }
+    #btn-accept, #btn-reject { width: 100%; text-align: center; }
+  }
+
+    </style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <span>Kuchengrund 10, 71522 Backnang &nbsp;|&nbsp; Mo-Fr 08:00-17:00 Uhr</span>
+  <span><a href="tel:071911877577">07191 1877577</a></span>
+</div>
+
+<!-- HEADER -->
+<header>
+  <nav>
+    <a href="https://frontida-pflegedienst.de" class="nav-logo">
+      <img id="nav-logo-img" src="pflegedienst-photos/PflegedienstZeichenfläche 1.png" alt="Frontida Pflegedienst">
+      <div class="nav-logo-text" style="display:none">
+        Frontida Pflegedienst
+        <span>Pflege mit Herz</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="https://frontida-pflegedienst.de#über">Über uns</a></li>
+      <li><a href="https://frontida-pflegedienst.de#pflegegrade">Pflegegrad</a></li>
+      <li><a href="https://frontida-pflegedienst.de#leistungen">Leistungen</a></li>
+      <li><a href="https://frontida-pflegedienst.de#team">Team</a></li>
+      <li><a href="https://frontida-pflegedienst.de#versprechen">Unser Versprechen</a></li>
+      <li><a href="https://frontida-pflegedienst.de#einzugsgebiet">Einzugsgebiet</a></li>
+      <li><a href="https://frontida-pflegedienst.de#faq">FAQ</a></li>
+      <li><a href="frontida-karriere.html">Karriere bei Frontida</a></li>
+      <li><a href="index.html" class="nav-orange">Tagespflege</a></li>
+      <li><a href="https://frontida-pflegedienst.de#kontakt" class="nav-cta">Kontakt</a></li>
+    </ul>
+  <button class="burger" aria-label="Menü öffnen" aria-expanded="false">&#9776;</button>
+  </nav>
+</header>
+
+    <div class="content-area">
+        <a href="https://frontida-pflegedienst.de" class="back-link">← Zurück zur Startseite</a>
+        
+        <h1>Datenschutzerklärung</h1>
+
+        <h2>1. Datenschutz auf einen Blick</h2>
+        <h3>Allgemeine Hinweise</h3>
+        <p>Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene Daten sind alle Daten, mit denen Sie persönlich identifiziert werden können.</p>
+        
+        <h3>Datenerfassung auf dieser Website</h3>
+        <p><strong>Wer ist verantwortlich?</strong><br>Die Datenverarbeitung auf dieser Website erfolgt durch den Websitebetreiber. Dessen Kontaktdaten können Sie dem Impressum dieser Website entnehmen.</p>
+        <p><strong>Wie erfassen wir Ihre Daten?</strong><br>Ihre Daten werden zum einen dadurch erhoben, dass Sie uns diese mitteilen (z. B. Kontaktformular). Andere Daten werden automatisch beim Besuch der Website durch unsere IT-Systeme erfasst (z. B. Internetbrowser, Betriebssystem, Uhrzeit des Seitenaufrufs).</p>
+        <p><strong>Welche Rechte haben Sie?</strong><br>Sie haben jederzeit das Recht auf unentgeltliche Auskunft über Ihre gespeicherten personenbezogenen Daten sowie das Recht auf Berichtigung, Löschung oder Einschränkung der Verarbeitung. Des Weiteren steht Ihnen ein Beschwerderecht bei der zuständigen Aufsichtsbehörde zu.</p>
+
+        <h2>2. Hosting</h2>
+        <p>Diese Website wird bei einem externen Dienstleister gehostet. Die personenbezogenen Daten werden auf den Servern des Hosters gespeichert. Der Einsatz des Hosters erfolgt im Interesse einer sicheren, schnellen und effizienten Bereitstellung unseres Online-Angebots (Art. 6 Abs. 1 lit. f DSGVO).</p>
+
+        <h2>3. Verantwortliche Stelle</h2>
+        <p>
+            <strong>Frontida GmbH</strong><br>
+            Kuchengrund 10 · 71522 Backnang<br>
+            Handelsregister: HRB 801435 · Registergericht: Stuttgart<br>
+            <strong>Vertreten durch:</strong> Herrn Kioutanidis Fotios<br><br>
+            Telefon: 07191 1877577 · Fax: 07191 1877578<br>
+            E-Mail: <a href="mailto:Info@frontida-Pflegedienst.de">Info@frontida-Pflegedienst.de</a>
+        </p>
+
+        <p><strong>Widerruf:</strong> Sie können eine bereits erteilte Einwilligung jederzeit per E-Mail an uns widerrufen.</p>
+        <p><strong>SSL/TLS-Verschlüsselung:</strong> Diese Seite nutzt eine SSL-/TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie am "https://" und dem Schloss-Symbol in Ihrem Browser.</p>
+
+        <h2>4. Datenerfassung auf dieser Website</h2>
+        <h3>Cookies</h3>
+        <p>Unsere Internetseiten verwenden technisch notwendige Cookies. Diese sind kleine Textdateien und richten auf Ihrem Endgerät keinen Schaden an. Technisch notwendige Cookies werden auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO gespeichert. Sie können Ihren Browser so einstellen, dass Sie über das Setzen von Cookies informiert werden.</p>
+        
+        <h3>Server-Log-Dateien</h3>
+        <p>Der Provider erhebt automatisch Informationen in Server-Log-Dateien: Browsertyp, Betriebssystem, Referrer URL, Hostname, Uhrzeit der Serveranfrage, IP-Adresse. Eine Zusammenführung mit anderen Datenquellen wird nicht vorgenommen (Art. 6 Abs. 1 lit. f DSGVO).</p>
+        
+        <h3>Kontaktformular</h3>
+        <p>Wenn Sie uns per Kontaktformular Anfragen zukommen lassen, werden Ihre Angaben inkl. Kontaktdaten zwecks Bearbeitung der Anfrage bei uns gespeichert. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter (Art. 6 Abs. 1 lit. b DSGVO).</p>
+        
+        <h3>Anfrage per E-Mail, Telefon oder Telefax</h3>
+        <p>Wenn Sie uns per E-Mail, Telefon oder Telefax kontaktieren, wird Ihre Anfrage zum Zwecke der Bearbeitung Ihres Anliegens bei uns gespeichert und verarbeitet. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.</p>
+
+        <h2>5. Plugins und Tools</h2>
+        <h3>Google Web Fonts</h3>
+        <p>Diese Seite nutzt Web Fonts von Google zur einheitlichen Darstellung von Schriftarten. Weitere Infos: <a href="https://policies.google.com/privacy?hl=de" target="_blank">policies.google.com/privacy</a></p>
+        
+        <h3>Google Maps</h3>
+        <p>Google Maps wird auf dieser Website nicht automatisch geladen. Die Karte wird erst nach Ihrem aktiven Klick eingebunden. Erst dann kann eine Verbindung zu Servern von Google hergestellt und Ihre IP-Adresse übertragen werden. Weitere Infos: <a href="https://policies.google.com/privacy?hl=de" target="_blank">Datenschutzerklärung von Google</a></p>
+    </div>
+    <script>
+        (function(){
+          var burger = document.querySelector('.burger');
+          var nav = document.querySelector('.nav-links');
+          if (!burger || !nav) return;
+          var overlay = null;
+
+          function openMenu(){
+            nav.classList.add('open');
+            document.body.classList.add('menu-open');
+            burger.setAttribute('aria-expanded', 'true');
+            burger.innerHTML = '&times;';
+            document.body.style.overflow = 'hidden';
+            if (!overlay) {
+              overlay = document.createElement('div');
+              overlay.className = 'nav-overlay';
+              overlay.addEventListener('click', closeMenu);
+              document.body.appendChild(overlay);
+            }
+          }
+          function closeMenu(){
+            nav.classList.remove('open');
+            document.body.classList.remove('menu-open');
+            burger.setAttribute('aria-expanded', 'false');
+            burger.innerHTML = '&#9776;';
+            document.body.style.overflow = '';
+            if (overlay) {
+              overlay.remove();
+              overlay = null;
+            }
+          }
+
+          burger.addEventListener('click', function(){
+            if (nav.classList.contains('open')) closeMenu();
+            else openMenu();
+          });
+          nav.querySelectorAll('a').forEach(function(a){
+            a.addEventListener('click', closeMenu);
+          });
+          document.addEventListener('keydown', function(e){
+            if (e.key === 'Escape' && nav.classList.contains('open')) closeMenu();
+          });
+        })();
+
+        // Image error handler (moved from inline onerror attribute)
+        (function() {
+            var navImg = document.getElementById('nav-logo-img');
+            if (navImg) {
+                navImg.addEventListener('error', function() {
+                    this.style.display = 'none';
+                    var logoText = document.querySelector('.nav-logo-text');
+                    if (logoText) logoText.style.display = 'block';
+                });
+                if (navImg.complete && navImg.naturalWidth === 0) navImg.dispatchEvent(new Event('error'));
+            }
+        })();
+    </script>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img id="footer-brand-img" src="pflegedienst-photos/PflegedienstZeichenfläche 1.png" alt="Frontida Pflegedienst">
+      <p>Frontida Pflegedienst - Pflege mit Wissen, Gewissen und Herz.<br>Ambulante Pflege in Backnang und Umgebung.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/people/Frontida-Pflegedienst/100051042774406/" target="_blank"><img src="pflegedienst-photos/fb.pflegedienst.svg" alt="Frontida auf Facebook"></a>
+        <a href="https://www.instagram.com/frontida_pflegedienst/" target="_blank"><img src="pflegedienst-photos/ig.pflegedienst.svg" alt="Frontida auf Instagram"></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Anschrift & Kontakt</h5>
+      <p>Kuchengrund 10<br>71522 Backnang</p>
+      <p>07191 1877577<br>Fax: 07191 1877578</p>
+      <p>info@frontida-pflegedienst.de</p>
+    </div>
+    <div class="footer-col">
+      <h5>Navigation</h5>
+      <a href="https://frontida-pflegedienst.de#über">Über uns</a>
+      <a href="https://frontida-pflegedienst.de#pflegegrade">Pflegegrad</a>
+      <a href="https://frontida-pflegedienst.de#leistungen">Leistungen</a>
+      <a href="https://frontida-pflegedienst.de#team">Team</a>
+      <a href="https://frontida-pflegedienst.de#versprechen">Unser Versprechen</a>
+      <a href="https://frontida-pflegedienst.de#einzugsgebiet">Einzugsgebiet</a>
+      <a href="https://frontida-pflegedienst.de#faq">FAQ</a>
+      <a href="frontida-karriere.html" target="_blank" rel="noopener">Karriere bei Frontida ↗</a>
+      <a href="index.html">Tagespflege</a>
+      <a href="https://frontida-pflegedienst.de#kontakt">Kontakt</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Frontida Pflegedienst. Alle Rechte vorbehalten.</span>
+    <div>
+      <a href="impressum.html">Impressum</a>
+      <button type="button" class="cx-cookie-link">Cookie-Einstellungen</button>
+      <a href="datenschutz.html">Datenschutz</a>
+    </div>
+  </div>
+</footer>
+
+<!-- COOKIE BANNER -->
+<div id="cookie-banner" style="display:none;">
+  <div id="cookie-box">
+    <div id="cookie-text">
+        <strong>Diese Website verwendet Cookies</strong>
+      <p>Wir verwenden ausschließlich notwendige Cookies für Ihre Auswahl. Externe Inhalte wie Google Maps laden wir zusätzlich nur dann, wenn Sie die Karte aktiv anklicken.</p>
+    </div>
+    <div id="cookie-btns">
+      <button id="btn-accept">Akzeptieren</button>
+      <button id="btn-reject" type="button">Ablehnen</button>
+      <a href="impressum.html" class="cookie-link">Impressum</a>
+      <a href="datenschutz.html" id="btn-more">Datenschutz</a>
+    </div>
+  </div>
+</div>
+
+<script>
+function openCookieSettings() {
+  const banner = document.getElementById('cookie-banner');
+  if (banner) banner.style.display = 'flex';
+}
+
+function acceptCookies() {
+  const banner = document.getElementById('cookie-banner');
+  if (banner) banner.style.display = 'none';
+  localStorage.setItem('cookie-consent', 'accepted');
+}
+
+function rejectCookies() {
+  const banner = document.getElementById('cookie-banner');
+  if (banner) banner.style.display = 'none';
+  localStorage.setItem('cookie-consent', 'rejected');
+}
+
+document.getElementById('btn-accept').addEventListener('click', acceptCookies);
+document.getElementById('btn-reject').addEventListener('click', rejectCookies);
+document.querySelectorAll('.cx-cookie-link').forEach(function(btn) {
+  btn.addEventListener('click', openCookieSettings);
+});
+
+window.addEventListener('load', function() {
+  if (!localStorage.getItem('cookie-consent')) {
+    setTimeout(function() {
+      document.getElementById('cookie-banner').style.display = 'flex';
+    }, 1000);
+  }
+});
+</script>
+</body>
+</html>

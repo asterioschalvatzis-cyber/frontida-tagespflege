@@ -1,0 +1,1087 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Kostenloser Probetag in der Frontida Tagespflege Backnang – unverbindlich erleben, was uns besonders macht. Jetzt anfragen.">
+<meta property="og:title" content="Kostenloser Probetag – Frontida Tagespflege Backnang">
+<meta property="og:description" content="Erleben Sie einen kostenlosen Probetag in der Frontida Tagespflege Backnang – unverbindlich, persönlich, herzlich.">
+<meta property="og:url" content="https://www.frontida-pflegedienst.de/kostenloser-probetag.html">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F47522">
+<title>Kostenloser Probetag – Frontida Tagespflege Backnang</title>
+
+<style>
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 400; src: url('fonts/Open-Sans.woff2') format('woff2');
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Open Sans', sans-serif;
+}
+:root {
+  --orange:       #F47522;
+  --orange-bg:    #FEF4EC;
+  --green:        #6CB53F;
+  --green-mid:    #52A030;
+  --green-accent: #6CB641;
+  --gray-bg:      #F5F7FA;
+  --gray-light:   #EDF0F4;
+  --text:         #4E5151;
+  --text-mid:     #555;
+  --text-light:   #888;
+  --border:       #DDE2E9;
+  --white:        #FFFFFF;
+  --shadow:       0 2px 16px rgba(0,0,0,0.08);
+  --shadow-hover: 0 8px 32px rgba(0,0,0,0.14);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Open Sans', sans-serif;
+  color: #4E5151;
+  background: var(--white);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* TOP BAR */
+.topbar {
+  background: #6CB53F;
+  color: rgba(255,255,255,0.85);
+  font-size: 0.8rem;
+  padding: 0.45rem 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.topbar a { color: #fff; text-decoration: none; font-weight: 700; }
+.topbar a:hover { color: #4A8A28; }
+
+/* NAV */
+header {
+  position: sticky; top: 0; z-index: 200;
+  background: var(--white);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5%;
+  height: 100px;
+}
+.nav-logo { display: flex; align-items: center; }
+.nav-logo img { height:130px; display:block; }
+.nav-logo-text {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--orange);
+  line-height: 1.2;
+}
+.nav-logo-text span { color: var(--green); display: block; font-size: 0.75rem; font-weight: 400; letter-spacing: 0.05em; }
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 0;
+  height: 100px;
+  align-items: center;
+}
+.nav-links a {
+  display: flex; align-items: center;
+  height: 100px;
+  padding: 0 1rem;
+  text-decoration: none;
+  color: var(--text);
+  font-size: 0.84rem;
+  font-weight: 600;
+  transition: color 0.2s;
+  white-space: nowrap;
+  font-family: 'Open Sans', sans-serif;
+}
+.nav-links a:hover,
+.nav-links a.active { color: var(--orange); }
+.nav-links a.nav-cta {
+  background: var(--orange);
+  color: #fff;
+  border-radius: 8px;
+  padding: 0.5rem 1.1rem;
+  height: auto;
+  margin-left: 0.5rem;
+}
+.nav-links a.nav-cta:hover { background: #d4611a; color: #fff; }
+
+/* BURGER */
+.burger {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+  color: var(--text);
+  padding: 0.3rem 0.5rem;
+  font-family: 'Open Sans', sans-serif;
+}
+.nav-overlay {
+  display: none;
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: 150;
+}
+body.menu-open .nav-overlay { display: block; }
+
+/* HERO */
+.probetag-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: stretch;
+  padding: 5rem 5%;
+  background: linear-gradient(135deg, #F0F7EC 0%, #ffffff 65%);
+}
+.probetag-hero-tag {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.9rem;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+}
+.probetag-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1.4rem;
+}
+.probetag-badge {
+  background: rgba(108,181,63,0.12);
+  border: 1px solid rgba(108,181,63,0.35);
+  color: var(--green-mid);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.35rem 0.85rem;
+  border-radius: 20px;
+}
+.probetag-hero-left h1 {
+  font-size: clamp(1.7rem, 3.5vw, 2.5rem);
+  color: #F47522;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  font-weight: 800;
+}
+.probetag-hero-left > p {
+  color: var(--text-mid);
+  font-size: 0.98rem;
+  line-height: 1.85;
+}
+
+/* BUTTONS */
+.btn-orange {
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--orange);
+  color: #fff;
+  padding: 0.75rem 1.8rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  font-family: 'Open Sans', sans-serif;
+}
+.btn-orange:hover { background: #d4611a; transform: translateY(-1px); }
+
+
+/* SECTION COMMON */
+section { padding: 5rem 5%; }
+.center { text-align: center; max-width: 720px; margin: 0 auto 3rem; }
+.section-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 0.6rem;
+}
+.section-title {
+  font-size: clamp(1.5rem, 3.5vw, 2.2rem);
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+.section-lead {
+  font-size: 1.02rem;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+/* FEATURES CARDS */
+.features-cards {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.5rem;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+.feat-card {
+  background: var(--white);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.feat-card:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-3px);
+}
+.feat-card-icon {
+  width: 64px;
+  height: 64px;
+  background: var(--orange-bg);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.2rem;
+}
+.feat-card-icon svg {
+  width: 32px;
+  height: 32px;
+}
+.feat-card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+}
+.feat-card p {
+  font-size: 0.88rem;
+  color: var(--text-mid);
+  line-height: 1.6;
+}
+
+/* TIMELINE */
+.timeline-section { background: var(--gray-bg); }
+
+/* Horizontal timeline row */
+.htl-row {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  margin: 3rem 0 3rem;
+}
+.htl-row::before {
+  content: '';
+  position: absolute;
+  top: 13px;
+  left: calc(100% / 12);
+  right: calc(100% / 12);
+  height: 2px;
+  background: var(--border);
+  z-index: 0;
+}
+.htl-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  position: relative;
+  z-index: 1;
+  padding: 0 0.3rem;
+}
+.htl-dot {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--orange);
+  border: 3px solid var(--gray-bg);
+  box-shadow: 0 0 0 2px var(--orange);
+  flex-shrink: 0;
+  margin-bottom: 0.75rem;
+}
+.htl-time {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--orange);
+  margin-bottom: 0.4rem;
+  text-align: center;
+}
+.htl-text {
+  font-size: 0.82rem;
+  color: var(--text-mid);
+  line-height: 1.55;
+  text-align: center;
+}
+
+/* Cards below timeline */
+.timeline-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+.testimonial-block {
+  background: var(--white);
+  border-left: 4px solid #6CB641;
+  border-radius: 0 12px 12px 0;
+  padding: 1.8rem 1.6rem;
+  box-shadow: var(--shadow);
+}
+.testimonial-block blockquote {
+  font-size: 1.02rem;
+  font-style: italic;
+  color: var(--text);
+  line-height: 1.7;
+  margin-bottom: 0.8rem;
+}
+.testimonial-block cite {
+  font-size: 0.85rem;
+  font-style: normal;
+  color: var(--text-light);
+  font-weight: 600;
+}
+.highlight-box {
+  background: var(--orange-bg);
+  border-radius: 12px;
+  padding: 1.6rem;
+  border: 1px solid rgba(244,117,34,0.15);
+}
+.highlight-box h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--orange);
+  margin-bottom: 0.8rem;
+}
+.highlight-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin-bottom: 0.6rem;
+}
+.highlight-row:last-child { margin-bottom: 0; }
+.highlight-row svg { flex-shrink: 0; margin-top: 2px; }
+.highlight-row span {
+  font-size: 0.88rem;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+/* CONTACT FORM */
+.kontakt-form-box {
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 2.5rem;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+}
+.kontakt-form-box h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--green);
+  margin-bottom: 1.5rem;
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+.form-group label {
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: var(--text);
+}
+.form-group input,
+.form-group textarea {
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  padding: 0.65rem 0.9rem;
+  font-size: 0.9rem;
+  font-family: 'Open Sans', sans-serif;
+  color: var(--text);
+  background: #fff;
+  transition: border-color 0.2s;
+  outline: none;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--orange);
+}
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+  flex: 1;
+}
+.form-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--orange);
+  color: #fff;
+  padding: 0.85rem 2rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  font-family: 'Open Sans', sans-serif;
+  transition: background 0.2s, transform 0.15s;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+.form-submit:hover { background: #d4611a; transform: translateY(-1px); }
+.form-note {
+  font-size: 0.78rem;
+  color: var(--text-light);
+  margin-top: 0.8rem;
+  text-align: center;
+}
+
+/* FOOTER */
+  footer { background: #F0F7EC; color: #1a1a1a; padding: 2rem 5% 1.2rem; }
+  .footer-grid {
+    display: grid;
+  /* GEÄNDERT: Die 3.5fr macht die Logo-Spalte breiter und schiebt den Rest nach rechts */
+  grid-template-columns: 3.5fr 1fr 1fr;
+  gap: 2rem; /* GEÄNDERT: Etwas mehr Luft zwischen den Spalten */
+  margin-bottom: 2rem;
+  }
+  /* Schiebt NUR die Navigation weiter nach rechts weg von der Anschrift */
+@media (min-width: 769px) {
+  .footer-grid .footer-col:last-child {
+    margin-left: 9rem; /* HIER kannst du den Abstand stufenlos anpassen */
+  }
+}
+  .footer-brand img { height: 180px; margin-bottom: 0.8rem; }
+  .footer-brand p { font-size: 0.85rem; line-height: 1.7; font-weight: 300; }
+  .footer-col h5 {
+    color: #2d6a1f; font-size: 0.8rem; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1rem;
+  }
+  .footer-col p, .footer-col a {
+    display: block; font-size: 0.84rem; color: #1a1a1a;
+    text-decoration: none; margin-bottom: 0.5rem; line-height: 1.6;
+  }
+  .footer-col a:hover { color: var(--orange); }
+  .footer-col .phone-big { font-size: 1.15rem; font-weight: 700; color: var(--orange); }
+  .footer-social { display: flex; gap: 0.7rem; margin-top: 1rem; }
+  .footer-social a {
+    width: 48px; height: 48px; background: transparent;
+    border: none; display: flex; align-items: center;
+    justify-content: center; font-size: 1rem; font-weight:700; text-decoration: none;
+    transition: transform 0.2s ease;
+  }
+  .footer-social a img {width: 45px; height: 45px; display: block;}
+  .footer-social a:hover { background: transparent; transform: scale(1.3); }
+  .footer-bottom {
+    border-top: 1px solid rgba(108,181,63,0.35);
+    padding-top: 1.2rem; display: flex;
+    justify-content: space-between; align-items: center;
+    font-size: 0.77rem; flex-wrap: wrap; gap: 0.5rem;
+  }
+  .footer-bottom a { color: #555; text-decoration: none; margin-left: 1rem; }
+  .footer-bottom a:hover { color: var(--orange); }
+  .footer-bottom button.cx-cookie-link { color: #555; background: none; border: none; padding: 0; margin-left: 1rem; cursor: pointer; font-family: 'Open Sans', sans-serif; font-size: inherit; }
+  .footer-bottom button.cx-cookie-link:hover { color: var(--orange); }
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .features-cards { grid-template-columns: repeat(2, 1fr); }
+  .htl-row { flex-wrap: wrap; }
+  .htl-step { flex: 0 0 33.33%; margin-bottom: 2rem; }
+  .htl-row::before { display: none; }
+  .timeline-cards { grid-template-columns: 1fr; }
+}
+@media (max-width: 500px) {
+  .htl-step { flex: 0 0 50%; }
+}
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    flex-direction: column;
+    padding: 2rem 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 12px 48px rgba(0,0,0,0.22);
+    z-index: 300;
+    height: auto;
+    gap: 0.2rem;
+    min-width: 260px;
+    width: 85vw;
+    max-width: 340px;
+  }
+  .nav-links.open { display: flex; }
+  .nav-links li { width: 100%; }
+  .nav-links a {
+    height: auto;
+    padding: 0.7rem 0.5rem;
+    font-size: 0.95rem;
+    justify-content: flex-start;
+    width: 100%;
+    border-bottom: 1px solid var(--gray-light);
+  }
+  .nav-links li:last-child a { border-bottom: none; }
+  .nav-links a.nav-cta {
+    margin-left: 0;
+    margin-top: 0.5rem;
+    text-align: center;
+    justify-content: center;
+    border-radius: 8px;
+    padding: 0.65rem 1rem;
+    border-bottom: none;
+    height: auto;
+  }
+  .burger { display: block; }
+  .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .features-cards { grid-template-columns: 1fr 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .probetag-hero { grid-template-columns: 1fr; gap: 2.5rem; padding: 3rem 5%; }
+}
+@media (max-width: 480px) {
+  .features-cards { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <span>Wilhelmstraße 33, 71522 Backnang &nbsp;|&nbsp; Mo–Fr 08:00–16:00 Uhr</span>
+  <a href="tel:071919063558">&#128222; 07191 9063558</a>
+</div>
+
+<!-- HEADER -->
+<header>
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <img id="nav-logo-img" src="tagespflege-custom-icons/Frontida_TagespflegeZeichenfläche 1.png"
+           alt="Frontida Tagespflege">
+      <div class="nav-logo-text" style="display:none">
+        Frontida Tagespflege
+        <span>Haus der Geborgenheit</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html#über">Über uns</a></li>
+      <li><a href="index.html#aktivitaeten">Aktivitäten</a></li>
+      <li><a href="index.html#leistungen">Leistungen</a></li>
+      <li><a href="index.html#galerie">Galerie</a></li>
+      <li><a href="index.html#tagesablauf">Tagesablauf</a></li>
+      <li><a href="index.html#versprechen">Unser Versprechen</a></li>
+      <li><a href="index.html#kosten">Info</a></li>
+      <li><a href="frontida-karriere.html">Karriere bei Frontida</a></li>
+      <li><a href="https://frontida-pflegedienst.de" class="nav-cta" style="background:#2564AE;">Pflegedienst</a></li>
+      <li><a href="#kontakt-formular" class="nav-cta">Kontakt</a></li>
+    </ul>
+    <button class="burger" aria-label="Menü öffnen" aria-expanded="false">&#9776;</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="probetag-hero" id="kontakt-formular">
+  <div class="probetag-hero-left">
+    <span class="probetag-hero-tag">Tagespflege · Backnang</span>
+    <div class="probetag-badges">
+      <span class="probetag-badge">Unverbindlich</span>
+      <span class="probetag-badge">Kostenlos</span>
+      <span class="probetag-badge">Sicher</span>
+    </div>
+    <h1>Erleben Sie einen kostenlosen Probetag in der Tagespflege Backnang</h1>
+    <p>Lernen Sie Frontida ganz unverbindlich kennen. Kein Vertrag, keine Kosten – einfach einen Tag mit uns verbringen und selbst spüren, was uns besonders macht.</p>
+    <img src="tagespflege-custom-icons/Maria2.webp" alt="Frontida Tagespflege" style="display:block; width:100%; max-width:100%; height:420px; object-fit:cover; margin-top:2rem; border-radius:16px; box-shadow:0 8px 32px rgba(0,0,0,0.12);">
+  </div>
+  <div class="kontakt-form-box">
+    <h3>Probetag anfragen</h3>
+    <div class="form-row">
+      <div class="form-group">
+        <label for="probe-vorname">Vorname *</label>
+        <input type="text" id="probe-vorname" placeholder="Vorname">
+      </div>
+      <div class="form-group">
+        <label for="probe-nachname">Nachname</label>
+        <input type="text" id="probe-nachname" placeholder="Nachname">
+      </div>
+    </div>
+    <div class="form-group">
+      <label for="probe-telefon">Telefon *</label>
+      <input type="tel" id="probe-telefon" placeholder="Ihre Telefonnummer">
+    </div>
+    <div class="form-group">
+      <label for="probe-email">E-Mail</label>
+      <input type="email" id="probe-email" placeholder="Ihre E-Mail-Adresse">
+    </div>
+    <div class="form-group" style="flex:1; display:flex; flex-direction:column;">
+      <label for="probe-nachricht">Nachricht (optional)</label>
+      <textarea id="probe-nachricht" placeholder="Haben Sie Fragen oder besondere Wünsche?" style="resize:none; flex:1;"></textarea>
+    </div>
+    <button class="form-submit" type="button" id="btn-probe-send">Kostenlosen Probetag anfragen &rarr;</button>
+    <p class="form-note">* Pflichtfelder. Ihre Daten werden ausschließlich zur Bearbeitung Ihrer Anfrage verwendet.</p>
+  </div>
+</div>
+
+<!-- FEATURE CARDS -->
+<section style="background: var(--white);">
+  <div class="center">
+    <span class="section-label">Was Sie erwartet</span>
+    <h2 class="section-title">Alles inklusive – ohne Wenn und Aber</h2>
+    <p class="section-lead">An Ihrem Probetag erleben Sie das volle Programm unserer Tagespflege – komplett kostenfrei und ohne Verpflichtung.</p>
+  </div>
+  <div class="features-cards">
+    <div class="feat-card">
+      <div class="feat-card-icon">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="3" y="14" width="26" height="12" rx="4" fill="#F47522" fill-opacity="0.15" stroke="#F47522" stroke-width="1.8"/>
+          <circle cx="9" cy="22" r="3" fill="#F47522"/>
+          <circle cx="23" cy="22" r="3" fill="#F47522"/>
+          <path d="M3 18h26M9 14V9a2 2 0 012-2h10a2 2 0 012 2v5" stroke="#F47522" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Fahrdienst inklusive</h3>
+      <p>Unser rollstuhlgerechter Fahrdienst holt Ihren Angehörigen morgens ab und bringt ihn abends sicher nach Hause.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-card-icon">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="12" fill="#F47522" fill-opacity="0.12" stroke="#F47522" stroke-width="1.8"/>
+          <path d="M10 16c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="#F47522" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M8 20h16" stroke="#F47522" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M12 20v2M20 20v2" stroke="#F47522" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Mahlzeiten inklusive</h3>
+      <p>Frühstück, ein frisches warmes Mittagessen und Kaffee mit Kuchen am Nachmittag – alles liebevoll zubereitet.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-card-icon">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="10" r="5" fill="#F47522" fill-opacity="0.15" stroke="#F47522" stroke-width="1.8"/>
+          <path d="M8 26c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="#F47522" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="24" cy="9" r="3" fill="#F47522" fill-opacity="0.15" stroke="#F47522" stroke-width="1.5"/>
+          <path d="M27 22c0-2.8-1.7-5.2-4-6.3" stroke="#F47522" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Persönlich betreut</h3>
+      <p>Unser qualifiziertes Team begleitet Ihren Angehörigen individuell – mit Herz, Geduld und Fachkompetenz.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-card-icon">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="6" y="8" width="20" height="16" rx="3" fill="#F47522" fill-opacity="0.12" stroke="#F47522" stroke-width="1.8"/>
+          <path d="M6 14h20" stroke="#F47522" stroke-width="1.8"/>
+          <path d="M11 6v4M21 6v4" stroke="#F47522" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M12 19h8" stroke="#F47522" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Pflegekasse zahlt</h3>
+      <p>Ab Pflegegrad 2 übernimmt die Pflegekasse einen Großteil der Kosten. Viele Gäste zahlen wenig bis nichts.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-card-icon">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M5 6h22a2 2 0 012 2v12a2 2 0 01-2 2H18l-5 4v-4H5a2 2 0 01-2-2V8a2 2 0 012-2z" fill="#F47522" fill-opacity="0.12" stroke="#F47522" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M10 13h12M10 17h7" stroke="#F47522" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Beratung inklusive</h3>
+      <p>Auf Wunsch besprechen wir direkt beim Probetag Pflegegrad, Kosten und nächste Schritte – persönlich und ohne Umwege.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="timeline-section">
+  <div class="center">
+    <span class="section-label">So läuft Ihr Probetag ab</span>
+    <h2 class="section-title">Ein Tag bei Frontida – Schritt für Schritt</h2>
+    <p class="section-lead">Von der Abholung bis zur Heimkehr begleiten wir Ihren Angehörigen fürsorglich durch den Tag.</p>
+  </div>
+
+  <div class="htl-row">
+    <div class="htl-step">
+      <div class="htl-dot"></div>
+      <div class="htl-time">Morgens</div>
+      <div class="htl-text">Abholung von zu Hause – pünktlich, freundlich und rollstuhlgerecht.</div>
+    </div>
+    <div class="htl-step">
+      <div class="htl-dot"></div>
+      <div class="htl-time">Ankunft</div>
+      <div class="htl-text">Herzliches Willkommen und gemeinsames Frühstück in angenehmer Atmosphäre.</div>
+    </div>
+    <div class="htl-step">
+      <div class="htl-dot"></div>
+      <div class="htl-time">Vormittag</div>
+      <div class="htl-text">Aktivierung, Gedächtnistraining und individuelle Pflege.</div>
+    </div>
+    <div class="htl-step">
+      <div class="htl-dot"></div>
+      <div class="htl-time">Mittag</div>
+      <div class="htl-text">Warmes Mittagessen und gemütliche Ruhezeit.</div>
+    </div>
+    <div class="htl-step">
+      <div class="htl-dot"></div>
+      <div class="htl-time">Nachmittag</div>
+      <div class="htl-text">Kreative Aktivitäten, Musik und Kaffee mit Kuchen.</div>
+    </div>
+    <div class="htl-step">
+      <div class="htl-dot"></div>
+      <div class="htl-time">Abends</div>
+      <div class="htl-text">Sichere Rückfahrt nach Hause – erfüllt und glücklich.</div>
+    </div>
+  </div>
+
+  <div class="timeline-cards">
+    <div class="testimonial-block">
+      <blockquote>„Meine Mutter kam am Abend strahlend nach Hause. Sie wollte sofort wissen, wann sie wieder hingehen kann."</blockquote>
+      <cite>– Tochter einer Probetag-Besucherin, Backnang</cite>
+      <hr style="border:none; border-top:1px solid rgba(0,0,0,0.1); margin:1.2rem 0;">
+      <blockquote>„Wir waren anfangs skeptisch. Nach dem Probetag hat mein Vater selbst gesagt: Da möchte ich wiederkommen."</blockquote>
+      <cite>– Sohn eines Gastes, Winnenden</cite>
+    </div>
+    <div class="highlight-box">
+      <h4>Warum ein Probetag?</h4>
+      <div class="highlight-row">
+        <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F47522" fill-opacity="0.12"/><polyline points="5,10 8.5,14 15,7" stroke="#F47522" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Kein Vertrag, keine Kosten – 100 % unverbindlich für Sie.</span>
+      </div>
+      <div class="highlight-row">
+        <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F47522" fill-opacity="0.12"/><polyline points="5,10 8.5,14 15,7" stroke="#F47522" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Ihr Angehöriger lernt das Team und die Räumlichkeiten kennen.</span>
+      </div>
+      <div class="highlight-row">
+        <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F47522" fill-opacity="0.12"/><polyline points="5,10 8.5,14 15,7" stroke="#F47522" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Fragen zu Pflegegrad, Kosten und Ablauf klären wir direkt persönlich.</span>
+      </div>
+      <div class="highlight-row">
+        <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F47522" fill-opacity="0.12"/><polyline points="5,10 8.5,14 15,7" stroke="#F47522" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Viele Gäste wissen nach dem ersten Tag: Hier sind wir richtig.</span>
+      </div>
+      <div class="highlight-row">
+        <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F47522" fill-opacity="0.12"/><polyline points="5,10 8.5,14 15,7" stroke="#F47522" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Mehrsprachige Beratung – auf Deutsch, Griechisch oder Türkisch.</span>
+      </div>
+      <div class="highlight-row">
+        <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F47522" fill-opacity="0.12"/><polyline points="5,10 8.5,14 15,7" stroke="#F47522" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Fahrdienst bereits beim Probetag inklusive – kein eigenes Auto nötig.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img id="footer-brand-img" src="tagespflege-custom-icons/Frontida_TagespflegeZeichenfläche 1.png" alt="Frontida Tagespflege">
+      <p>Frontida Tagespflege – Haus der Geborgenheit.<br>Wir bieten Senioren Gemeinschaft, Sicherheit und liebevolle Betreuung in Backnang.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/people/Frontida-Pflegedienst/100051042774406/" target="_blank"><img src="tagespflege-custom-icons/fb.tagespflege.svg" alt="Facebook"></a>
+        <a href="https://www.instagram.com/frontida_pflegedienst/" target="_blank"><img src="tagespflege-custom-icons/ig.tagespflege.svg" alt="Instagram"></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h5>Anschrift & Kontakt</h5>
+      <p>Wilhelmstraße 33<br>71522 Backnang</p>
+      <p>07191 9063558<br>Fax: 07191 1877578</p>
+      <p>info@frontida-tagespflege.de</p>
+    </div>
+
+    <div class="footer-col">
+      <h5>Navigation</h5>
+      <a href="#über">Über uns</a>
+      <a href="#aktivitaeten">Aktivitäten</a>
+      <a href="#leistungen">Leistungen</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#tagesablauf">Tagesablauf</a>
+      <a href="#versprechen">Unser Versprechen</a>
+      <a href="#kosten">Info</a>
+      <a href="frontida-karriere.html">Karriere bei Frontida</a>
+      <a href="https://frontida-pflegedienst.de">Pflegedienst</a>
+      <a href="#kontakt">Kontakt</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 Frontida Tagespflege. Alle Rechte vorbehalten.</span>
+    <div>
+      <button type="button" class="cx-cookie-link">Cookie-Einstellungen</button>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/4915204317808" target="_blank" class="wa-float" title="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<style>
+.wa-float{position:fixed;bottom:1.6rem;right:1.6rem;z-index:500;width:56px;height:56px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.45);transition:transform 0.2s;text-decoration:none;}
+.wa-float svg{width:30px;height:30px;}
+.wa-float:hover{transform:scale(1.1);}
+</style>
+
+<!-- COOKIE BANNER -->
+<div id="cookie-banner" style="display:none;">
+  <div id="cookie-box">
+    <div id="cookie-text">
+      <strong>Diese Website verwendet Cookies</strong>
+      <p>Wir verwenden ausschließlich notwendige Cookies für Ihre Auswahl. Externe Inhalte wie Google Maps laden wir zusätzlich nur dann, wenn Sie die Karte aktiv anklicken.</p>
+    </div>
+    <div id="cookie-btns">
+      <button id="btn-accept">Akzeptieren</button>
+      <button id="btn-reject" type="button">Ablehnen</button>
+      <a href="impressum.html" class="cookie-link">Impressum</a>
+      <a href="datenschutz.html" id="btn-more">Datenschutz</a>
+    </div>
+  </div>
+</div>
+
+<style>
+#cookie-banner {
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  z-index: 9999;
+  background: rgba(15, 25, 40, 0.97);
+  backdrop-filter: blur(8px);
+  padding: 1.2rem 5%;
+  box-shadow: 0 -4px 24px rgba(0,0,0,0.25);
+  animation: slideUp 0.4s ease;
+}
+@keyframes slideUp {
+  from { transform: translateY(100%); opacity: 0; }
+  to   { transform: translateY(0);   opacity: 1; }
+}
+#cookie-box {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+#cookie-text { flex: 1; min-width: 260px; }
+#cookie-text strong {
+  display: block;
+  color: #fff;
+  font-size: 0.95rem;
+  margin-bottom: 0.35rem;
+  font-family: 'Open Sans', sans-serif;
+}
+#cookie-text p {
+  color: #a8c4e0;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 300;
+}
+#cookie-btns {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+#btn-accept {
+  background: #E87722;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.6rem;
+  border-radius: 7px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'Open Sans', sans-serif;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+#btn-accept:hover { background: #C4601A; }
+#btn-reject {
+  background: transparent;
+  color: #a8c4e0;
+  border: 1px solid #a8c4e0;
+  padding: 0.65rem 1.5rem;
+  border-radius: 7px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Open Sans', sans-serif;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+#btn-reject:hover { background: rgba(168, 196, 224, 0.1); color: white; border-color: white; }
+#btn-more, .cookie-link {
+  color: #a8c4e0;
+  font-size: 0.82rem;
+  text-decoration: underline;
+  white-space: nowrap;
+  font-family: 'Open Sans', sans-serif;
+  margin-left: 0.5rem;
+}
+#btn-more:hover, .cookie-link:hover { color: white; }
+@media(max-width:600px) {
+  #cookie-box { flex-direction: column; gap: 1rem; }
+  #cookie-btns { justify-content: center; width: 100%; }
+  #btn-accept { width: 100%; text-align: center; }
+  #btn-reject { width: 100%; text-align: center; }
+  #btn-more, .cookie-link { margin-left: 0; margin-top: 0.5rem; }
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  document.getElementById('btn-accept').addEventListener('click', acceptCookies);
+  document.getElementById('btn-reject').addEventListener('click', rejectCookies);
+  document.querySelectorAll('.cx-cookie-link').forEach(function(btn) {
+    btn.addEventListener('click', openCookieSettings);
+  });
+
+  var navImg = document.getElementById('nav-logo-img');
+  if (navImg) {
+    navImg.addEventListener('error', function() {
+      this.style.display = 'none';
+      var logoText = document.querySelector('.nav-logo-text');
+      if (logoText) logoText.style.display = 'block';
+    });
+    if (navImg.complete && navImg.naturalWidth === 0) navImg.dispatchEvent(new Event('error'));
+  }
+  var footerImg = document.getElementById('footer-brand-img');
+  if (footerImg) {
+    footerImg.addEventListener('error', function() { this.style.display = 'none'; });
+    if (footerImg.complete && footerImg.naturalWidth === 0) footerImg.dispatchEvent(new Event('error'));
+  }
+});
+</script>
+
+<script>
+function openCookieSettings() {
+  var banner = document.getElementById('cookie-banner');
+  if (banner) banner.style.display = 'flex';
+}
+function acceptCookies() {
+  var banner = document.getElementById('cookie-banner');
+  if (banner) banner.style.display = 'none';
+  localStorage.setItem('cookie-consent', 'accepted');
+}
+function rejectCookies() {
+  var banner = document.getElementById('cookie-banner');
+  if (banner) banner.style.display = 'none';
+  localStorage.setItem('cookie-consent', 'rejected');
+}
+window.addEventListener('load', function() {
+  if (!localStorage.getItem('cookie-consent')) {
+    setTimeout(function() {
+      document.getElementById('cookie-banner').style.display = 'flex';
+    }, 1000);
+  }
+});
+</script>
+
+<script>
+(function(){
+  var burger = document.querySelector('.burger');
+  var nav = document.querySelector('.nav-links');
+  if (!burger || !nav) return;
+  var overlay = null;
+
+  function openMenu(){
+    nav.classList.add('open');
+    document.body.classList.add('menu-open');
+    burger.setAttribute('aria-expanded', 'true');
+    burger.innerHTML = '&times;';
+    document.body.style.overflow = 'hidden';
+    if (!overlay) {
+      overlay = document.createElement('div');
+      overlay.className = 'nav-overlay';
+      overlay.addEventListener('click', closeMenu);
+      document.body.appendChild(overlay);
+    }
+  }
+  function closeMenu(){
+    nav.classList.remove('open');
+    document.body.classList.remove('menu-open');
+    burger.setAttribute('aria-expanded', 'false');
+    burger.innerHTML = '&#9776;';
+    document.body.style.overflow = '';
+    if (overlay) { overlay.remove(); overlay = null; }
+  }
+
+  burger.addEventListener('click', function(){
+    if (nav.classList.contains('open')) closeMenu();
+    else openMenu();
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', closeMenu);
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('open')) closeMenu();
+  });
+})();
+</script>
+
+<script>
+(function() {
+  function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; }
+
+  function buildMessage() {
+    return [
+      'Probetag-Anfrage – Frontida Tagespflege',
+      '',
+      'Vorname: ' + (val('probe-vorname') || '-'),
+      'Nachname: ' + (val('probe-nachname') || '-'),
+      'Telefon: ' + (val('probe-telefon') || '-'),
+      'E-Mail: ' + (val('probe-email') || '-'),
+      '',
+      'Nachricht:',
+      val('probe-nachricht') || '-'
+    ].join('\n');
+  }
+
+  function checkRequired() {
+    if (!val('probe-vorname') || !val('probe-telefon')) {
+      alert('Bitte füllen Sie mindestens Ihren Vornamen und Ihre Telefonnummer aus, damit wir Sie erreichen können.');
+      return false;
+    }
+    return true;
+  }
+
+  var sendBtn = document.getElementById('btn-probe-send');
+  if (sendBtn) {
+    sendBtn.addEventListener('click', function() {
+      if (!checkRequired()) return;
+      var subject = encodeURIComponent('Probetag-Anfrage – Frontida Tagespflege');
+      var body = encodeURIComponent(buildMessage());
+      window.location.href = 'mailto:info@frontida-tagespflege.de?subject=' + subject + '&body=' + body;
+    });
+  }
+})();
+</script>
+
+</body>
+</html>

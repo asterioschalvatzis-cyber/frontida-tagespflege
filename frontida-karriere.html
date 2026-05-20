@@ -1,0 +1,1858 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karriere bei Frontida</title>
+<meta name="description" content="Starte deine Karriere bei Frontida – einem modernen Pflegedienst in Backnang. Jetzt offene Stellen entdecken und bewerben.">
+<meta property="og:title" content="Karriere bei Frontida">
+<meta property="og:description" content="Starte deine Karriere bei Frontida – einem modernen Pflegedienst in Backnang. Jetzt offene Stellen entdecken und bewerben.">
+<meta property="og:url" content="https://www.frontida-pflegedienst.de/frontida-karriere.html">
+<meta property="og:type" content="website">
+
+<style>
+   @font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 400; src: url('fonts/Open-Sans.woff2') format('woff2');
+  }
+  h1, h2, h3, h4, h5, h6 {
+  font-family: 'Open Sans', sans-serif;
+}
+  :root {
+    --blue: #2564AE;
+    --blue-mid: #3F6EA0;
+    --blue-light: #6096C4;
+    --blue-bg: #EEF4FB;
+    --orange: #F47522;
+    --orange-dark: #C4601A;
+    --green: #6CB53F;
+    --green-mid: #52A030;
+    --green-bg: #F0F9EA;
+    --gray-bg: #F5F7FA;
+    --border: #D9E2EC;
+    --text: #454C4D;
+    --text-mid: #526071;
+    --white: #FFFFFF;
+    --shadow: 0 12px 36px rgba(18, 34, 58, 0.08);
+    --shadow-soft: 0 8px 24px rgba(18, 34, 58, 0.06);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Open Sans', sans-serif;
+    background: linear-gradient(180deg, #f8fbff 0%, #ffffff 22%, #f7f9fc 100%);
+    color: #4E5151;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  a { color: inherit; }
+  img { max-width: 100%; display: block; }
+
+  .topbar {
+    background: var(--blue);
+    color: rgba(255,255,255,0.92);
+    padding: 0.65rem 5%;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(45,79,122,0.08);
+  }
+
+  nav {
+    min-height: 94px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    text-decoration: none;
+  }
+
+  .nav-logo-images {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+  }
+
+  .nav-logo img {
+    height: 130px;
+    width: auto;
+  }
+
+  .nav-logo-text {
+    font-size: 1.18rem;
+    font-weight: 600;
+    color: var(--blue);
+    line-height: 1.1;
+  }
+
+  .nav-logo-text span {
+    display: block;
+    margin-top: 0.25rem;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--orange);
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    list-style: none;
+    flex-wrap: wrap;
+  }
+
+  .nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 0.8rem 1rem;
+    border-radius: 999px;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  }
+
+  .nav-links a:hover,
+  .nav-links a.active {
+    background: var(--blue-bg);
+    color: var(--blue);
+    transform: translateY(-1px);
+  }
+
+  .nav-links .nav-primary {
+    background: var(--blue);
+    color: #fff;
+  }
+
+  .nav-links .nav-primary:hover,
+  .nav-links .nav-primary.active {
+    background: var(--blue-mid);
+    color: #fff;
+  }
+
+  .hero-shell {
+    padding: 3.5rem 5% 2rem;
+  }
+
+  .hero {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #173555 0%, #2D4F7A 45%, #3e7a28 75%, #6CB53F 100%);
+    color: #fff;
+    border-radius: 30px;
+    padding: 4.25rem 4rem;
+    box-shadow: 0 20px 50px rgba(23, 53, 85, 0.18);
+  }
+
+  .hero::before,
+  .hero::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.08);
+    pointer-events: none;
+  }
+
+  .hero::before {
+    width: 280px;
+    height: 280px;
+    top: -110px;
+    right: -80px;
+  }
+
+  .hero::after {
+    width: 180px;
+    height: 180px;
+    bottom: -70px;
+    left: -50px;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 860px;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.55rem 1rem;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.18);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 1.1rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.3rem, 4vw, 4rem);
+    line-height: 1.07;
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+
+  .hero p {
+    max-width: 720px;
+    color: rgba(255,255,255,0.9);
+    font-size: 1.05rem;
+    line-height: 1.85;
+  }
+
+  .hero-actions {
+    margin-top: 1.9rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    min-height: 50px;
+    padding: 0.9rem 1.5rem;
+    border-radius: 14px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+  }
+
+  .btn:hover { transform: translateY(-1px); }
+  .btn-orange { background: var(--orange); color: #fff; box-shadow: 0 12px 22px rgba(232,119,34,0.24); }
+  .btn-orange:hover { background: var(--orange-dark); }
+  .btn-white { background: #fff; color: var(--blue); }
+  .btn-blue { background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.26); }
+
+  .hero-points {
+    margin-top: 1.4rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .hero-points span {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.55rem 0.95rem;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.14);
+    font-size: 0.84rem;
+    font-weight: 700;
+  }
+
+  section {
+    padding: 4.5rem 5%;
+    scroll-margin-top: 110px;
+  }
+
+  .section-label {
+    display: block;
+    margin-bottom: 0.7rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--orange);
+  }
+
+  .section-title {
+    color: var(--blue);
+    font-size: clamp(1.95rem, 3vw, 3rem);
+    line-height: 1.16;
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+
+  .section-lead {
+    max-width: 800px;
+    color: var(--text-mid);
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+
+  .center { text-align: center; }
+  .center .section-lead { margin-left: auto; margin-right: auto; }
+
+  .split-grid {
+    margin-top: 2.6rem;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 1.5rem;
+    align-items: stretch;
+  }
+
+  .panel {
+    background: #fff;
+    border-radius: 24px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-soft);
+    padding: 2rem;
+  }
+
+  .check-list {
+    list-style: none;
+    margin-top: 1.3rem;
+    display: grid;
+    gap: 0.8rem;
+  }
+
+  .check-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    color: var(--text-mid);
+    font-size: 0.97rem;
+  }
+
+  .check-list li::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    margin-top: 0.45rem;
+    border-radius: 999px;
+    background: var(--orange);
+    flex-shrink: 0;
+  }
+
+  .fit-boxes {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .fit-box {
+    background: linear-gradient(180deg, #ffffff 0%, #f7fafe 100%);
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    padding: 1.4rem;
+  }
+
+  .fit-box h3 {
+    color: var(--blue);
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .fit-box p {
+    color: var(--text-mid);
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+
+  .offer-block {
+    margin-top: 2.6rem;
+  }
+
+  .offer-block-title {
+    color: var(--orange);
+    font-size: 1.45rem;
+    font-weight: 700;
+    margin-bottom: 1.4rem;
+    text-align: center;
+  }
+
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.25rem;
+  }
+
+  .offer-block .benefits-grid-top {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .offer-block .benefits-grid-bottom {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    margin-top: 1.25rem;
+  }
+
+  .offer-block .benefits-grid-bottom .benefit-card {
+    grid-column: span 2;
+  }
+
+  .offer-block .benefits-grid-bottom .benefit-card:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+
+  .benefit-card {
+  background: #fff;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-soft);
+  padding: 1.6rem 1.4rem;
+  padding-top: 3px;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+}
+
+  .benefit-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(232, 119, 34, 0.32);
+    box-shadow: 0 14px 30px rgba(232, 119, 34, 0.12);
+  }
+
+  .benefit-emoji {
+    font-size: 2.1rem;
+    line-height: 1;
+    margin-top: 4px;
+    margin-bottom: 0.85rem;
+    display: block;
+  }
+
+  .benefit-emoji img {
+    width: 42px;
+    height: 42px;
+    margin: 0 auto;
+  }
+
+  .benefit-card strong {
+    display: block;
+    color: var(--black);
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    line-height: 1.35;
+  }
+
+  .benefit-card p {
+    color: var(--text-mid);
+    font-size: 0.92rem;
+    line-height: 1.65;
+    margin: 0;
+  }
+
+  .requirements-card {
+    margin-top: 2.6rem;
+    background: linear-gradient(180deg, #ffffff 0%, #fff8f2 100%);
+    border: 1px solid rgba(232, 119, 34, 0.22);
+    border-radius: 24px;
+    padding: 2.2rem;
+    box-shadow: var(--shadow-soft);
+  }
+
+  .requirements-list {
+    display: grid;
+    gap: 1rem;
+    margin-top: 0.5rem;
+  }
+
+  .requirement-item {
+    display: flex;
+    gap: 0.9rem;
+    align-items: flex-start;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(232, 119, 34, 0.12);
+  }
+
+  .requirement-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .requirement-check {
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--orange);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-top: 0.1rem;
+  }
+
+  .requirement-item p {
+    color: var(--text);
+    font-size: 0.96rem;
+    line-height: 1.65;
+    margin: 0;
+  }
+
+  .jobs-grid {
+    margin-top: 2.5rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.35rem;
+  }
+
+  .job-card {
+    background: #fff;
+    border-radius: 24px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-soft);
+    padding: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    align-items: center; /* NEU: Zentriert das Icon und die Elemente horizontal */
+    text-align: center;  /* NEU: Zentriert den Text (Überschrift und Absatz) */
+  }
+
+  .job-icon {
+    min-height: 88px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    justify-content: center; /* NEU: Stellt sicher, dass das Bild auch wirklich mittig ist */
+    width: 100%; /* NEU: Gibt dem Bild-Container die volle Breite, um richtig zentrieren zu können */
+  }
+
+  .job-icon img {
+    width: 78px;
+    height: 78px;
+    object-fit: contain;
+  }
+
+  .job-card h3 {
+    color: var(--black);
+    font-size: 1.08rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .job-card p {
+    color: var(--text-mid);
+    font-size: 0.95rem;
+    line-height: 1.8;
+    flex: 1;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    justify-content: center; /* NEU: Zentriert die kleinen Tags (wie "Vollzeit", "Teilzeit") in ihrer Reihe */
+  }
+
+  .tags span {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.45rem 0.8rem;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue);
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+
+  .benefits-grid {
+    margin-top: 2.4rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+  }
+
+
+  .benefit-card h3 {
+    color: var(--black);
+    font-size: 1rem;
+    margin-bottom: 0.6rem; margin-top: 20px ;
+  }
+
+  .benefit-card p {
+    color: var(--text-mid);
+    font-size: 0.93rem;
+    line-height: 1.75;
+  }
+
+  .process-grid {
+    margin-top: 2.3rem;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .process-step {
+    background: #fff;
+    border-radius: 22px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-soft);
+    padding: 1.6rem;
+  }
+
+  /* --- NEU: Ordnet Zahl und Überschrift nebeneinander an --- */
+.step-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+/* Verhindert, dass die Überschrift eigene Abstände nach oben/unten hat und aus der Reihe tanzt */
+.step-header h3 {
+  margin: 0;
+}
+
+/* --- NEU: Die Box und die Hover-Animation --- */
+.process-step {
+  position: relative;
+  background: #ffffff;
+  padding: 1.8rem;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Wenn die Maus über die Box fährt (Hover) */
+.process-step:hover {
+  transform: translateY(-8px); /* Hebt die Box leicht nach oben an */
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1); /* Erzeugt einen weichen, edlen Schatten darunter */
+}
+
+  .step-number {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #d0d0d0;
+    color: #fff;
+    font-weight: 700;
+    margin: 0;
+  }
+
+  .process-step { text-align:center; }
+  .process-step img.step-icon { display:block; margin:0 auto 1.2rem; width:52px; height:52px; }
+
+  .process-step h3 {
+    color: var(--blue);
+    font-size: 1rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .process-step p {
+    color: var(--text-mid);
+    font-size: 0.94rem;
+    line-height: 1.75;
+  }
+
+  .contact-grid {
+    margin-top: 2.6rem;
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: 1.5rem;
+    align-items: start;
+  }
+
+  .contact-info h3,
+  .contact-form h3 {
+    color: var(--blue);
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+
+  .contact-list {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .contact-item {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .contact-item:last-child { border-bottom: none; }
+
+  .contact-item strong {
+    display: block;
+    margin-bottom: 0.3rem;
+    color: var(--text);
+    font-size: 0.82rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .contact-item span,
+  .contact-item a {
+    color: var(--text-mid);
+    font-size: 0.98rem;
+    text-decoration: none;
+  }
+
+  .contact-item a:hover { color: var(--blue); }
+
+  .contact-form {
+    background: #fff;
+    border-radius: 24px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-soft);
+    padding: 1.8rem;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.9rem;
+  }
+
+  .form-group { margin-bottom: 0.95rem; }
+
+  .form-group label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--text-mid);
+  }
+
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    width: 100%;
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    padding: 0.85rem 1rem;
+    font: inherit;
+    color: var(--text);
+    background: #fff;
+    outline: none;
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  .form-group input:focus,
+  .form-group textarea:focus,
+  .form-group select:focus {
+    border-color: var(--blue-light);
+    box-shadow: 0 0 0 4px rgba(96,150,196,0.12);
+  }
+
+  .form-group textarea {
+    resize: none;
+    min-height: 130px;
+  }
+
+  /* CUSTOM DROPDOWN */
+  .custom-select { position:relative; width:100%; }
+  .custom-select-trigger {
+    width:100%; background:#fff; border:1.5px solid var(--border); border-radius:14px;
+    padding:0.85rem 1rem; font:inherit; color:var(--text); cursor:pointer;
+    display:flex; align-items:center; justify-content:space-between;
+    transition:border-color 0.18s ease, box-shadow 0.18s ease;
+  }
+  .custom-select-trigger:hover { border-color:var(--blue-light); }
+  .custom-select.open .custom-select-trigger { border-color:var(--blue-light); box-shadow:0 0 0 4px rgba(96,150,196,0.12); border-radius:14px 14px 0 0; }
+  .custom-select-trigger .arrow { transition:transform 0.3s ease; font-size:0.7rem; color:var(--text-mid); }
+  .custom-select.open .custom-select-trigger .arrow { transform:rotate(180deg); }
+  .custom-select-options {
+    position:absolute; top:100%; left:0; right:0; z-index:50;
+    background:#fff; border:1.5px solid var(--blue-light); border-top:none;
+    border-radius:0 0 14px 14px; overflow:hidden;
+    max-height:0; opacity:0; transition:max-height 0.35s ease, opacity 0.25s ease;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+  }
+  .custom-select.open .custom-select-options { max-height:350px; opacity:1; }
+  .custom-select-option {
+    padding:0.7rem 1rem; font:inherit; color:var(--text); cursor:pointer;
+    transition:background 0.15s, padding-left 0.2s;
+  }
+  .custom-select-option:hover { background:rgba(96,150,196,0.08); padding-left:1.3rem; }
+  .custom-select-option.selected { color:var(--blue-light); font-weight:600; }
+  .custom-select-option:last-child { border-radius:0 0 12px 12px; }
+
+  .form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 0.5rem;
+  }
+
+  .footer {
+    padding: 2.6rem 5%;
+    background: #eef4fb;
+    border-top: 1px solid rgba(45,79,122,0.08);
+  }
+
+  .footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .footer p {
+    color: var(--text-mid);
+    font-size: 0.92rem;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .footer-links a {
+    text-decoration: none;
+    color: var(--blue);
+    font-weight: 700;
+    font-size: 0.92rem;
+  }
+
+  .footer-links a:hover { color: var(--orange); }
+
+  .footer-links button.cx-cookie-link {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    font-family: inherit;
+    color: var(--blue);
+    font-weight: 700;
+    font-size: 0.92rem;
+  }
+  .footer-links button.cx-cookie-link:hover { color: var(--orange); }
+
+@media (max-width: 900px) {
+    .split-grid,
+    .contact-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .process-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .benefits-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .offer-block .benefits-grid-top,
+    .offer-block .benefits-grid-bottom {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      width: 100%;
+      margin-left: 0;
+      margin-right: 0;
+    }
+
+    .offer-block .benefits-grid-bottom {
+      margin-top: 1.25rem;
+    }
+
+    .offer-block .benefits-grid-bottom .benefit-card,
+    .offer-block .benefits-grid-bottom .benefit-card:nth-child(4) {
+      grid-column: auto;
+    }
+
+    .requirements-card {
+      padding: 1.6rem 1.3rem;
+    }
+
+    .hero {
+      padding: 3.2rem 2rem;
+      border-radius: 24px;
+    }
+  }
+
+  @media (max-width: 760px) {
+    .topbar { font-size: 0.72rem; }
+
+    nav {
+      padding: 1rem 5%;
+      align-items: flex-start;
+      flex-direction: column;
+    }
+
+    .nav-links {
+      width: 100%;
+      gap: 0.5rem;
+    }
+
+    .nav-links li {
+      width: 100%;
+    }
+
+    .nav-links a {
+      width: 100%;
+      justify-content: center;
+      padding: 0.9rem 1rem;
+      background: #fff;
+      border: 1px solid var(--border);
+    }
+
+    .nav-links .nav-primary {
+      border-color: transparent;
+    }
+
+    .form-row {
+      grid-template-columns: 1fr;
+    }
+
+    section,
+    .hero-shell,
+    .topbar,
+    .footer {
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+  }
+
+  /* === BURGER MENU === */
+  .burger {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.7rem;
+    cursor: pointer;
+    color: var(--blue, #2D4F7A);
+    padding: 0.3rem 0.5rem;
+    line-height: 1;
+    z-index: 1100;
+  }
+  /* Dark overlay for mobile menu */
+  .nav-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+    z-index: 999;
+    opacity: 0;
+    animation: navOverlayIn 0.25s ease forwards;
+  }
+  @keyframes navOverlayIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+  @keyframes navCardIn {
+    from { opacity: 0; transform: translate(-50%, -50%) scale(0.94); }
+    to   { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  }
+  /* While menu is open, lift the header (which contains .nav-links)
+     above the overlay so the card and its links remain clickable.
+     Also disable backdrop-filter so the header stops acting as a
+     containing block for the fixed-position menu card. */
+  body.menu-open header {
+    z-index: 1500;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  @media (max-width: 1100px) {
+    .burger {
+      display: block;
+      margin-left: auto;
+      flex-shrink: 0;
+      align-self: center;
+    }
+    nav {
+      gap: 0;
+      height: 70px;
+      min-height: 0;
+      padding: 0 5%;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: nowrap;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      flex-shrink: 1;
+      min-width: 0;
+    }
+    .nav-logo-images {
+      gap: 1rem;
+      flex-wrap: nowrap;
+      align-items: center;
+      justify-content: flex-start;
+    }
+    .nav-logo img { height: 80px; max-height: 80px; width: auto; display: block; }
+    .nav-links {
+      display: none;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 90%;
+      max-width: 420px;
+      max-height: 85vh;
+      overflow-y: auto;
+      background: #FFFFFF;
+      border-radius: 18px;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.28);
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: flex-start;
+      gap: 0.4rem;
+      height: auto;
+      padding: 1.2rem;
+      z-index: 1000;
+    }
+    .nav-links.open {
+      display: flex;
+      animation: navCardIn 0.28s ease forwards;
+    }
+    .nav-links li { width: 100%; text-align: center; list-style: none; }
+    .nav-links a {
+      display: block;
+      height: auto;
+      padding: 0.85rem 1.1rem;
+      font-size: 1rem;
+      font-weight: 600;
+      background: #F5F7FA;
+      color: #2A2A2A;
+      border-radius: 10px;
+      border-bottom: none;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: var(--blue-bg, #EEF4FB);
+      color: var(--blue, #2564AE);
+    }
+  }
+
+  @media (max-width: 700px) {
+    .hero { padding: 2.5rem 1.2rem; border-radius: 16px; }
+    .hero h1 { font-size: 1.6rem; }
+    .section-title { font-size: 1.4rem; }
+    .features-grid, .lcard-grid, .jobs-grid, .benefits-grid { grid-template-columns: 1fr; }
+    .offer-block .benefits-grid-top,
+    .offer-block .benefits-grid-bottom { grid-template-columns: 1fr; width: 100%; margin-left: 0; margin-right: 0; }
+    .offer-block .benefits-grid-bottom .benefit-card,
+    .offer-block .benefits-grid-bottom .benefit-card:nth-child(4) { grid-column: auto; }
+    .feat-item { flex-direction: row; }
+    section { padding: 3rem 5%; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .hero-actions { flex-direction: column; gap: 0.7rem; }
+    .btn { width: 100%; text-align: center; }
+
+    nav {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      height: 70px;
+      min-height: 0;
+      padding: 0 5%;
+      gap: 0;
+    }
+
+    .nav-logo-images {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      margin-right: auto;
+    }
+
+    .nav-logo img {
+      height: 55px;
+      max-height: 55px;
+      width: auto;
+      display: block;
+    }
+
+    .burger {
+      display: block;
+      margin-left: auto;
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1600;
+    }
+
+    .nav-links {
+      display: none;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 90%;
+      max-width: 420px;
+      max-height: 85vh;
+      overflow-y: auto;
+      background: #FFFFFF;
+      border-radius: 18px;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.28);
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: flex-start;
+      gap: 0.4rem;
+      height: auto;
+      padding: 1.2rem;
+      z-index: 1000;
+    }
+
+    .nav-links.open {
+      display: flex;
+      animation: navCardIn 0.28s ease forwards;
+    }
+
+    .nav-links li {
+      width: 100%;
+      text-align: center;
+      list-style: none;
+    }
+
+    .nav-links a {
+      display: block;
+      width: 100%;
+      height: auto;
+      padding: 0.85rem 1.1rem;
+      font-size: 1rem;
+      font-weight: 600;
+      background: #F5F7FA;
+      color: #2A2A2A;
+      border-radius: 10px;
+      border-bottom: none;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: var(--blue-bg, #EEF4FB);
+      color: var(--blue, #2564AE);
+    }
+  }
+  @media (max-width: 480px) {
+    .hero h1 { font-size: 1.35rem; }
+    .kontakt-wrap { grid-template-columns: 1fr; }
+  }
+  :root h1, :root h2, :root h3, :root h4, :root h5, :root h6 { font-family: 'Open Sans', sans-serif; }
+
+  /* COOKIE BANNER */
+  #cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0 -5px 20px rgba(0,0,0,0.1);
+    z-index: 10000;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 3px solid var(--blue);
+    animation: slideUp 0.4s ease-out;
+  }
+  @keyframes slideUp {
+    from { transform: translateY(100%); opacity: 0; }
+    to   { transform: translateY(0);   opacity: 1; }
+  }
+  #cookie-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    gap: 2rem;
+  }
+  #cookie-text { flex: 1; min-width: 260px; }
+  #cookie-text strong {
+    display: block;
+    color: #1a1a1a;
+    font-size: 0.95rem;
+    margin-bottom: 0.35rem;
+    font-family: 'Open Sans', sans-serif;
+  }
+  #cookie-text p {
+    color: #555555;
+    font-size: 0.82rem;
+    line-height: 1.6;
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 300;
+  }
+  #cookie-btns {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+  }
+  #btn-accept {
+    background: var(--blue);
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 600;
+    transition: background 0.2s;
+  }
+  #btn-accept:hover { background: #C4601A; }
+  #btn-reject {
+    background: transparent;
+    color: #555;
+    padding: 0.6rem 1.2rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Open Sans', sans-serif;
+    transition: all 0.2s;
+  }
+  #btn-reject:hover { background: #f0f0f0; color: #1a1a1a; }
+  #btn-more, .cookie-link {
+    color: var(--blue);
+    font-size: 0.82rem;
+    text-decoration: underline;
+    white-space: nowrap;
+    font-family: 'Open Sans', sans-serif;
+  }
+  #btn-more:hover, .cookie-link:hover { color: var(--orange); }
+  @media(max-width: 600px) {
+    #cookie-box { flex-direction: column; gap: 1.2rem; text-align: center; }
+    #cookie-btns { flex-direction: column; width: 100%; gap: 0.8rem; }
+    #btn-accept, #btn-reject { width: 100%; text-align: center; }
+  }
+
+  </style>
+</head>
+<body>
+
+<div class="topbar">
+  <span>Karriere bei Frontida</span>
+  <span>Backnang &middot; 07191 1877577</span>
+</div>
+
+<header>
+  <nav>
+    <div class="nav-logo">
+      <div class="nav-logo-images">
+        
+        <a href="https://frontida-pflegedienst.de">
+          <img id="nav-logo-pflegedienst" src="pflegedienst-photos/PflegedienstZeichenfläche 1.png" alt="Frontida Pflegedienst Logo">
+        </a>
+
+        <a href="index.html">
+          <img id="nav-logo-tagespflege" src="tagespflege-custom-icons/Frontida_TagespflegeZeichenfläche 1.png" alt="Frontida Tagespflege Logo">
+        </a>
+
+      </div>
+    </div>
+    
+    <ul class="nav-links">
+      <li><a href="#karriere" class="nav-primary">Karriere</a></li>
+      <li><a href="#chance">Deine Chance</a></li>
+      <li><a href="#stellen">Offene Stellen</a></li>
+      <li><a href="#vorteile">Warum Frontida</a></li>
+      <li><a href="#bewerbung">Bewerbung</a></li>
+    </ul>
+    
+    <button class="burger" aria-label="Menü öffnen" aria-expanded="false">&#9776;</button>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="hero-shell">
+    <section id="karriere" class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">Frontida Karriere</span>
+        <h1>Wir suchen Menschen,<br>die mit Herz arbeiten.</h1>
+        <p>
+          Diese Seite ist ausschließlich f&uuml;r Karriere bei Frontida gedacht.
+          Hier findest du nur das, was f&uuml;r Bewerber wichtig ist:
+          offene Stellen, Vorteile, den Bewerbungsablauf und die direkte Kontaktm&ouml;glichkeit.
+        </p>
+        <div class="hero-actions">
+          <a href="#stellen" class="btn btn-orange">Offene Stellen ansehen</a>
+          <a href="#bewerbung" class="btn btn-white">Jetzt bewerben</a>
+          <a href="tel:071911877577" class="btn btn-blue">07191 1877577 anrufen</a>
+        </div>
+        <div class="hero-points">
+          <span>Schnelle R&uuml;ckmeldung</span>
+          <span>Auch Quereinsteiger willkommen</span>
+          <span>Ausbildung m&ouml;glich</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section id="chance">
+  <div class="center">
+    <span class="section-label">Deine Chance</span>
+    <h2 class="section-title">Verstärke unser Team bei Frontida!</h2>
+    <p class="section-lead">
+      Du suchst nicht nur einen Job, sondern einen Arbeitgeber, der deine Leistung wirklich schätzt und dich fördert? 
+      Beim Pflegedienst-Tagespflege Frontida stehen unsere Mitarbeiter an erster Stelle. Wir wachsen dynamisch und suchen motivierte Verstärkung, die mit uns gemeinsam die Pflege von morgen gestaltet.
+    </p>
+    <p class="section-lead" style="margin-top:0.95rem;">
+      Was wir dir bieten (Deine Benefits):
+      Wir wissen, was du in der Pflege leistest. Deshalb bieten wir dir ein Paket, das weit über den Standard hinausgeht:
+    </p>
+   </div>
+
+  <div class="offer-block">
+    <h3 class="offer-block-title">Das bieten wir dir:</h3>
+    <div class="benefits-grid benefits-grid-top">
+      <div class="benefit-card">
+        <span class="benefit-emoji"><img src="karriere-icons/euro.svg" alt="Euro"></span>
+        <strong>Überdurchschnittliche Bezahlung</strong>
+        <p>Deine Fachkompetenz wird bei uns finanziell über dem Marktdurchschnitt honoriert.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-emoji"><img src="karriere-icons/hospital.svg" alt="Krankenhaus"></span>
+        <strong>Exklusive Zusatzkrankenversicherung</strong>
+        <p>Wir übernehmen Kosten von bis zu 900 € zusätzlich für Leistungen, die deine normale Krankenkasse nicht abdeckt (z. B. Zähne, Sehhilfen, Heilpraktiker).</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-emoji"><img src="karriere-icons/retirement.svg" alt="Rente"></span>
+        <strong>Betriebliche Altersvorsorge</strong>
+        <p>Wir unterstützen deine Zukunft mit einer Zusatz-Rentenversicherung.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-emoji"><img src="karriere-icons/kindergarten.svg" alt="Kindergarten"></span>
+        <strong>Kindergartenzuschuss</strong>
+        <p>Wir unterstützen dich aktiv bei der Vereinbarkeit von Familie und Beruf.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-emoji"><img src="karriere-icons/summer.svg" alt="Urlaub"></span>
+        <strong>Erholung &amp; Sonderurlaub</strong>
+        <p>Du startest mit 30 Urlaubstagen. Zusätzlich erhältst du Zusatzurlaub nach Betriebszugehörigkeit sowie Sonderurlaub für besondere Lebensereignisse.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-emoji"><img src="karriere-icons/gift.svg" alt="Geschenk"></span>
+        <strong>Treue zahlt sich aus</strong>
+        <p>Profitiere von attraktiven Bonus-Prämien bei langjähriger Betriebszugehörigkeit.</p>
+      </div>
+    </div>
+    <div class="benefits-grid benefits-grid-bottom">
+      <div class="benefit-card">
+        <span class="benefit-emoji"><img src="karriere-icons/car.svg" alt="Auto"></span>
+        <strong>Mobil auf Wunsch</strong>
+        <p>Wir ermöglichen dir ein Leasing-Auto (1% Regelung), damit du auch privat mobil bleibst.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-emoji"><img src="karriere-icons/bonus.svg" alt="Bonus"></span>
+        <strong>50 € Sachbezug monatlich</strong>
+        <p>Ein steuerfreies Extra jeden Monat (z. B. als Gutscheinkarte).</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-emoji"><img src="karriere-icons/progress.svg" alt="Progress"></span>
+        <strong>Zuschläge, die sich lohnen</strong>
+        <p>Attraktive Zulagen für Samstags-, Sonntags- und Feiertagsarbeit sowie Schichtzulagen.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-emoji"><img src="karriere-icons/student.svg" alt="Student"></span>
+        <strong>Deine Entwicklung</strong>
+        <p>Wir fördern dich durch interne und externe Fort- und Weiterbildungsmöglichkeiten sowie klare Aufstiegschancen.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-emoji"><img src="karriere-icons/security.svg" alt="Sicherheit"></span>
+        <strong>Sicherheit</strong>
+        <p>Genieße die wirtschaftliche Sicherheit eines stabilen und dynamisch wachsenden Unternehmens.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="requirements-card">
+    <h3 class="offer-block-title">Das bringst du mit:</h3>
+    <div class="requirements-list">
+      <div class="requirement-item">
+        <span class="requirement-check" aria-hidden="true">&#10003;</span>
+        <p>Eine abgeschlossene Ausbildung in der Pflege (Pflegefachkraft, Pflegeassistent o.ä.) oder Leidenschaft für die Arbeit mit Menschen.</p>
+      </div>
+      <div class="requirement-item">
+        <span class="requirement-check" aria-hidden="true">&#10003;</span>
+        <p>Belastbarkeit und die Fähigkeit, auch in stressigen Situationen einen kühlen Kopf zu bewahren.</p>
+      </div>
+      <div class="requirement-item">
+        <span class="requirement-check" aria-hidden="true">&#10003;</span>
+        <p>Lust zur Weiterentwicklung: Du hast Freude daran, dein Wissen zu erweitern und dich beruflich sowie persönlich mit uns weiterzuentwickeln.</p>
+      </div>
+      <div class="requirement-item">
+        <span class="requirement-check" aria-hidden="true">&#10003;</span>
+        <p>Zuverlässigkeit, Teamgeist und eine einfühlsame Art.</p>
+      </div>
+      <div class="requirement-item">
+        <span class="requirement-check" aria-hidden="true">&#10003;</span>
+        <p>Freude daran, unseren Gästen und Patienten den Alltag zu verschönern.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <section id="stellen">
+    <div class="center">
+      <span class="section-label">Offene Stellen</span>
+      <h2 class="section-title">Wo du bei uns einsteigen kannst</h2>
+      <p class="section-lead">
+        Diese Stellen sind aktuell im Fokus. Wenn du dich in einem Bereich wiederfindest,
+        kannst du dich direkt über das Formular unten oder telefonisch melden.
+      </p>
+    </div>
+
+      <!-- BEREICH SPLIT -->
+  
+  <div class="jobs-grid">
+      <article class="job-card">
+        <div class="job-icon"><img src="karriere-icons/pflegefachkraft.png" alt="Pflegefachkraft"></div>
+        <h3>Pflegefachkraft</h3>
+        <p>Für Menschen mit Fachwissen, Ruhe, Verantwortungsgefühl und echtem Herz in der Pflege.</p>
+        <div class="tags"><span>Teilzeit</span><span>Vollzeit</span><span>Fachkraft</span></div>
+      </article>
+      
+      <article class="job-card">
+        <div class="job-icon"><img src="karriere-icons/pflegehelfer.png" alt="Pflegehelfer / Betreuung"></div>
+        <h3>Pflegehelfer / Betreuung</h3>
+        <p>Auch ohne perfekten Lebenslauf. Motivation, Zuverlässigkeit und Menschlichkeit sind entscheidend.</p>
+        <div class="tags"><span>Minijob</span><span>Teilzeit</span><span>Quereinstieg</span></div>
+      </article>
+      
+      <article class="job-card">
+        <div class="job-icon"><img src="karriere-icons/hauswirtschaft.png" alt="Hauswirtschaft"></div>
+        <h3>Hauswirtschaft</h3>
+        <p>Sauberkeit, Struktur und verlässliche Unterstützung im Alltag sind hier besonders wichtig.</p>
+        <div class="tags"><span>Minijob</span><span>Teilzeit</span></div>
+      </article>
+      
+      <article class="job-card">
+        <div class="job-icon"><img src="karriere-icons/fahrer.png" alt="Fahrer"></div>
+        <h3>Fahrer</h3>
+        <p>Du bringst Menschen sicher ans Ziel und gibst ihnen unterwegs ein gutes, ruhiges Gefühl.</p>
+        <div class="tags"><span>Minijob</span><span>Teilzeit</span></div>
+      </article>
+      
+      <article class="job-card">
+        <div class="job-icon"><img src="karriere-icons/sekretariat.png" alt="Sekretariat"></div>
+        <h3>Sekretariat</h3>
+        <p>Organisation, Kommunikation und klare Abläufe im Hintergrund für ein starkes Frontida-Team.</p>
+        <div class="tags"><span>Teilzeit</span><span>Vollzeit</span></div>
+      </article>
+      
+      <article class="job-card">
+        <div class="job-icon"><img src="karriere-icons/pflegefachkraft.png" alt="Ausbildung"></div>
+        <h3>Ausbildung zur Pflegefachkraft</h3>
+        <p>Ein sinnvoller Beruf mit Zukunft, echter Begleitung und einer fairen Entwicklungsperspektive.</p>
+        <div class="tags"><span>Ausbildung</span><span>Zukunft</span><span>Übernahme möglich</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="vorteile">
+    <div class="center">
+      <span class="section-label">Warum Frontida</span>
+      <h2 class="section-title">Mehr als nur ein Arbeitsplatz</h2>
+      <p class="section-lead">Wer bei uns arbeitet, soll sich nicht nur fachlich sicher fühlen, sondern auch menschlich gut aufgehoben.</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <h3>Familiäres Team</h3>
+        <p>Wir arbeiten respektvoll, direkt und menschlich miteinander. Kein kaltes System, sondern echtes Teamgefühl.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>Klare Abläufe</h3>
+        <p>Struktur statt Chaos. Das macht den Alltag ruhiger, professioneller und angenehmer.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>Faire Modelle</h3>
+        <p>Minijob, Teilzeit, Vollzeit oder Ausbildung &ndash; wir schauen gemeinsam, welches Modell sinnvoll ist.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>Entwicklung</h3>
+        <p>Wer sich einbringen will, bekommt Perspektive, Vertrauen und Raum für Wachstum.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="bewerbung">
+  <div class="center">
+    <span class="section-label">Bewerbungsablauf</span>
+    <h2 class="section-title">Schnell. Direkt. Persönlich.</h2>
+    <p class="section-lead">
+      Du brauchst keine komplizierte Bewerbung. Wenn du Interesse hast, melde dich einfach direkt.
+    </p>
+  </div>
+  
+  <div class="process-grid">
+    <div class="process-step">
+      <div class="step-number">1</div>
+      <img class="step-icon" src="karriere-icons/interest.svg" alt="Interesse zeigen">
+      <div class="step-header">
+        <h3>Interesse zeigen</h3>
+      </div>
+      <p>Schick uns kurz deine Kontaktdaten und sag, für welche Stelle du dich interessierst.</p>
+    </div>
+
+    <div class="process-step">
+      <div class="step-number">2</div>
+      <img class="step-icon" src="karriere-icons/speak.svg" alt="Kurz sprechen">
+      <div class="step-header">
+        <h3>Kurz sprechen</h3>
+      </div>
+      <p>Wir melden uns zeitnah zurück und klären die wichtigsten Punkte in Ruhe.</p>
+    </div>
+
+    <div class="process-step">
+      <div class="step-number">3</div>
+      <img class="step-icon" src="karriere-icons/deal.svg" alt="Kennenlernen">
+      <div class="step-header">
+        <h3>Kennenlernen</h3>
+      </div>
+      <p>Wenn es fachlich und menschlich passt, lernen wir uns persönlich kennen.</p>
+    </div>
+  </div>
+</section>
+
+  <section>
+    <span class="section-label">Kontakt & Bewerbung</span>
+    <h2 class="section-title">Jetzt bei Frontida bewerben</h2>
+    <p class="section-lead">
+      Diese Kontaktmöglichkeit ist ausschließlich für Karriere und Bewerbungen gedacht.
+    </p>
+    <div class="contact-grid">
+      <div class="panel contact-info">
+        <h3>Direkter Kontakt</h3>
+        <div class="contact-list">
+          <div class="contact-item">
+            <strong>Telefon</strong>
+            <a href="tel:071911877577">07191 1877577</a>
+          </div>
+          <div class="contact-item">
+            <strong>E-Mail</strong>
+            <a href="mailto:Info@frontida-Pflegedienst.de">info@frontida-pflegedienst.de</a>
+          </div>
+          <div class="contact-item">
+            <strong>Adresse</strong>
+            <span>Kuchengrund 10<br>71522 Backnang</span>
+          </div>
+          <div class="contact-item">
+            <strong>Erreichbarkeit</strong>
+            <span>Montag bis Freitag<br>08:00 bis 17:00 Uhr</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <h3>Schnellbewerbung</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="kontakt-vorname">Vorname</label>
+            <input id="kontakt-vorname" type="text" placeholder="Vorname">
+          </div>
+          <div class="form-group">
+            <label for="kontakt-nachname">Nachname</label>
+            <input id="kontakt-nachname" type="text" placeholder="Nachname">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="kontakt-telefon">Telefon</label>
+          <input id="kontakt-telefon" type="tel" placeholder="Ihre Telefonnummer">
+        </div>
+        <div class="form-group">
+          <label for="kontakt-email">E-Mail</label>
+          <input id="kontakt-email" type="email" placeholder="Ihre E-Mail-Adresse">
+        </div>
+        <div class="form-group">
+          <label for="kontakt-anliegen">Stelle</label>
+          <select id="kontakt-anliegen" class="custom-select-hidden" style="display:none">
+            <option>Pflegefachkraft</option>
+            <option>Pflegehelfer / Betreuung</option>
+            <option>Hauswirtschaft</option>
+            <option>Fahrer</option>
+            <option>Sekretariat</option>
+            <option>Ausbildung zur Pflegefachkraft</option>
+            <option>Allgemeine Karriere-Anfrage</option>
+          </select>
+          <div class="custom-select">
+            <div class="custom-select-trigger"><span>Pflegefachkraft</span><span class="arrow">&#9660;</span></div>
+            <div class="custom-select-options">
+              <div class="custom-select-option selected" data-value="Pflegefachkraft">Pflegefachkraft</div>
+              <div class="custom-select-option" data-value="Pflegehelfer / Betreuung">Pflegehelfer / Betreuung</div>
+              <div class="custom-select-option" data-value="Hauswirtschaft">Hauswirtschaft</div>
+              <div class="custom-select-option" data-value="Fahrer">Fahrer</div>
+              <div class="custom-select-option" data-value="Sekretariat">Sekretariat</div>
+              <div class="custom-select-option" data-value="Ausbildung zur Pflegefachkraft">Ausbildung zur Pflegefachkraft</div>
+              <div class="custom-select-option" data-value="Allgemeine Karriere-Anfrage">Allgemeine Karriere-Anfrage</div>
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="kontakt-nachricht">Nachricht</label>
+          <textarea id="kontakt-nachricht" placeholder="Kurze Nachricht zu Ihrer Bewerbung oder Ihrem Interesse"></textarea>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-orange" type="button" id="btn-send-mail">Per E-Mail senden</button>
+          <button class="btn btn-white" type="button" id="btn-send-whatsapp">Per WhatsApp senden</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <span>© 2026 Frontida Pflegedienst. Alle Rechte vorbehalten.</span>
+    <p>Karriere bei Frontida &middot; ausschließlich Bewerbungen, Stellen und Karriere-Inhalte</p>
+    <div class="footer-links">
+      <button type="button" class="cx-cookie-link">Cookie-Einstellungen</button>
+      <a href="datenschutz.html">Datenschutz</a>
+      <a href="impressum.html">Impressum</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function buildCareerMessage() {
+    var vorname = document.getElementById('kontakt-vorname').value.trim();
+    var nachname = document.getElementById('kontakt-nachname').value.trim();
+    var telefon = document.getElementById('kontakt-telefon').value.trim();
+    var email = document.getElementById('kontakt-email').value.trim();
+    var stelle = document.getElementById('kontakt-anliegen').value;
+    var nachricht = document.getElementById('kontakt-nachricht').value.trim();
+
+    return [
+      'Karriere bei Frontida',
+      '',
+      'Vorname: ' + (vorname || '-'),
+      'Nachname: ' + (nachname || '-'),
+      'Telefon: ' + (telefon || '-'),
+      'E-Mail: ' + (email || '-'),
+      'Interesse an: ' + (stelle || '-'),
+      '',
+      'Nachricht:',
+      nachricht || '-'
+    ].join('\n');
+  }
+
+  function sendBewerbungMail() {
+    // Kurzer Check: Vorname und Telefon müssen ausgefüllt sein
+    if (!document.getElementById('kontakt-vorname').value.trim() || !document.getElementById('kontakt-telefon').value.trim()) {
+      alert("Bitte füllen Sie mindestens Ihren Vornamen und Ihre Telefonnummer aus, damit wir Sie erreichen können.");
+      return; 
+    }
+
+    var subject = encodeURIComponent('Bewerbung - Karriere bei Frontida');
+    var body = encodeURIComponent(buildCareerMessage());
+    window.location.href = 'mailto:Info@frontida-Pflegedienst.de?subject=' + subject + '&body=' + body;
+  }
+
+  function sendBewerbungWhatsApp() {
+    // Auch hier: Kurzer Check vor dem Versand
+    if (!document.getElementById('kontakt-vorname').value.trim() || !document.getElementById('kontakt-telefon').value.trim()) {
+      alert("Bitte füllen Sie mindestens Ihren Vornamen und Ihre Telefonnummer aus, damit wir Sie erreichen können.");
+      return;
+    }
+
+    var message = encodeURIComponent(buildCareerMessage());
+    window.open('https://wa.me/4971911877577?text=' + message, '_blank', 'noopener');
+  }
+
+  // Button event listeners (moved from inline onclick attributes)
+  document.getElementById('btn-send-mail').addEventListener('click', sendBewerbungMail);
+  document.getElementById('btn-send-whatsapp').addEventListener('click', sendBewerbungWhatsApp);
+
+  // Image error handlers (moved from inline onerror attributes)
+  (function() {
+    var imgPflegedienst = document.getElementById('nav-logo-pflegedienst');
+    if (imgPflegedienst) {
+      imgPflegedienst.addEventListener('error', function() { this.style.display = 'none'; });
+      if (imgPflegedienst.complete && imgPflegedienst.naturalWidth === 0) imgPflegedienst.dispatchEvent(new Event('error'));
+    }
+    var imgTagespflege = document.getElementById('nav-logo-tagespflege');
+    if (imgTagespflege) {
+      imgTagespflege.addEventListener('error', function() { this.style.display = 'none'; });
+      if (imgTagespflege.complete && imgTagespflege.naturalWidth === 0) imgTagespflege.dispatchEvent(new Event('error'));
+    }
+  })();
+</script>
+
+
+<script>
+(function(){
+  var burger = document.querySelector('.burger');
+  var nav = document.querySelector('.nav-links');
+  if (!burger || !nav) return;
+  var overlay = null;
+
+  function openMenu(){
+    nav.classList.add('open');
+    document.body.classList.add('menu-open');
+    burger.setAttribute('aria-expanded', 'true');
+    burger.innerHTML = '&times;';
+    document.body.style.overflow = 'hidden';
+    if (!overlay) {
+      overlay = document.createElement('div');
+      overlay.className = 'nav-overlay';
+      overlay.addEventListener('click', closeMenu);
+      document.body.appendChild(overlay);
+    }
+  }
+  function closeMenu(){
+    nav.classList.remove('open');
+    document.body.classList.remove('menu-open');
+    burger.setAttribute('aria-expanded', 'false');
+    burger.innerHTML = '&#9776;';
+    document.body.style.overflow = '';
+    if (overlay) {
+      overlay.remove();
+      overlay = null;
+    }
+  }
+
+  burger.addEventListener('click', function(){
+    if (nav.classList.contains('open')) closeMenu();
+    else openMenu();
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', closeMenu);
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('open')) closeMenu();
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var linkMap = {};
+  document.querySelectorAll('.nav-links a[href^="#"]').forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    if (id) linkMap[id] = a;
+  });
+  var sections = Object.keys(linkMap)
+    .map(function(id){ return document.getElementById(id); })
+    .filter(Boolean);
+  if (!sections.length || !('IntersectionObserver' in window)) return;
+
+  function setActive(id){
+    Object.keys(linkMap).forEach(function(k){
+      linkMap[k].classList.toggle('active', k === id);
+    });
+  }
+
+  var visible = new Map();
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if (entry.isIntersecting) visible.set(entry.target.id, entry.intersectionRatio);
+      else visible.delete(entry.target.id);
+    });
+    if (visible.size === 0) return;
+    var topId = null, topRatio = -1;
+    visible.forEach(function(ratio, id){
+      if (ratio > topRatio) { topRatio = ratio; topId = id; }
+    });
+    if (topId) setActive(topId);
+  }, { rootMargin: '-100px 0px -50% 0px', threshold: [0, 0.25, 0.5, 0.75, 1] });
+
+  sections.forEach(function(s){ observer.observe(s); });
+})();
+</script>
+
+<!-- COOKIE BANNER -->
+<div id="cookie-banner" style="display:none;">
+  <div id="cookie-box">
+    <div id="cookie-text">
+        <strong>Diese Website verwendet Cookies</strong>
+      <p>Wir verwenden ausschließlich notwendige Cookies für Ihre Auswahl. Externe Inhalte wie Google Maps laden wir zusätzlich nur dann, wenn Sie die Karte aktiv anklicken.</p>
+    </div>
+    <div id="cookie-btns">
+      <button id="btn-accept">Akzeptieren</button>
+      <button id="btn-reject" type="button">Ablehnen</button>
+      <a href="impressum.html" class="cookie-link">Impressum</a>
+      <a href="datenschutz.html" id="btn-more">Datenschutz</a>
+    </div>
+  </div>
+</div>
+
+<script>
+function openCookieSettings() {
+  const banner = document.getElementById('cookie-banner');
+  if (banner) banner.style.display = 'flex';
+}
+
+function acceptCookies() {
+  const banner = document.getElementById('cookie-banner');
+  if (banner) banner.style.display = 'none';
+  localStorage.setItem('cookie-consent', 'accepted');
+}
+
+function rejectCookies() {
+  const banner = document.getElementById('cookie-banner');
+  if (banner) banner.style.display = 'none';
+  localStorage.setItem('cookie-consent', 'rejected');
+}
+
+document.getElementById('btn-accept').addEventListener('click', acceptCookies);
+document.getElementById('btn-reject').addEventListener('click', rejectCookies);
+document.querySelectorAll('.cx-cookie-link').forEach(function(btn) {
+  btn.addEventListener('click', openCookieSettings);
+});
+
+window.addEventListener('load', function() {
+  if (!localStorage.getItem('cookie-consent')) {
+    setTimeout(function() {
+      document.getElementById('cookie-banner').style.display = 'flex';
+    }, 1000);
+  }
+});
+
+/* Custom Dropdown */
+(function() {
+  document.querySelectorAll('.custom-select').forEach(function(select) {
+    var trigger = select.querySelector('.custom-select-trigger');
+    var options = select.querySelectorAll('.custom-select-option');
+    var hidden = select.parentElement.querySelector('.custom-select-hidden');
+
+    trigger.addEventListener('click', function(e) {
+      e.stopPropagation();
+      document.querySelectorAll('.custom-select.open').forEach(function(s) {
+        if (s !== select) s.classList.remove('open');
+      });
+      select.classList.toggle('open');
+    });
+
+    options.forEach(function(option) {
+      option.addEventListener('click', function() {
+        options.forEach(function(o) { o.classList.remove('selected'); });
+        option.classList.add('selected');
+        trigger.querySelector('span:first-child').textContent = option.getAttribute('data-value');
+        if (hidden) hidden.value = option.getAttribute('data-value');
+        select.classList.remove('open');
+      });
+    });
+  });
+
+  document.addEventListener('click', function() {
+    document.querySelectorAll('.custom-select.open').forEach(function(s) {
+      s.classList.remove('open');
+    });
+  });
+})();
+</script>
+</body>
+</html>

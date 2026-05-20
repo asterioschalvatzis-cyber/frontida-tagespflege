@@ -1,0 +1,2488 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Liebevolle Tagespflege in Backnang mit Fahrdienst, Aktivierung, Mahlzeiten und persoenlicher Betreuung.">
+<meta property="og:title" content="Frontida Tagespflege – Haus der Geborgenheit">
+<meta property="og:description" content="Liebevolle Tagespflege in Backnang mit Fahrdienst, Aktivierung, Mahlzeiten und persoenlicher Betreuung.">
+<meta property="og:url" content="https://www.frontida-pflegedienst.de/index.html">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#E87722">
+<title>Frontida Tagespflege – Haus der Geborgenheit</title>
+
+<style>
+   @font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 400; src: url('fonts/Open-Sans.woff2') format('woff2');
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Open Sans', sans-serif;
+}
+  :root {
+    --orange:       #F47522;
+    --orange-bg:    #FEF4EC;
+    --green:        #6CB53F;
+    --green-mid:    #52A030;
+    --gray-bg:      #F5F7FA;
+    --gray-light:   #EDF0F4;
+    --text:         #4E5151;
+    --text-mid:     #555;
+    --text-light:   #888;
+    --border:       #DDE2E9;
+    --white:        #FFFFFF;
+    --shadow:       0 2px 16px rgba(0,0,0,0.08);
+    --shadow-hover: 0 8px 32px rgba(0,0,0,0.14);
+  }
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Open Sans', sans-serif;
+    color: #4E5151;
+    background: var(--white);
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* TOP BAR */
+  .topbar {
+    background: #6CB53F;
+    color: rgba(255,255,255,0.85);
+    font-size: 0.8rem;
+    padding: 0.45rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .topbar a { color: #fff; text-decoration: none; font-weight: 700; }
+  .topbar a:hover { color: #4A8A28; }
+
+  /* NAV */
+  header {
+    position: sticky; top: 0; z-index: 200;
+    background: var(--white);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  }
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    height: 100px;
+  }
+  .nav-logo { display: flex; align-items: center; }
+  .nav-logo img { height:130px; display:block; }
+  .nav-logo-text {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--orange);
+    line-height: 1.2;
+  }
+  .nav-logo-text span { color: var(--green); display: block; font-size: 0.75rem; font-weight: 400; letter-spacing: 0.05em; }
+  .nav-links {
+    display: flex;
+    list-style: none;
+    gap: 0;
+    height: 100px;
+    align-items: center;
+  }
+  .nav-links a {
+    display: flex; align-items: center;
+    height: 100px;
+    padding: 0 1rem;
+    text-decoration: none;
+    color: var(--text);
+    font-size: 0.84rem;
+    font-weight: 600;
+    transition: color 0.2s;
+    white-space: nowrap;
+    border-bottom: 3px solid transparent;
+  }
+  .nav-links a:hover { color: var(--orange); border-bottom-color: var(--orange); }
+  .nav-links a.active { color: var(--orange); border-bottom-color: var(--orange); }
+  .nav-cta { background: var(--orange); border-radius: 6px; margin-left: 0.5rem; }
+  .nav-links a.nav-cta { color: white; transition: background 0.2s; }
+
+  /* HERO */
+  .hero {
+    position: relative;
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+  .hero-img {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+  }
+  .hero-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(20,40,10,0.65) 0%, rgba(20,40,10,0.22) 55%, rgba(108,181,63,0.12) 100%);
+  }
+  .hero-content {
+    position: relative; z-index: 1;
+    padding: 90px 5%;
+    max-width: 680px;
+  }
+  .hero-tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.4);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.35rem 1rem;
+    border-radius: 4px;
+    margin-bottom: 1.2rem;
+  }
+  .hero h1 {
+    font-size: clamp(1.9rem, 4vw, 2.9rem);
+    color: white;
+    line-height: 1.2;
+    margin-bottom: 1.2rem;
+    font-weight: 600;
+  }
+  .hero p {
+    color: rgba(255,255,255,0.88);
+    font-size: 1rem;
+    font-weight: 300;
+    margin-bottom: 2rem;
+    max-width: 540px;
+    line-height: 1.8;
+  }
+  .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .btn-orange {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    background: var(--orange);
+    color: white;
+    padding: 0.8rem 1.8rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: background 0.2s, transform 0.15s;
+    border: none; cursor: pointer; font-family: 'Open Sans', sans-serif;
+  }
+  .btn-orange:hover { background: var(--orange); transform: translateY(-1px); }
+  .btn-white {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    background: white;
+    color: var(--green);
+    padding: 0.8rem 1.8rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: background 0.2s, transform 0.15s;
+  }
+  .btn-white:hover { background: var(--gray-light); transform: translateY(-1px); }
+
+  /* FEATURES STRIP */
+  .features-strip {
+    background: #F5FAF0;
+    border-top: 3px solid #6CB53F;
+    border-bottom: 3px solid #e8f0e0;
+    padding: 3rem 5%;
+  }
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+  }
+  .feat-item {
+    display: flex; gap: 1rem; align-items: flex-start;
+  }
+  .feat-icon {
+    width: 48px; height: 48px;
+    background: rgba(108,181,63,0.15);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.4rem;
+    flex-shrink: 0;
+    border: 1px solid rgba(108,181,63,0.3);
+  }
+  .features-grid .feat-item:nth-child(1) .feat-icon,
+  .features-grid .feat-item:nth-child(2) .feat-icon,
+  .features-grid .feat-item:nth-child(3) .feat-icon,
+  .features-grid .feat-item:nth-child(4) .feat-icon {
+    width: 64px;
+    height: 64px;
+    background-color: transparent;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    border: none;
+    border-radius: 0;
+    font-size: 0;
+  }
+  .feat-icon img { width: 56px; height: 56px; object-fit: contain; }
+  .feat-item h4 {
+    font-size: 0.93rem;
+    font-weight: 700;
+    color: #232323;
+    margin-bottom: 0.3rem;
+  }
+  .feat-item p {
+    font-size: 0.82rem;
+    color: #5A6B52;
+    font-weight: 300;
+    line-height: 1.6;
+  }
+
+  /* GENERIC */
+  section { padding: 80px 5%; }
+  .section-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 0.6rem;
+    display: block;
+  }
+  h2.section-title {
+    font-size: clamp(1.65rem, 3vw, 2.3rem);
+    color: var(--green);
+    line-height: 1.25;
+    margin-bottom: 1rem;
+    font-weight: 600;
+  }
+  .section-lead {
+    color: var(--text-mid);
+    font-size: 0.98rem;
+    font-weight: 300;
+    max-width: 640px;
+    line-height: 1.8;
+  }
+  .center { text-align: center; }
+  .center .section-lead { margin: 0 auto; }
+
+  /* CHECK LIST */
+  .check-list { list-style: none; margin: 1.2rem 0 2rem; }
+  .check-list li {
+    padding: 0.45rem 0;
+    font-size: 0.92rem;
+    color: var(--text-mid);
+    display: flex; align-items: flex-start; gap: 0.7rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .check-list li:last-child { border-bottom: none; }
+  .check-list li::before {
+    content: '✓';
+    color: var(--orange);
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  /* SPLIT */
+  .split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .split.reverse { direction: rtl; }
+  .split.reverse > * { direction: ltr; }
+  .split-img {
+    border-radius: 12px;
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    box-shadow: var(--shadow);
+  }
+
+  /* VERSPRECHEN redesign */
+  #versprechen { background: linear-gradient(160deg, #fef4ec 0%, #ffffff 100%); }
+  .vp-img { border-left: 4px solid var(--orange) !important; border-radius: 16px !important; box-shadow: 0 8px 32px rgba(244,117,34,0.14) !important; }
+  .vp-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; margin: 1.4rem 0 1.5rem; }
+  .vp-card { background: #fff; border: 1px solid #fde0c8; border-radius: 10px; padding: 0.85rem 1rem; display: flex; align-items: flex-start; gap: 0.7rem; box-shadow: 0 2px 8px rgba(244,117,34,0.07); font-size: 0.88rem; color: var(--text-mid); line-height: 1.5; }
+  .vp-card svg { flex-shrink: 0; margin-top: 1px; }
+  .vp-stats { display: flex; border-top: 1px solid #fde0c8; border-bottom: 1px solid #fde0c8; margin: 0 0 1.6rem; padding: 1.1rem 0; }
+  .vp-stat { flex: 1; text-align: center; }
+  .vp-stat + .vp-stat { border-left: 1px solid #fde0c8; }
+  .vp-stat strong { display: block; font-size: 1.15rem; font-weight: 700; color: var(--orange); }
+  .vp-stat span { font-size: 0.77rem; color: var(--text-mid); }
+  .vp-btn { display: flex; justify-content: center; width: 100%; box-sizing: border-box; }
+
+  /* KOSTEN */
+  #kosten { background: var(--white); }
+  .kosten-cards { display: grid; grid-template-columns: repeat(5,1fr); gap: 1rem; margin: 2.5rem 0 1.5rem; }
+  .kosten-card { background: var(--white); border: 1.5px solid var(--border); border-radius: 12px; padding: 1.8rem 1rem; text-align: center; box-shadow: var(--shadow); display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
+  .kosten-card.featured { border: 2px solid var(--orange); box-shadow: 0 4px 24px rgba(244,117,34,0.18); }
+  .kosten-card.entlastung { border: 2px solid var(--green); background: rgba(108,181,63,0.07); }
+  .kosten-grade { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-mid); }
+  .kosten-card.featured .kosten-grade { color: var(--orange); }
+  .kosten-card.entlastung .kosten-grade { color: var(--green); }
+  .kosten-amount { font-size: 2rem; font-weight: 700; color: var(--green); line-height: 1.2; }
+  .kosten-amount.orange { color: var(--orange); }
+  .kosten-sub { font-size: 0.82rem; color: var(--text-mid); text-align: center; line-height: 1.4; }
+  .kosten-tip { background: rgba(108,181,63,0.07); border-left: 4px solid var(--green); border-radius: 12px; padding: 1.5rem 1.8rem; margin: 0.5rem 0 1rem; }
+  .kosten-tip-title { font-size: 0.97rem; font-weight: 700; color: var(--text); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.6rem; }
+  .kosten-tip p { font-size: 0.9rem; color: var(--text-mid); line-height: 1.75; font-weight: 300; margin: 0 0 1rem; }
+  .kosten-note { font-size: 0.77rem; color: var(--text-light); margin-top: 1rem; font-weight: 300; }
+  @media (max-width: 860px) { .kosten-cards { grid-template-columns: repeat(2,1fr); } }
+  @media (max-width: 480px) { .kosten-cards { grid-template-columns: 1fr; } }
+
+  /* FAQ */
+  #faq { background: var(--gray-bg); }
+  .faq-list { max-width: 1040px; margin: 2.5rem auto 0; display: flex; flex-direction: column; gap: 0.75rem; }
+  .faq-item { background: var(--white); border-left: 4px solid var(--orange); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); }
+  .faq-item.open { background: #fff8f3; box-shadow: var(--shadow-hover); }
+  .faq-btn { width: 100%; display: flex; align-items: center; gap: 1rem; padding: 1.25rem 1.5rem; background: none; border: none; cursor: pointer; text-align: left; font-family: 'Open Sans', sans-serif; font-size: 0.97rem; font-weight: 700; color: var(--text); line-height: 1.4; }
+  .faq-btn:hover { color: var(--orange); }
+  .faq-q { flex: 1; }
+  .faq-icon { flex-shrink: 0; width: 20px; height: 20px; color: var(--orange); transition: transform 0.35s ease; }
+  .faq-item.open .faq-icon { transform: rotate(180deg); }
+  .faq-body { height: 0; overflow: hidden; padding: 0 1.5rem; font-size: 0.9rem; color: var(--text-mid); line-height: 1.8; font-weight: 300; transition: height 0.35s ease; }
+  .faq-inner { padding: 0.2rem 0 1.35rem; }
+  .faq-body a { color: var(--orange); font-weight: 600; text-decoration: none; }
+  .faq-body a:hover { text-decoration: underline; }
+
+  /* FAHRDIENST */
+  #fahrdienst { background: linear-gradient(140deg, #fff8f3 0%, #feeee0 55%, #fffaf6 100%); }
+  .fd-pills { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.4rem 0 1.8rem; }
+  .fd-pill { font-size: 0.78rem; font-weight: 600; color: var(--orange); border: 1.5px solid var(--orange); border-radius: 99px; padding: 0.28rem 0.85rem; background: rgba(244,117,34,0.07); white-space: nowrap; }
+  .fd-card { background: var(--white); border-radius: 18px; box-shadow: 0 8px 40px rgba(244,117,34,0.13); padding: 2rem; display: flex; flex-direction: column; gap: 0; }
+  .fd-row { display: flex; align-items: center; gap: 1rem; padding: 1.15rem 0; }
+  .fd-row:first-child { padding-top: 0; }
+  .fd-row:last-child { padding-bottom: 0; }
+  .fd-divider { border: none; border-top: 1px solid var(--border); margin: 0; }
+  .fd-icon { flex-shrink: 0; margin-top: 1px; }
+  .fd-row-text strong { display: block; font-size: 0.93rem; font-weight: 700; color: var(--text); margin-bottom: 0.2rem; }
+  .fd-row-text span { font-size: 0.97rem; color: var(--text-mid); font-weight: 300; line-height: 1.6; }
+
+  /* AKTIVITÄTEN */
+  .aktiv-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 1.4rem;
+    margin-top: 3rem;
+  }
+  .aktiv-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+    transition: all 0.25s;
+    box-shadow: var(--shadow);
+  }
+  .aktiv-card:hover {
+    border-color: var(--orange);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+  }
+  .aktiv-icon {
+    width: 74px;
+    height: 74px;
+    margin: 0 auto 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+  }
+  .aktiv-icon img {
+    width: 74px;
+    height: 74px;
+    object-fit: contain;
+  }
+  .aktiv-grid .aktiv-card:nth-child(1) .aktiv-icon,
+  .aktiv-grid .aktiv-card:nth-child(2) .aktiv-icon,
+  .aktiv-grid .aktiv-card:nth-child(3) .aktiv-icon,
+  .aktiv-grid .aktiv-card:nth-child(4) .aktiv-icon,
+  .aktiv-grid .aktiv-card:nth-child(5) .aktiv-icon {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    font-size: 0;
+  }
+  .aktiv-grid .aktiv-card:nth-child(1) .aktiv-icon { background-image: url('tagespflege-icons/gedaechtnistraining.png?v=20260411-tagespflegeicons-v2'); }
+  .aktiv-grid .aktiv-card:nth-child(2) .aktiv-icon { background-image: url('tagespflege-icons/kreativ-angebote.png?v=20260411-tagespflegeicons-v2'); }
+  .aktiv-grid .aktiv-card:nth-child(3) .aktiv-icon { background-image: url('tagespflege-icons/musik-singen.png?v=20260411-tagespflegeicons-v2'); }
+  .aktiv-grid .aktiv-card:nth-child(4) .aktiv-icon { background-image: url('tagespflege-icons/bewegung-gymnastik.png?v=20260411-tagespflegeicons-v2'); }
+  .aktiv-grid .aktiv-card:nth-child(5) .aktiv-icon { background-image: url('tagespflege-icons/erzaehlcafe.png?v=20260411-tagespflegeicons-v2'); }
+  .aktiv-card h4 { font-size: 0.88rem; font-weight: 700; color: var(--green); margin-bottom: 0.3rem; }
+  .aktiv-card p { font-size: 0.8rem; color: var(--text-light); font-weight: 300; }
+
+  /* LEISTUNGEN CARDS */
+  .leistungen-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Zwingt die 6 Boxen in ein 3x2 Raster */
+    gap: 2rem; 
+    margin-top: 3rem;
+  }
+  /* Anpassung für Tablets (2 Boxen nebeneinander) */
+@media (max-width: 992px) {
+  .leistungen-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+/* Anpassung für Handys (Alle Boxen untereinander) */
+@media (max-width: 768px) {
+  .leistungen-grid {
+    grid-template-columns: 1fr;
+  }
+}
+  .lcard {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    transition: all 0.3s;
+    display: flex; flex-direction: column;
+  }
+  .lcard:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); }
+  .lcard-img { width: 100%; height: 210px; object-fit: cover; }
+  .lcard-body { padding: 1.5rem; 
+  flex: 1; 
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; /* Schiebt das Icon perfekt in die Mitte */
+  text-align: center;  /* Zentriert die Überschrift und den Fließtext */ }
+  .lcard-icon {
+    width: 42px; height: 42px;
+    background: var(--orange-bg);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem;
+    margin-bottom: 0.9rem;
+    border: 1px solid rgba(232,119,34,0.2);
+  }
+  .lcard-icon.has-visual {
+    width: 74px;
+    height: 74px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+  }
+  .lcard-icon.has-visual img {
+    width: 74px;
+    height: 74px;
+    object-fit: contain;
+  }
+  .leistungen-grid .lcard:nth-child(1) .lcard-icon,
+  .leistungen-grid .lcard:nth-child(3) .lcard-icon,
+  .leistungen-grid .lcard:nth-child(5) .lcard-icon {
+    width: 74px;
+    height: 74px;
+    background-color: transparent;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    border: none;
+    border-radius: 0;
+    font-size: 0;
+    padding: 0;
+  }
+  .leistungen-grid .lcard:nth-child(1) .lcard-icon { background-image: url('tagespflege-icons/fahrdienst.png?v=20260411-tagespflegeicons-v2'); }
+  .leistungen-grid .lcard:nth-child(3) .lcard-icon { background-image: url('tagespflege-icons/kreativ-angebote.png?v=20260411-tagespflegeicons-v2'); }
+  .leistungen-grid .lcard:nth-child(5) .lcard-icon { background-image: url('tagespflege-icons/individuelle-betreuung.png?v=20260411-tagespflegeicons-v2'); }
+  .lcard h3 { font-size: 0.97rem; font-weight: 700; color: var(--green); margin-bottom: 0.5rem; line-height: 1.3; }
+  .lcard p { font-size: 0.86rem; color: var(--text-mid); font-weight: 300; line-height: 1.7; flex: 1; }
+  .lcard-link {
+    display: inline-flex; align-items: center; gap: 0.3rem;
+    margin-top: 1.1rem;
+    color: var(--orange);
+    font-size: 0.84rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: gap 0.2s;
+  }
+  .lcard-link:hover { gap: 0.6rem; }
+
+  /* TAGESABLAUF */
+  #tagesablauf { --text: #4E5151; --text-mid: #4E5151; padding-top: 2rem; margin-top: 0; }
+  .ablauf-header { margin-bottom: 2.5rem; }
+
+  .ablauf-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 5rem;
+    align-items: flex-start;
+  }
+  .ablauf-steps { position: relative; }
+  .ablauf-steps::before {
+    content: '';
+    position: absolute;
+    left: 31px; top: 20px; bottom: 24px;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--orange), rgba(244,117,34,0.15));
+    opacity: 0.3;
+  }
+  .ablauf-item {
+    display: flex; gap: 1rem;
+    margin-bottom: 1.2rem;
+    position: relative;
+  }
+  .ablauf-dot {
+    width: 64px; height: 64px;
+    background: var(--white);
+    border: 2px solid var(--border);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+    position: relative; z-index: 1;
+    transition: border-color 0.2s;
+    cursor: default;
+  }
+  .ablauf-dot img { width: 32px; height: 32px; }
+  .ablauf-dot:hover { border-color: var(--orange); }
+  .ablauf-body { padding-top: 0.3rem; }
+  .ablauf-time {
+    font-size: 0.72rem; font-weight: 700; color: var(--orange);
+    letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.1rem;
+  }
+  .ablauf-text { font-size: 0.94rem; color: var(--text-mid); }
+
+  .ablauf-aside {
+    background: rgba(244,117,34,0.05);
+    border-top: 3px solid var(--orange);
+    border-radius: 16px;
+    padding: 2.5rem;
+    box-shadow: var(--shadow);
+    align-self: flex-start;
+    display: flex;
+    flex-direction: column;
+  }
+  .ablauf-aside h3 { font-size: 1.2rem; font-weight: 700; color: var(--text); margin-bottom: 0.75rem; }
+  .ablauf-aside > p { font-size: 0.96rem; color: var(--text-mid); font-weight: 300; line-height: 1.75; margin-bottom: 1.2rem; }
+  .aside-stats { display: flex; gap: 0.6rem; margin-bottom: 1.2rem; }
+  .aside-stat { flex: 1; border-top: 2px solid var(--orange); background: var(--white); border-radius: 8px; padding: 0.6rem 0.4rem; text-align: center; box-shadow: 0 1px 4px rgba(0,0,0,0.06); font-size: 0.77rem; font-weight: 600; color: var(--text-mid); line-height: 1.4; }
+  .aside-checks { display: flex; flex-direction: column; gap: 0.7rem; margin-bottom: 1.1rem; }
+  .aside-check-row { display: flex; align-items: flex-start; gap: 0.65rem; font-size: 0.87rem; color: var(--text-mid); font-weight: 300; line-height: 1.55; }
+  .aside-check-row svg { flex-shrink: 0; margin-top: 2px; }
+  .aside-testimonial { border-left: 3px solid #6CB641; padding: 0.7rem 1rem; margin-bottom: 1.1rem; background: rgba(108,182,65,0.06); border-radius: 0 8px 8px 0; }
+  .aside-testimonial q { display: block; font-style: italic; font-size: 0.88rem; color: var(--text); line-height: 1.65; font-weight: 300; margin-bottom: 0.35rem; quotes: none; }
+  .aside-testimonial cite { font-size: 0.75rem; color: var(--text-mid); font-style: normal; }
+  .aside-divider { border: none; border-top: 1px solid var(--border); margin: 1rem 0; }
+  .pill {
+    display: inline-flex; align-items: center;
+    background: rgba(244,117,34,0.10);
+    border: 1px solid rgba(244,117,34,0.3);
+    border-radius: 100px;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.78rem; font-weight: 600; margin: 0.2rem; color: var(--orange);
+  }
+  .aside-contact { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.8rem; }
+  .aside-contact-info p { font-size: 0.8rem; color: var(--text-mid); font-weight: 300; margin-bottom: 0.2rem; }
+  .aside-contact-info a.phone { color: var(--orange); font-size: 1rem; font-weight: 700; text-decoration: none; }
+  .aside-contact-info a.phone:hover { text-decoration: underline; }
+
+  /* SCHNUPPERTAG */
+  .schnupper-section {
+  background: linear-gradient(135deg, #E87722 0%, #C4601A 100%);
+  border-top: none;
+  border-bottom: none;
+  padding: 70px 5%;
+}
+
+.schnupper-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.schnupper-inner h2 {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  color: #ffffff; 
+  margin-bottom: 0.8rem; 
+  font-weight: 600; 
+  line-height: 1.18;
+  text-wrap: balance;
+}
+
+.schnupper-inner p { 
+  color: rgba(255,255,255,0.92); 
+  font-size: 1rem; 
+  font-weight: 400; 
+  line-height: 1.75; 
+  max-width: 46rem; 
+  margin: 0 auto; /* WICHTIG: Zentriert den Absatz selbst */
+}
+
+.schnupper-inner .section-label {
+  color: rgba(255, 255, 255, 0.96);
+  letter-spacing: 0.14em;
+  font-weight: 800;
+}
+
+.badge {
+  display: inline-flex; 
+  align-items: center; 
+  gap: 0.4rem;
+  background: rgba(255,255,255,0.14);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #ffffff;
+  font-size: 0.92rem; 
+  font-weight: 700;
+  padding: 0.7rem 1.15rem; 
+  border-radius: 100px; 
+  margin-top: 1.15rem;
+  box-shadow: 0 14px 30px rgba(0,0,0,0.08);
+}
+
+  /* KONTAKT */
+  .kontakt-wrap {
+    display: grid; grid-template-columns: 1fr 1.5fr;
+    gap: 4rem; margin-top: 3rem; align-items: start;
+  }
+  .kontakt-info h3 {
+    font-size: 1.25rem; color: #E96E10 ; margin-bottom: 1.5rem; font-weight: 600;
+  }
+  .kinfo-row {
+    display: flex; gap: 1rem; align-items: flex-start;
+    margin-bottom: 1.3rem; padding-bottom: 1.3rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .kinfo-row:last-child { border-bottom: none; }
+  .kinfo-icon {
+    width: 50px; height: 50px; background: transparent;
+    border-radius: 10px; display: flex; align-items: center;
+    justify-content: center; flex-shrink: 0;
+  }
+  .kinfo-icon img { width: 35px; height: 35px; display: block; }
+  .kinfo-body strong {
+    display: block; font-size: 0.73rem; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-light); margin-bottom: 0.2rem;
+  }
+  .kinfo-body span { color: var(--text); font-size: 0.93rem; }
+  .kinfo-body a { color: var(--orange); text-decoration: none; font-weight: 700; font-size: 0.93rem; }
+  .kinfo-body a.big { font-size: 1.15rem; }
+  .kinfo-body a:hover { text-decoration: underline; }
+  .kontakt-form-box {
+    background: var(--gray-bg); border-radius: 16px;
+    padding: 2.5rem; border: 1px solid var(--border);
+  }
+  .kontakt-form-box h3 {
+    font-size: 1.25rem; color: var(--green); margin-bottom: 1.4rem; font-weight: 600;
+  }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 0; }
+  .form-group { margin-bottom: 1rem; }
+  .form-group label {
+    display: block; font-size: 0.76rem; font-weight: 700;
+    letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-mid); margin-bottom: 0.4rem;
+  }
+  .form-group input, .form-group textarea, .form-group select {
+    width: 100%; background: white; border: 1.5px solid var(--border);
+    border-radius: 8px; padding: 0.72rem 1rem;
+    font-family: 'Open Sans', sans-serif; font-size: 0.9rem; color: var(--text);
+    outline: none; transition: border-color 0.2s; appearance: none;
+  }
+  .form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color: var(--orange); }
+  .form-group textarea { resize: none; min-height: 100px; }
+  .form-submit {
+    width: 100%; background: var(--orange); color: white; border: none;
+    padding: 0.9rem; border-radius: 8px; font-family: 'Open Sans', sans-serif;
+    font-size: 0.95rem; font-weight: 700; cursor: pointer;
+    transition: background 0.2s, transform 0.15s; margin-top: 0.5rem;
+  }
+  .form-submit:hover { background: var(--orange); transform: translateY(-1px); }
+  .form-actions { display:flex; flex-wrap:wrap; gap:0.8rem; margin-top:0.5rem; }
+  .form-actions .btn { flex:1; min-width:0; justify-content:center; padding:0.9rem 1rem; border-radius:8px; }
+
+  /* CUSTOM DROPDOWN */
+  .custom-select { position:relative; width:100%; }
+  .custom-select-trigger {
+    width:100%; background:white; border:1.5px solid var(--border); border-radius:8px;
+    padding:0.72rem 1rem; font-family:'Open Sans',sans-serif; font-size:0.9rem;
+    color:var(--text); cursor:pointer; display:flex; align-items:center;
+    justify-content:space-between; transition:border-color 0.2s;
+  }
+  .custom-select-trigger:hover { border-color:var(--orange); }
+  .custom-select.open .custom-select-trigger { border-color:var(--orange); border-radius:8px 8px 0 0; }
+  .custom-select-trigger .arrow { transition:transform 0.3s ease; font-size:0.7rem; color:var(--text-mid); }
+  .custom-select.open .custom-select-trigger .arrow { transform:rotate(180deg); }
+  .custom-select-options {
+    position:absolute; top:100%; left:0; right:0; z-index:50;
+    background:white; border:1.5px solid var(--orange); border-top:none;
+    border-radius:0 0 8px 8px; overflow:hidden;
+    max-height:0; opacity:0; transition:max-height 0.35s ease, opacity 0.25s ease;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+  }
+  .custom-select.open .custom-select-options { max-height:300px; opacity:1; }
+  .custom-select-option {
+    padding:0.65rem 1rem; font-family:'Open Sans',sans-serif; font-size:0.88rem;
+    color:var(--text); cursor:pointer; transition:background 0.15s, padding-left 0.2s;
+  }
+  .custom-select-option:hover { background:var(--gray-bg); padding-left:1.3rem; }
+  .custom-select-option.selected { color:var(--orange); font-weight:600; }
+  .custom-select-option:last-child { border-radius:0 0 6px 6px; }
+
+  /* FOOTER */
+  footer { background: #F0F7EC; color: #1a1a1a; padding: 2rem 5% 1.2rem; }
+  .footer-grid {
+    display: grid; 
+  /* GEÄNDERT: Die 3.5fr macht die Logo-Spalte breiter und schiebt den Rest nach rechts */
+  grid-template-columns: 3.5fr 1fr 1fr; 
+  gap: 2rem; /* GEÄNDERT: Etwas mehr Luft zwischen den Spalten */
+  margin-bottom: 2rem;
+  }
+  /* Schiebt NUR die Navigation weiter nach rechts weg von der Anschrift */
+@media (min-width: 769px) {
+  .footer-grid .footer-col:last-child {
+    margin-left: 9rem; /* HIER kannst du den Abstand stufenlos anpassen */
+  }
+}
+  .footer-brand img { height: 180px; margin-bottom: 0.8rem; }
+  .footer-brand p { font-size: 0.85rem; line-height: 1.7; font-weight: 300; }
+  .footer-col h5 {
+    color: #2d6a1f; font-size: 0.8rem; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1rem;
+  }
+  .footer-col p, .footer-col a {
+    display: block; font-size: 0.84rem; color: #1a1a1a;
+    text-decoration: none; margin-bottom: 0.5rem; line-height: 1.6;
+  }
+  .footer-col a:hover { color: var(--orange); }
+  .footer-col .phone-big { font-size: 1.15rem; font-weight: 700; color: var(--orange); }
+  .footer-social { display: flex; gap: 0.7rem; margin-top: 1rem; }
+  .footer-social a {
+    width: 48px; height: 48px; background: transparent;
+    border: none; display: flex; align-items: center;
+    justify-content: center; font-size: 1rem; font-weight:700; text-decoration: none;
+    transition: transform 0.2s ease;
+  }
+  .footer-social a img {width: 45px; height: 45px; display: block;}
+  .footer-social a:hover { background: transparent; transform: scale(1.3); }
+  .footer-bottom {
+    border-top: 1px solid rgba(108,181,63,0.35);
+    padding-top: 1.2rem; display: flex;
+    justify-content: space-between; align-items: center;
+    font-size: 0.77rem; flex-wrap: wrap; gap: 0.5rem;
+  }
+  .footer-bottom a { color: #555; text-decoration: none; margin-left: 1rem; }
+  .footer-bottom a:hover { color: var(--orange); }
+  .footer-bottom button.cx-cookie-link { color: #555; background: none; border: none; padding: 0; margin-left: 1rem; cursor: pointer; font-family: 'Open Sans', sans-serif; font-size: inherit; }
+  .footer-bottom button.cx-cookie-link:hover { color: var(--orange); }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    .split, .ablauf-wrap, .kontakt-wrap { grid-template-columns: 1fr; gap: 2.5rem; }
+    .split.reverse { direction: ltr; }
+    .ablauf-aside { position: static; }
+    .schnupper-inner { grid-template-columns: 1fr; }
+    .schnupper-actions { flex-direction: row; }
+    .notfall { justify-content: center; text-align: center; }
+    .notfall-info { text-align: center; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 640px) {
+    .features-grid { grid-template-columns: 1fr 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .topbar { font-size: 0.72rem; }
+  }
+
+  .begleiten-grid { display:grid; grid-template-columns:1fr auto 1fr; gap:2rem; margin-top:3rem; align-items:start; }
+  .begleiten-card { background:white; border-radius:20px; padding:2rem; border:2px solid var(--border); position:relative; }
+  .bc-active { border-color:var(--sage-dark); box-shadow:0 4px 24px rgba(45,79,122,0.12); }
+  .bc-active-tp { border-color:var(--sage-dark,#4E7452); box-shadow:0 4px 24px rgba(78,116,82,0.12); }
+  .bc-link { border-color:var(--border); }
+  .bc-badge { position:absolute; top:-14px; left:50%; transform:translateX(-50%); background:var(--sage-dark); color:white; font-size:0.7rem; font-weight:700; letter-spacing:0.1em; padding:0.3rem 1rem; border-radius:100px; white-space:nowrap; }
+  .bc-icon { font-size:2rem; margin-bottom:0.8rem; display:inline-flex; align-items:center; justify-content:center; width:52px; height:52px; background:var(--blue-bg,#EDF4FB); border-radius:12px; }
+  .begleiten-card h3 { font-size:1.2rem; font-weight:600; color:var(--sage-dark); margin-bottom:0.3rem; }
+  .bc-active-tp h3, .bc-active-tp .bc-sub { color:var(--sage-dark,#4E7452); }
+  .bc-sub { font-size:0.72rem; font-weight:700; letter-spacing:0.08em; color:var(--text-light,#888); text-transform:uppercase; margin-bottom:0.8rem; }
+  .begleiten-card p { font-size:0.88rem; color:var(--text-mid,#555); font-weight:300; line-height:1.7; margin-bottom:1rem; }
+  .bc-list { list-style:none; }
+  .bc-list li { font-size:0.85rem; color:var(--text-mid,#555); padding:0.25rem 0; font-weight:400; }
+  .bc-btn { display:inline-block; margin-top:1.2rem; background:var(--sage-dark); color:white; padding:0.6rem 1.4rem; border-radius:8px; font-size:0.85rem; font-weight:700; text-decoration:none; transition:opacity 0.2s; }
+  .bc-btn:hover { opacity:0.85; }
+  .begleiten-plus { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:0.8rem; padding-top:4rem; }
+  .bp-circle { width:52px; height:52px; background:var(--sage-dark); border-radius:50%; display:flex; align-items:center; justify-content:center; color:white; font-size:1.6rem; font-weight:300; }
+  .bp-label { font-size:0.68rem; font-weight:700; letter-spacing:0.08em; color:var(--text-light,#888); text-align:center; line-height:1.5; }
+  @media(max-width:800px){ .begleiten-grid{ grid-template-columns:1fr; } .begleiten-plus{ padding-top:0; flex-direction:row; } }
+
+  /* === DATENSCHUTZ MODAL === */
+  .ds-modal-overlay {
+    display: none; position: fixed; inset: 0;
+    background: rgba(0,0,0,0.55); z-index: 9999;
+    align-items: center; justify-content: center; padding: 1rem;
+  }
+  .ds-modal-overlay.active { display: flex; }
+  .ds-modal {
+    background: #fff; border-radius: 12px; max-width: 780px; width: 100%;
+    max-height: 85vh; overflow-y: auto; box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    padding: 2.5rem; position: relative;
+  }
+  .ds-modal-header {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 1.5rem; padding-bottom: 1rem;
+    border-bottom: 2px solid var(--primary, #E87722);
+  }
+  .ds-modal-header h2 { font-size: 1.4rem; font-weight: 700; color: #222; }
+  .ds-modal-close {
+    background: none; border: none; font-size: 1.6rem; cursor: pointer;
+    color: #666; line-height: 1; padding: 0.2rem 0.5rem;
+    border-radius: 6px; transition: background 0.2s;
+  }
+  .ds-modal-close:hover { background: #f0f0f0; color: #222; }
+  .ds-modal-body h3 { font-size: 1rem; font-weight: 700; color: #222; margin: 1.5rem 0 0.5rem; }
+  .ds-modal-body p { font-size: 0.88rem; color: #444; line-height: 1.7; margin-bottom: 0.8rem; }
+  .ds-modal-body a { color: var(--primary, #E87722); }
+
+  
+  /* === BURGER MENU === */
+  .burger {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.7rem;
+    cursor: pointer;
+    color: var(--orange, #E87722);
+    padding: 0.3rem 0.5rem;
+    line-height: 1;
+    z-index: 1100;
+  }
+  /* Dark overlay for mobile menu */
+  .nav-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+    z-index: 999;
+    opacity: 0;
+    animation: navOverlayIn 0.25s ease forwards;
+  }
+  @keyframes navOverlayIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+  @keyframes navCardIn {
+    from { opacity: 0; transform: translate(-50%, -50%) scale(0.94); }
+    to   { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  }
+  /* While menu is open, lift the header (which contains .nav-links)
+     above the overlay so the card and its links remain clickable. */
+  body.menu-open header { z-index: 1500; }
+
+  @media (max-width: 1200px) {
+    .burger { display: block; }
+    .nav-links {
+      display: none;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 90%;
+      max-width: 420px;
+      max-height: 85vh;
+      overflow-y: auto;
+      scrollbar-gutter: stable;
+      background: var(--white, #FFFFFF);
+      border-radius: 18px;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.28);
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: flex-start;
+      gap: 0.25rem;
+      height: auto;
+      padding: 0.9rem;
+      z-index: 1000;
+    }
+    .nav-links.open {
+      display: flex;
+      animation: navCardIn 0.28s ease forwards;
+    }
+    .nav-links li { width: 100%; text-align: center; list-style: none; }
+    .nav-links a {
+      display: block;
+      height: auto;
+      padding: 0.55rem 1rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      background: var(--gray-bg, #F5F7FA);
+      color: var(--text, #2A2A2A);
+      border-radius: 10px;
+      border-bottom: none;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: var(--orange-bg, #FEF4EC);
+      color: var(--orange, #F47522);
+      border-bottom-color: transparent;
+    }
+    .nav-links a.nav-cta {
+      background: var(--orange, #F47522);
+      color: #fff;
+    }
+    .nav-links a.nav-cta:hover {
+      background: var(--orange, #F47522);
+      color: #fff;
+      filter: brightness(0.92);
+    }
+    nav { height: 70px; }
+    .nav-logo img { height: 80px; max-height: 80px; }
+  }
+  /* Condensed nav for medium desktops (1201–1440px): 10 items need tighter spacing */
+  @media (min-width: 1201px) and (max-width: 1440px) {
+    nav { padding: 0 2%; }
+    .nav-links a { padding: 0 0.6rem; font-size: 0.82rem; }
+    .nav-links a.nav-cta { padding: 0.5rem 1rem; height: auto; border-bottom: none; }
+    .nav-links a.nav-cta:hover { background: var(--orange); border-bottom: none; }
+  }
+
+  
+  @media (max-width: 768px) {
+    .hero { padding: 2.5rem 1.2rem; border-radius: 16px; }
+    .hero h1 { font-size: 1.6rem; }
+    h2.section-title { font-size: 1.4rem; }
+    .features-grid, .lcard-grid, .jobs-grid, .benefits-grid { grid-template-columns: 1fr; }
+    .feat-item { flex-direction: row; }
+    section { padding: 3rem 5%; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .hero-actions { flex-direction: column; gap: 0.7rem; }
+    .btn { width: 100%; text-align: center; }
+  }
+  @media (max-width: 480px) {
+    .hero h1 { font-size: 1.35rem; }
+    .kontakt-wrap { grid-template-columns: 1fr; }
+  }
+  @media (min-width: 769px) {
+    .hero-img { object-position: center 55%; }
+  }
+  @media (min-width: 1441px) {
+    .nav-links a.nav-cta { padding: 0.6rem 1.3rem; height: auto; border-bottom: none; }
+    .nav-links a.nav-cta:hover { background: var(--orange); border-bottom: none; }
+  }
+  :root h1, :root h2, :root h3, :root h4, :root h5, :root h6 { font-family: 'Open Sans', sans-serif; }
+  </style>
+
+</head>
+<body data-site-variant="tagespflege">
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <span>Wilhelmstraße 33, 71522 Backnang &nbsp;|&nbsp; Mo–Fr 08:00–16:00 Uhr</span>
+  <span><a href="tel:071919063558">07191 9063558</a></span>
+</div>
+
+<!-- HEADER -->
+<header>
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <img id="nav-logo-img" src="tagespflege-custom-icons/Frontida_TagespflegeZeichenfläche 1.png"
+           alt="Frontida Tagespflege">
+      <div class="nav-logo-text" style="display:none">
+        Frontida Tagespflege
+        <span>Haus der Geborgenheit</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#über">Über uns</a></li>
+      <li><a href="#aktivitaeten">Aktivitäten</a></li>
+      <li><a href="#leistungen">Leistungen</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#tagesablauf">Tagesablauf</a></li>
+      <li><a href="#versprechen">Unser Versprechen</a></li>
+      <li><a href="#kosten">Info</a></li>
+      <li><a href="frontida-karriere.html">Karriere bei Frontida</a></li>
+      <li><a href="https://frontida-pflegedienst.de" class="nav-cta" style="background:#2564AE;">Pflegedienst</a></li>
+      <li><a href="#kontakt" class="nav-cta">Kontakt</a></li>
+    </ul>
+  <button class="burger" aria-label="Menü öffnen" aria-expanded="false">&#9776;</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <img class="hero-img"
+    src="tagespflege-custom-icons/tagespflege1.webp" alt="Tagespflege Team">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="hero-tag">Tagespflege · Backnang</span>
+    <h1>Frontida Tagespflege –<br>Haus der Geborgenheit</h1>
+    <p>Bei uns finden Senioren Gemeinschaft, Sicherheit und liebevolle Betreuung. Jeden Morgen willkommen – jeden Abend geborgen zu Hause.</p>
+    <div class="hero-actions">
+      <a href="kostenloser-probetag.html" class="btn-orange">Kostenloser Probetag</a>
+      <a href="#leistungen" class="btn-white">Unsere Leistungen</a>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURES STRIP -->
+<div class="features-strip">
+  <div class="features-grid">
+    <div class="feat-item">
+      <div class="feat-icon"><img src="tagespflege-icons/individuelle-betreuung.png" alt="Individuelle Betreuung"></div>
+      <div>
+        <h4>Individuelle Betreuung</h4>
+        <p>Persönlich und liebevoll – angepasst an jeden Pflegegrad.</p>
+      </div>
+    </div>
+    <div class="feat-item">
+      <div class="feat-icon"><img src="tagespflege-icons/fahrdienst.png" alt="Eigener Fahrdienst"></div>
+      <div>
+        <h4>Eigener Fahrdienst</h4>
+        <p>Rollstuhlgerechte Abholung & sichere Rückfahrt inklusive.</p>
+      </div>
+    </div>
+    <div class="feat-item">
+      <div class="feat-icon"><img src="tagespflege-icons/pflegekasse-uebernimmt.png" alt="Pflegekasse übernimmt"></div>
+      <div>
+        <h4>Pflegekasse übernimmt</h4>
+        <p>Viele Leistungen werden direkt über die Pflegekasse abgerechnet.</p>
+      </div>
+    </div>
+    <div class="feat-item">
+      <div class="feat-icon"><img src="tagespflege-custom-icons/gemeinschaft.png" alt="Entlastung für Familien"></div>
+      <div>
+        <h4>Entlastung für Familien</h4>
+        <p>Enge Zusammenarbeit mit Angehörigen – für Ihre Sicherheit.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ÜBER UNS -->
+<section id="über" style="background:var(--white);">
+  <div class="split">
+    <img class="split-img"
+      src="tagespflege-custom-icons/Fotis.Tagespflege.webp"
+      alt="Pflege mit Herz bei Frontida Tagespflege">
+    <div>
+      <span class="section-label">Über uns</span>
+      <h2 class="section-title">Pflege mit Wissen, Gewissen und Herz</h2>
+      <p class="section-lead">In unserer Tagespflege bieten wir weit mehr als Betreuung. Wir schaffen einen Ort der Geborgenheit, an dem jeder Gast mit Würde und Herzlichkeit empfangen wird.</p>
+      <ul class="check-list" style="margin-top:1.4rem">
+        <li>Liebevolle, individuelle Betreuung</li>
+        <li>Abwechslungsreiche Freizeitangebote</li>
+        <li>Gemeinschaft & Geborgenheit statt Einsamkeit</li>
+        <li>Qualifiziertes Fachpersonal &ndash; täglich für Sie da</li>
+        <li>Entlastung für pflegende Angehörige</li>
+      </ul>
+      <a href="#kontakt" class="btn-orange">Persönliche Beratung anfragen</a>
+    </div>
+  </div>
+</section>
+<!-- WIR BEGLEITEN -->
+<section id="begleiten" class="bg-section" style="padding:80px 5%;">
+  <div class="center">
+    <span class="section-label">Frontida Rundum-Versorgung</span>
+    <h2 class="section-title">Wir begleiten Sie rundum zu Hause und bei uns</h2>
+    <p class="section-lead">Egal ob Ihr Angehöriger Betreuung tagsüber braucht oder Pflege zu Hause &ndash; Frontida ist immer für Sie da. Als eingespieltes Team, das sich kennt und vertraut.</p>
+  </div>
+  <style>
+  .bg-section { background:#F8FCF8; }
+  .bgl-grid { display:grid; grid-template-columns:1fr 100px 1fr; gap:2rem; margin-top:3rem; align-items:start; }
+  .bgl-card { background:#fff; border-radius:18px; padding:2rem; position:relative; border:2px solid #E0E0E0; }
+  .bgl-card-green { border-color:#43A047; box-shadow:0 4px 24px rgba(67,160,71,0.14); }
+  .bgl-card-blue  { border-color:#2564AE; box-shadow:0 4px 24px rgba(30,61,110,0.13); }
+  .bgl-badge { position:absolute; top:-14px; left:50%; transform:translateX(-50%); font-size:0.68rem; font-weight:700; letter-spacing:0.1em; padding:0.32rem 1.1rem; border-radius:100px; white-space:nowrap; color:#fff; }
+  .bgl-badge-green { background:#43A047; }
+  .bgl-badge-blue  { background:#2564AE; }
+  .bgl-icon { display:inline-flex; align-items:center; justify-content:center; width:100px; height:100px; border-radius:15px; margin-bottom:1rem; }
+  .bgl-icon-green { background:#E8F5E9; }
+  .bgl-icon-blue  { background:#EDF4FB; }
+  .bgl-icon.has-visual { width:150px; height:150px; background:transparent; border-radius:0; display: flex; margin: 0 auto 1rem; }
+  .bgl-icon.has-visual img { width:200px; height:200px; object-fit:contain; }
+  .bgl-card h3 { font-size:1.15rem; font-weight:600; margin-bottom:0.25rem; }
+  .bgl-h3-green { color:#43A047; }
+  .bgl-h3-blue  { color:#2564AE; }
+  .bgl-sub { font-size:0.7rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; margin-bottom:0.9rem; color:#999; }
+  .bgl-sub-blue { color:#5B8DC4; }
+  .bgl-card > p { font-size:0.87rem; color:#555; font-weight:300; line-height:1.7; margin-bottom:1.1rem; }
+  .bgl-list { list-style:none; margin-bottom:1.5rem; }
+  .bgl-list li { font-size:0.87rem; color:#333; padding:0.24rem 0; display:flex; align-items:center; gap:0.6rem; }
+  .bgl-list li::before { content:"\2713"; font-weight:700; font-size:0.95rem; flex-shrink:0; }
+  .bgl-list-green li::before { color:#43A047; }
+  .bgl-list-blue li::before { color:#2564AE; }
+  .bgl-btn { display:block; width:100%; text-align:center; padding:0.9rem 1rem; border-radius:9px; font-size:0.93rem; font-weight:700; text-decoration:none; color:#fff; transition:opacity 0.2s; border:none; cursor:pointer; font-family:'Open Sans',sans-serif; }
+  .bgl-btn:hover { opacity:0.88; }
+  .bgl-btn-green { background:#43A047; }
+  .bgl-btn-blue  { background:#2564AE; }
+  .bgl-plus { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:0.7rem; padding-top:5rem; }
+  .bgl-circle { width:50px; height:50px; border-radius:50%; display:flex; align-items:center; justify-content:center; color:#fff; font-size:1.6rem; font-weight:300; flex-shrink:0; }
+  .bgl-circle-green { background:linear-gradient(135deg, #43A047 0%, #00897B 100%); box-shadow:0 4px 14px rgba(67,160,71,0.35); }
+  .bgl-circle-blue  { background:#2564AE; }
+  .bgl-label { font-size:0.63rem; font-weight:700; letter-spacing:0.07em; color:#999; text-align:center; line-height:1.5; }
+  @media(max-width:800px){ .bgl-grid{ grid-template-columns:1fr; } .bgl-plus{ flex-direction:row; padding-top:0; } }
+  </style>
+  <div class="bgl-grid">
+    <div class="bgl-card bgl-card-green">
+      <div class="bgl-badge bgl-badge-green">SIE SIND HIER</div>
+      <div class="bgl-icon bgl-icon-green has-visual"><img src="tagespflege-custom-icons/Frontida_TagespflegeZeichenfläche 1.png" alt="Frontida Tagespflege Symbol"></div>
+      <h3 class="bgl-h3-green">Frontida Tagespflege</h3>
+      <div class="bgl-sub">HAUS DER GEBORGENHEIT &middot; BACKNANG</div>
+      <p>Ihr Angehöriger verbringt den Tag bei uns &ndash; mit Gemeinschaft, Aktivierung, frischen Mahlzeiten und professioneller Betreuung. Jeden Abend sicher nach Hause.</p>
+      <ul class="bgl-list bgl-list-green">
+        <li>Montag &ndash; Freitag</li>
+        <li>Fahrdienst inklusive</li>
+        <li>Pflegekasse übernimmt</li>
+        <li>Kostenloser Probetag</li>
+      </ul>
+      <a href="kostenloser-probetag.html" class="bgl-btn bgl-btn-green">Probetag anfragen</a>
+    </div>
+    <div class="bgl-plus">
+      <div class="bgl-circle bgl-circle-green">+</div>
+      <div class="bgl-label">FRONTIDA<br>RUNDUM-<br>VERSORGUNG</div>
+    </div>
+    <div class="bgl-card bgl-card-blue">
+      <div class="bgl-icon bgl-icon-blue has-visual"><img src="pflegedienst-photos/PflegedienstZeichenfläche 1.png" alt="Frontida Pflegedienst Symbol"></div>
+      <h3 class="bgl-h3-blue">Frontida Pflegedienst</h3>
+      <div class="bgl-sub bgl-sub-blue">AMBULANTE PFLEGE &middot; BACKNANG &amp; UMGEBUNG</div>
+      <p>Wenn Ihr Angehöriger auch zu Hause Unterstützung braucht &ndash; unser ambulanter Pflegedienst ist da. Derselbe Geist. Dieselbe Herzlichkeit. Zu Ihnen nach Hause.</p>
+      <ul class="bgl-list bgl-list-blue">
+        <li>Morgens &amp; abends verfuegbar</li>
+        <li>Grundpflege &amp; Behandlungspflege</li>
+        <li>Haushaltshilfe &amp; Beratung</li>
+        <li>Abrechnung über Pflegekasse</li>
+      </ul>
+      <a href="https://frontida-pflegedienst.de" class="bgl-btn bgl-btn-blue">Pflegedienst entdecken &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- AKTIVITAETEN -->
+<section id="aktivitaeten" style="background:var(--gray-bg);">
+  <div class="center">
+    <span class="section-label">Tagesgestaltung</span>
+    <h2 class="section-title">Aktiv und vital bleiben jeden Tag aufs Neue!</h2>
+    <p class="section-lead">Unser abwechslungsreiches Programm stärkt die Selbstständigkeit, fördert die geistige Fitness und bringt echte Freude in den Alltag.</p>
+  </div>
+  <div class="aktiv-grid">
+    <div class="aktiv-card">
+      <span class="aktiv-icon">🧩</span>
+      <h4>Gedächtnistraining</h4>
+      <p>Spielerische Übungen für den Geist</p>
+    </div>
+    <div class="aktiv-card">
+      <span class="aktiv-icon">🎨</span>
+      <h4>Kreativ-Angebote</h4>
+      <p>Malen, Basteln & kreatives Gestalten</p>
+    </div>
+    <div class="aktiv-card">
+      <span class="aktiv-icon">🎵</span>
+      <h4>Musik & Singen</h4>
+      <p>Gemeinsam singen & Musik erleben</p>
+    </div>
+    <div class="aktiv-card">
+      <span class="aktiv-icon">🧘</span>
+      <h4>Bewegung & Gymnastik</h4>
+      <p>Leichte Übungen & Spaziergänge</p>
+    </div>
+    <div class="aktiv-card">
+      <span class="aktiv-icon">🗣</span>
+      <h4>Erzählcafé</h4>
+      <p>Gespräche & soziale Begegnungen</p>
+    </div>
+    <div class="aktiv-card">
+      <span class="aktiv-icon"><img src="tagespflege-custom-icons/gemeinschaft.png?v=20260411-tagespflegeicons-v2" alt="Gemeinschaft"></span>
+      <h4>Gemeinschaft</h4>
+      <p>Kaffee, Kuchen & schöne Momente</p>
+    </div>
+  </div>
+</section>
+
+<!-- LEISTUNGEN -->
+<section id="leistungen" style="background:var(--white);">
+  <div class="center">
+    <span class="section-label">Unsere Leistungen</span>
+    <h2 class="section-title">Alles aus einer Hand mit Herz und Kompetenz</h2>
+    <p class="section-lead">Von der Aktivierung bis zur medizinischen Versorgung – individuell abgestimmt, transparent und professionell.</p>
+  </div>
+  <div class="leistungen-grid">
+    <div class="lcard">
+      <img class="lcard-img"
+        src="tagespflege-custom-icons/Fotis.Fahrdienst.webp"
+        alt="Hol- und Bringdienst">
+      <div class="lcard-body">
+        <div class="lcard-icon">🚐</div>
+        <h3>Eigener Hol- und Bringdienst</h3>
+        <p>Unser Fahrdienst holt Sie morgens zu Hause ab und bringt Sie am Nachmittag sicher zurück – rollstuhlgerecht und mit freundlicher Begleitung.</p>
+      </div>
+    </div>
+    <div class="lcard">
+      <img class="lcard-img"
+        src="tagespflege-custom-icons/Mahlzeit.webp"
+        alt="Frische Mahlzeiten">
+      <div class="lcard-body">
+        <div class="lcard-icon has-visual"><img src="tagespflege-custom-icons/frische-mahlzeiten.png?v=20260411-tagespflegeicons-v2" alt="Frische Mahlzeiten"></div>
+        <h3>Frische Mahlzeiten</h3>
+        <p>Frühstück, warmes Mittagessen, Kaffee & Kuchen und Getränke den ganzen Tag – frisch, ausgewogen und liebevoll serviert.</p>
+      </div>
+    </div>
+    <div class="lcard">
+      <img class="lcard-img"
+        src="tagespflege-custom-icons/Brettspiele.webp"
+        alt="Tagesgestaltung">
+      <div class="lcard-body">
+        <div class="lcard-icon">🎨</div>
+        <h3>Aktivierende Tagesgestaltung</h3>
+        <p>Gedächtnistraining, kreative Aktivitäten, Musik & Bewegung in familiärer, warmer Atmosphäre – für mehr Lebensfreude jeden Tag.</p>
+      </div>
+    </div>
+    <div class="lcard">
+      <img class="lcard-img"
+        src="tagespflege-custom-icons/Versorgung.webp"
+        alt="Pflege & medizinische Versorgung">
+      <div class="lcard-body">
+        <div class="lcard-icon has-visual"><img src="tagespflege-custom-icons/pflege-medizin.png?v=20260411-tagespflegeicons-v2" alt="Pflege und medizinische Versorgung"></div>
+        <h3>Pflege & medizinische Versorgung</h3>
+        <p>Körperpflege, Mobilisation, Medikamentengabe, Insulin, Wundversorgung & Vitalzeichen-Kontrolle – Abrechnung über Krankenkasse (SGB V).</p>
+      </div>
+    </div>
+    <div class="lcard">
+      <img class="lcard-img"
+        src="tagespflege-custom-icons/Betreuung.webp"
+        alt="Individuelle Begleitung">
+      <div class="lcard-body">
+        <div class="lcard-icon">❤️</div>
+        <h3>Individuelle Begleitung</h3>
+        <p>Enge Zusammenarbeit mit Angehörigen, persönliche Tagesgestaltung und volle Aufmerksamkeit für die Wünsche jedes Gastes.</p>
+      </div>
+    </div>
+    <div class="lcard">
+      <img class="lcard-img"
+        src="tagespflege-custom-icons/Ruheraum.webp"
+        alt="Ruheraeume">
+      <div class="lcard-body">
+        <div class="lcard-icon has-visual"><img src="tagespflege-custom-icons/ruhe-raeume.png?v=20260411-tagespflegeicons-v2" alt="Ruheraeume"></div>
+        <h3>Ruheraeume &amp; Entspannung</h3>
+        <p>Komfortable Ruhesessel und ruhige Rueckzugsorte &ndash; für Entspannung nach dem Mittagessen oder zwischendurch. Neue Energie tanken.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIE -->
+<section id="galerie" style="background:var(--white);">
+  <div class="center">
+    <span class="section-label">Einblicke aus unserem Alltag</span>
+    <h2 class="section-title">Echte Momente echte Freude!</h2>
+    <p class="section-lead">Schauen Sie selbst, wie ein Tag bei Frontida aussieht. Mit echten Gästen, echten Aktivitäten und echten Lächeln.</p>
+  </div>
+  <div class="gallery-filters">
+    <button class="gf-btn active" data-filter="alle">Alle</button>
+    <button class="gf-btn" data-filter="kochen">🍳 Kochen</button>
+    <button class="gf-btn" data-filter="kreativ">🎨 Kreativität</button>
+    <button class="gf-btn" data-filter="alltag">🤝 Alltag</button>
+  </div>
+  <div class="gallery-grid" id="galleryGrid">
+    <div class="gitem" data-cat="kochen"><img src="tagespflege-icons/Tagespflege_Essen_Kochen.webp" alt="Kochen" loading="lazy"><div class="gitem-label">🍳 Kochen</div></div>
+    <div class="gitem" data-cat="kochen"><img src="tagespflege-icons/Tagespflege_Kochen.webp" alt="Kochen" loading="lazy"><div class="gitem-label">🍳 Kochen</div></div>
+    <div class="gitem" data-cat="kochen"><img src="tagespflege-icons/Tagespflege_Schälen_Kochen.webp" alt="Kochen" loading="lazy"><div class="gitem-label">🍳 Kochen</div></div>
+    <div class="gitem" data-cat="alltag"><img src="tagespflege-icons/Aufwiedersehen_Tagespflege_Alltag.webp" alt="Alltag" loading="lazy"><div class="gitem-label">🤝 Alltag</div></div>
+    <div class="gitem" data-cat="alltag"><img src="tagespflege-icons/Bier_Zwerg_Alltag.webp" alt="Alltag" loading="lazy"><div class="gitem-label">🤝 Alltag</div></div>
+    <div class="gitem" data-cat="alltag"><img src="tagespflege-icons/Tagespflege_Lachen_Alltag.webp" alt="Alltag" loading="lazy"><div class="gitem-label">🤝 Alltag</div></div>
+    <div class="gitem" data-cat="kreativ"><img src="tagespflege-icons/BastelnTeam_Kreativität.webp" alt="kreativ" loading="lazy"><div class="gitem-label">🎨 Kreativität</div></div>
+    <div class="gitem" data-cat="kreativ"><img src="tagespflege-icons/Tagespflege_Basteln_Kreativität.webp" alt="kreativ" loading="lazy"><div class="gitem-label">🎨 Kreativität</div></div>
+    <div class="gitem" data-cat="kreativ"><img src="tagespflege-icons/Tagespflege_Rahmen_Kreativität.webp" alt="kreativ" loading="lazy"><div class="gitem-label">🎨 Kreativität</div></div>
+  </div>
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close">✕</button>
+    <button class="lb-nav lb-prev">&#8249;</button>
+    <button class="lb-nav lb-next">&#8250;</button>
+    <img id="lb-img" src="" alt="Galerie-Bild">
+  </div>
+</section>
+
+<style>
+  .gallery-filters { display:flex; gap:0.6rem; flex-wrap:wrap; justify-content:center; margin:2.5rem 0 2rem; }
+  .gf-btn { background:var(--gray-light); border:1.5px solid var(--border); color:var(--text-mid); padding:0.55rem 1.2rem; border-radius:100px; font-family:'Open Sans',sans-serif; font-size:0.84rem; font-weight:700; cursor:pointer; transition:all 0.2s; }
+  .gf-btn:hover { border-color:var(--orange); color:var(--orange); }
+  .gf-btn.active { background:var(--orange); border-color:var(--orange); color:white; }
+  .gallery-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px,1fr)); gap:1rem; }
+  .gitem { position:relative; border-radius:12px; overflow:hidden; cursor:pointer; aspect-ratio:4/3; box-shadow:var(--shadow); transition:all 0.3s ease; }
+  .gitem img { width:100%; height:100%; object-fit:cover; display:block; transition:transform 0.4s ease; cursor:zoom-in; }
+  .gitem:hover { box-shadow:var(--shadow-hover); transform:translateY(-3px); }
+  .gitem:hover img { transform:scale(1.06); }
+  .gitem-label { position:absolute; bottom:0; left:0; right:0; background:linear-gradient(transparent,rgba(20,40,10,0.65)); color:white; font-size:0.75rem; font-weight:700; padding:1.5rem 0.8rem 0.6rem; opacity:0; transition:opacity 0.3s; }
+  .gitem:hover .gitem-label { opacity:1; }
+  .gitem.hidden { display:none; }
+  @keyframes fadeInCard { from { opacity:0; transform:scale(0.95); } to { opacity:1; transform:scale(1); } }
+  .gitem.fade-in { animation:fadeInCard 0.3s ease both; }
+  .lightbox { display:none; position:fixed; inset:0; z-index:999; background:rgba(0,0,0,0.94); align-items:center; justify-content:center; padding:2rem 5.5rem; }
+  .lightbox.open { display:flex; }
+  .lightbox img { max-width:min(96vw, 1580px); max-height:94vh; border-radius:18px; object-fit:contain; box-shadow:0 28px 90px rgba(0,0,0,0.42); }
+  .lb-close { position:absolute; top:1.5rem; right:1.5rem; background:rgba(108,181,63,0.2); border:none; color:white; font-size:1.6rem; width:48px; height:48px; border-radius:50%; cursor:pointer; transition:background 0.2s; }
+  .lb-close:hover { background:var(--orange); }
+  .lb-nav { position:absolute; background:rgba(108,181,63,0.3); border:none; color:white; font-size:2.8rem; width:64px; height:64px; border-radius:50%; cursor:pointer; transition:background 0.2s; display:flex; align-items:center; justify-content:center; }
+  .lb-nav:hover { background:var(--orange); }
+  .lb-prev { left:1.5rem; }
+  .lb-next { right:1.5rem; }
+  @media (max-width: 720px) {
+    .lightbox { padding: 1rem; }
+    .lightbox img { max-width: 94vw; max-height: 88vh; }
+    .lb-nav { width: 54px; height: 54px; font-size: 2.2rem; }
+  }
+</style>
+
+<script>
+  (function(){
+    const btns = document.querySelectorAll('.gf-btn');
+    const items = document.querySelectorAll('.gitem');
+    btns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        btns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        items.forEach(item => {
+          if (filter === 'alle' || item.dataset.cat === filter) {
+            item.classList.remove('hidden');
+            void item.offsetWidth;
+            item.classList.add('fade-in');
+            setTimeout(() => item.classList.remove('fade-in'), 350);
+          } else { item.classList.add('hidden'); }
+        });
+      });
+    });
+    let visibleItems = [], currentIndex = 0;
+    items.forEach(item => {
+      item.addEventListener('click', () => {
+        visibleItems = Array.from(items).filter(el => !el.classList.contains('hidden'));
+        currentIndex = visibleItems.indexOf(item);
+        openLb(visibleItems[currentIndex].querySelector('img').src);
+      });
+    });
+    function openLb(src) {
+      document.getElementById('lb-img').src = src;
+      document.getElementById('lightbox').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    window.closeLightbox = function() {
+      document.getElementById('lightbox').classList.remove('open');
+      document.body.style.overflow = '';
+    };
+    window.lbNav = function(dir) {
+      currentIndex = (currentIndex + dir + visibleItems.length) % visibleItems.length;
+      document.getElementById('lb-img').src = visibleItems[currentIndex].querySelector('img').src;
+    };
+    document.getElementById('lightbox').addEventListener('click', function(e) {
+      if (e.target === this) window.closeLightbox();
+    });
+    document.addEventListener('keydown', e => {
+      if (!document.getElementById('lightbox').classList.contains('open')) return;
+      if (e.key === 'Escape') window.closeLightbox();
+      if (e.key === 'ArrowRight') window.lbNav(1);
+      if (e.key === 'ArrowLeft') window.lbNav(-1);
+    });
+    // Lightbox button event listeners (moved from inline onclick attributes)
+    document.querySelector('.lb-close').addEventListener('click', window.closeLightbox);
+    document.querySelector('.lb-prev').addEventListener('click', function() { window.lbNav(-1); });
+    document.querySelector('.lb-next').addEventListener('click', function() { window.lbNav(1); });
+  })();
+</script>
+
+<!-- TAGESABLAUF -->
+<section id="tagesablauf" style="background:var(--gray-bg);">
+  <div class="ablauf-wrap">
+    <div>
+      <div class="ablauf-header">
+        <span class="section-label">Ein typischer Tag</span>
+        <h2 class="section-title">Gut betreut – Tag für Tag</h2>
+      </div>
+      <div class="ablauf-steps">
+      <div class="ablauf-item">
+        <div class="ablauf-dot"><img src="tagespflege-custom-icons/bus.svg" alt="Bus"></div>
+        <div class="ablauf-body">
+          <div class="ablauf-time">Morgens</div>
+          <div class="ablauf-text">Abholung von zu Hause – pünktlich, freundlich, rollstuhlgerecht</div>
+        </div>
+      </div>
+      <div class="ablauf-item">
+        <div class="ablauf-dot"><img src="tagespflege-custom-icons/coffee.svg" alt="Kaffee"></div>
+        <div class="ablauf-body">
+          <div class="ablauf-time">Ankunft</div>
+          <div class="ablauf-text">Herzliches Willkommen & gemeinsames Frühstück</div>
+        </div>
+      </div>
+      <div class="ablauf-item">
+        <div class="ablauf-dot"><img src="tagespflege-custom-icons/puzzle.svg" alt="Puzzle"></div>
+        <div class="ablauf-body">
+          <div class="ablauf-time">Vormittag</div>
+          <div class="ablauf-text">Aktivierung, Gedächtnistraining, Gespräche & individuelle Pflege</div>
+        </div>
+      </div>
+      <div class="ablauf-item">
+        <div class="ablauf-dot"><img src="tagespflege-custom-icons/meal.svg" alt="Mahlzeit"></div>
+        <div class="ablauf-body">
+          <div class="ablauf-time">Mittag</div>
+          <div class="ablauf-text">Frisches, warmes Mittagessen & gemütliche Ruhezeit</div>
+        </div>
+      </div>
+      <div class="ablauf-item">
+        <div class="ablauf-dot"><img src="tagespflege-custom-icons/activity.svg" alt="Aktivität"></div>
+        <div class="ablauf-body">
+          <div class="ablauf-time">Nachmittag</div>
+          <div class="ablauf-text">Kreative Aktivitäten, Musik, Kaffee & Kuchen</div>
+        </div>
+      </div>
+      <div class="ablauf-item">
+        <div class="ablauf-dot"><img src="tagespflege-custom-icons/home.svg" alt="Haus"></div>
+        <div class="ablauf-body">
+          <div class="ablauf-time">Abends</div>
+          <div class="ablauf-text">Sichere Rückfahrt – erfüllt und glücklich nach Hause</div>
+        </div>
+      </div>
+    </div>
+    </div>
+    <div class="ablauf-aside">
+      <h3>Warum Frontida Tagespflege?</h3>
+      <p>Wir glauben: Ein guter Tag beginnt mit einem Lächeln und endet mit Geborgenheit. Unser qualifiziertes Team sorgt dafür, dass jeder Gast sich rundum wohlfühlt.</p>
+
+      <div class="aside-stats">
+        <div class="aside-stat">5 Tage / Woche</div>
+        <div class="aside-stat">Erfahrenes Team</div>
+        <div class="aside-stat">Fahrdienst inklusive</div>
+      </div>
+
+      <div class="aside-checks">
+        <div class="aside-check-row">
+          <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F47522" fill-opacity="0.12"/><polyline points="5,10 8.5,14 15,7" stroke="#F47522" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Flexible Buchung einzelner Wochentage – individuell angepasst an Ihre Bedürfnisse.</span>
+        </div>
+        <div class="aside-check-row">
+          <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F47522" fill-opacity="0.12"/><polyline points="5,10 8.5,14 15,7" stroke="#F47522" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Speziell geschultes Personal für Menschen mit Demenz, Schlaganfall und eingeschränkter Mobilität.</span>
+        </div>
+        <div class="aside-check-row">
+          <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F47522" fill-opacity="0.12"/><polyline points="5,10 8.5,14 15,7" stroke="#F47522" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Familiäre Atmosphäre statt Massenbetreuung – bei uns kennt jeder jeden.</span>
+        </div>
+      </div>
+
+      <div class="aside-testimonial">
+        <q>Meine Mutter geht jeden Tag gerne hin – das sagt alles.</q>
+        <cite>– Tochter eines Gastes, Backnang</cite>
+      </div>
+
+      <hr class="aside-divider">
+
+      <div>
+        <span class="pill">Familiär</span>
+        <span class="pill">Fachpersonal</span>
+        <span class="pill">Herzlich</span>
+        <span class="pill">Vertrauensvoll</span>
+        <span class="pill">Wie zu Hause</span>
+        <span class="pill">Abwechslungsreich</span>
+      </div>
+
+      <hr class="aside-divider">
+
+      <div class="aside-contact">
+        <div class="aside-contact-info">
+          <p>Haben Sie Fragen? Rufen Sie uns an:</p>
+          <a href="tel:071919063558" class="phone">07191 9063558</a>
+        </div>
+        <a href="kostenloser-probetag.html" class="btn-orange" style="font-size:0.84rem;padding:0.6rem 1.1rem;">Probetag vereinbaren &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- SCHNUPPERTAG -->
+<div class="schnupper-section">
+  <div class="schnupper-inner">
+    <span class="section-label">Unverbindlich & kostenlos</span>
+    <h2>Kostenloser Probetag –<br>Überzeugen Sie sich selbst!</h2>
+    <p>Lernen Sie unsere Tagespflege ganz unverbindlich kennen. Erleben Sie einen Tag mit uns und spüren Sie, was Frontida besonders macht.</p>
+    <div class="badge">Viele Leistungen werden von der Pflegekasse übernommen!</div>
+  </div>
+</div>
+
+<!-- SPLIT: Unser Versprechen -->
+<section id="versprechen">
+  <div class="split reverse">
+    <img class="split-img vp-img"
+      src="tagespflege-custom-icons/Maria2.webp"
+      alt="Frontida Tagespflege – Geborgenheit">
+    <div>
+      <span class="section-label">Unser Versprechen</span>
+      <h2 class="section-title">Bei uns ist jeder Tag<br>ein Stück lebendiger</h2>
+      <p class="section-lead">Willkommen im Haus der Geborgenheit. Respekt, Herzlichkeit und Wärme stehen bei uns im Mittelpunkt – damit jeder Gast sich wie in einer großen Familie fühlt.</p>
+
+      <div class="vp-cards">
+        <div class="vp-card">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F47522" fill-opacity="0.12"/><polyline points="5,10 8.5,14 15,7" stroke="#F47522" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Förderung &amp; Erhalt vorhandener Fähigkeiten</span>
+        </div>
+        <div class="vp-card">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F47522" fill-opacity="0.12"/><polyline points="5,10 8.5,14 15,7" stroke="#F47522" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Spezielle Angebote für Menschen mit Demenz</span>
+        </div>
+        <div class="vp-card">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F47522" fill-opacity="0.12"/><polyline points="5,10 8.5,14 15,7" stroke="#F47522" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Unterstützung nach Schlaganfall oder Operation</span>
+        </div>
+        <div class="vp-card">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#F47522" fill-opacity="0.12"/><polyline points="5,10 8.5,14 15,7" stroke="#F47522" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Vermittlung von Friseur, Fußpflege, Physiotherapie</span>
+        </div>
+      </div>
+
+      <div class="vp-stats">
+        <div class="vp-stat">
+          <strong>Mo – Fr</strong>
+          <span>Täglich geöffnet</span>
+        </div>
+        <div class="vp-stat">
+          <strong>Seit 2018</strong>
+          <span>Ihr Partner</span>
+        </div>
+        <div class="vp-stat">
+          <strong>Probetag</strong>
+          <span>kostenlos möglich</span>
+        </div>
+      </div>
+
+      <a href="#kontakt" class="btn-orange vp-btn">Anfrage senden &rarr;</a>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- KOSTEN -->
+<section id="kosten">
+  <div class="center">
+    <span class="section-label">Was kostet Tagespflege?</span>
+    <h2 class="section-title">Pflegekasse übernimmt – oft fast kostenlos</h2>
+    <p class="section-lead">Die gute Nachricht: Tagespflege ist keine Frage des Geldes. Mit dem richtigen Pflegegrad übernimmt die Pflegekasse einen Großteil der Kosten.</p>
+  </div>
+
+  <div class="kosten-cards">
+    <div class="kosten-card">
+      <span class="kosten-grade">Pflegegrad 2</span>
+      <span class="kosten-amount">689 €</span>
+      <span class="kosten-sub">pro Monat von der Kasse</span>
+    </div>
+    <div class="kosten-card">
+      <span class="kosten-grade">Pflegegrad 3</span>
+      <span class="kosten-amount">1.298 €</span>
+      <span class="kosten-sub">pro Monat von der Kasse</span>
+    </div>
+    <div class="kosten-card featured">
+      <span class="kosten-grade">Pflegegrad 4</span>
+      <span class="kosten-amount orange">1.612 €</span>
+      <span class="kosten-sub">pro Monat von der Kasse</span>
+    </div>
+    <div class="kosten-card">
+      <span class="kosten-grade">Pflegegrad 5</span>
+      <span class="kosten-amount">1.995 €</span>
+      <span class="kosten-sub">pro Monat von der Kasse</span>
+    </div>
+    <div class="kosten-card entlastung">
+      <span class="kosten-grade">Entlastungsbetrag</span>
+      <span class="kosten-amount">125 €</span>
+      <span class="kosten-sub">zusätzlich pro Monat (ab PG 1)</span>
+    </div>
+  </div>
+
+  <div class="kosten-tip">
+    <div class="kosten-tip-title"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="#F47522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v2M12 20v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M2 12h2M20 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>Unser Tipp für Angehörige</div>
+    <p>Viele Familien nutzen Tagespflege zusätzlich zu Verhinderungspflege und Pflegesachleistungen. Wir beraten Sie kostenlos, wie Sie alle Leistungen optimal kombinieren – damit Ihr Angehöriger gut versorgt ist und Sie entlastet werden.</p>
+    <a href="#kontakt" class="btn-orange">Kostenlose Beratung anfragen</a>
+  </div>
+
+  <p class="kosten-note">* Angaben gemäß SGB XI, Stand 2025/2026. Die tatsächlichen Eigenanteile können je nach Pflegeeinrichtung variieren.</p>
+</section>
+
+<!-- FAHRDIENST -->
+<section id="fahrdienst">
+  <div class="split">
+    <div>
+      <span class="section-label">Unser Fahrdienst</span>
+      <h2 class="section-title">Wir holen Sie ab – im ganzen Rems-Murr-Kreis</h2>
+      <p class="section-lead">Kein Auto, kein Problem. Unser rollstuhlgerechter Fahrdienst bringt Ihren Angehörigen morgens zu uns und abends sicher nach Hause.</p>
+      <div class="fd-pills">
+        <span class="fd-pill">Backnang</span>
+        <span class="fd-pill">Schwaikheim</span>
+        <span class="fd-pill">Winnenden</span>
+        <span class="fd-pill">Sulzbach an der Murr</span>
+        <span class="fd-pill">Oppenweiler</span>
+        <span class="fd-pill">Aspach</span>
+        <span class="fd-pill">Burgstetten</span>
+        <span class="fd-pill">Weissach im Tal</span>
+        <span class="fd-pill">Auenwald</span>
+        <span class="fd-pill">Murrhardt</span>
+        <span class="fd-pill">Althütte</span>
+        <span class="fd-pill">Spiegelberg</span>
+        <span class="fd-pill">&amp; Umgebung</span>
+      </div>
+      <a href="#kontakt" class="btn-orange">Fahrdienst anfragen</a>
+    </div>
+    <div class="fd-card">
+      <div class="fd-row">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F47522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" flex-shrink="0" style="flex-shrink:0"><circle cx="12" cy="5" r="2"/><path d="M7 22v-5H5l2.5-6.5A2 2 0 0 1 9.4 9h5.2a2 2 0 0 1 1.9 1.5L19 17h-2v5"/><path d="M9 22v-3h6v3"/></svg>
+        <div class="fd-row-text">
+          <strong>Rollstuhlgerecht</strong>
+          <span>Unsere Fahrzeuge sind für Rollstuhlfahrer ausgestattet.</span>
+        </div>
+      </div>
+      <hr class="fd-divider">
+      <div class="fd-row">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F47522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <div class="fd-row-text">
+          <strong>Pünktlich &amp; verlässlich</strong>
+          <span>Morgens Abholung, abends sicher nach Hause.</span>
+        </div>
+      </div>
+      <hr class="fd-divider">
+      <div class="fd-row">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F47522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+        <div class="fd-row-text">
+          <strong>Pflegekasse mitfinanziert</strong>
+          <span>Der Fahrdienst ist im Tagespflegesatz enthalten.</span>
+        </div>
+      </div>
+      <hr class="fd-divider">
+      <div class="fd-row">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F47522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <div class="fd-row-text">
+          <strong>Standort: Backnang</strong>
+          <span>Wilhelmstraße 33, 71522 Backnang – zentral im Rems-Murr-Kreis.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="center">
+    <span class="section-label">Häufige Fragen</span>
+    <h2 class="section-title">Ihre Fragen zur Tagespflege in Backnang</h2>
+    <p class="section-lead">Wir beantworten die wichtigsten Fragen von Angehörigen rund um Tagespflege, Kosten und Kassenleistungen.</p>
+  </div>
+
+  <div class="faq-list">
+
+    <div class="faq-item">
+      <button class="faq-btn" aria-expanded="false">
+        <span class="faq-q">Was kostet Tagespflege in Backnang?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="faq-body">
+        <div class="faq-inner">Bei Pflegegrad 2 übernimmt die Pflegekasse bis zu 689 €/Monat, bei PG 3 bis zu 1.298 €, bei PG 4 bis zu 1.612 € und bei PG 5 bis zu 1.995 €. Zusätzlich kann der Entlastungsbetrag von 125 €/Monat genutzt werden. Viele unserer Gäste zahlen daher wenig bis gar nichts aus eigener Tasche.</div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-btn" aria-expanded="false">
+        <span class="faq-q">Welchen Pflegegrad brauche ich für Tagespflege?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="faq-body">
+        <div class="faq-inner">Tagespflege ist ab Pflegegrad 2 über die Pflegekasse finanzierbar. Bei Pflegegrad 1 kann der Entlastungsbetrag (125 €/Monat) eingesetzt werden. Wir beraten Sie gerne kostenlos.</div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-btn" aria-expanded="false">
+        <span class="faq-q">Bietet die Frontida Tagespflege einen Fahrdienst an?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="faq-body">
+        <div class="faq-inner">Ja. Unser rollstuhlgerechter Fahrdienst holt Ihren Angehörigen morgens ab und bringt ihn abends sicher nach Hause. Der Fahrdienst ist im Tagespreis enthalten und wird von der Pflegekasse mitfinanziert. Wir fahren Backnang und viele Orte im Rems-Murr-Kreis an.</div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-btn" aria-expanded="false">
+        <span class="faq-q">Gibt es einen kostenlosen Probetag?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="faq-body">
+        <div class="faq-inner">Ja, wir bieten einen kostenlosen Probetag an. So können Sie und Ihr Angehöriger uns ganz unverbindlich kennenlernen. Einfach anrufen unter <a href="tel:071919063558">07191 9063558</a> oder das Kontaktformular nutzen.</div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-btn" aria-expanded="false">
+        <span class="faq-q">Wie läuft die Aufnahme ab?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="faq-body">
+        <div class="faq-inner">Kontaktieren Sie uns telefonisch oder per Formular. Wir vereinbaren ein kostenloses Erstgespräch, bei dem wir alles gemeinsam klären: Pflegegrad, Abholzeiten, gewünschte Tage und individuelle Bedürfnisse. Nach dem Probetag kann die regelmäßige Betreuung beginnen.</div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-btn" aria-expanded="false">
+        <span class="faq-q">Was unterscheidet Frontida von anderen Tagespflegeeinrichtungen?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="faq-body">
+        <div class="faq-inner">Frontida bietet Tagespflege und ambulanten Pflegedienst aus einer Hand. Das bedeutet: ein eingespieltes Team, das sich kennt, und eine lückenlose Versorgung – tagsüber bei uns, abends zu Hause. Zudem liegt uns besonders der familiäre Charakter am Herzen: individuelle Betreuung, keine Massenangebote.</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt" style="background:var(--gray-bg);">
+  <div class="kontakt-wrap">
+    <div class="kontakt-info">
+      <span class="section-label">Sprechen Sie uns an</span>
+      <h2 class="section-title">Wir freuen uns auf Sie</h2>
+      <p class="section-lead">Haben Sie Fragen oder möchten Sie einen Probetag vereinbaren? Wir sind gerne für Sie da ideal Mo–Fr 08:00–16:00 Uhr.</p>
+      <h3>Kontaktinformationen</h3>
+      <div class="kinfo-row">
+        <div class="kinfo-icon"><img src="tagespflege-custom-icons/location.tagespflege.svg" alt="Standort"></div>
+        <div class="kinfo-body">
+          <strong>Adresse</strong>
+          <span>Wilhelmstraße 33<br>71522 Backnang</span>
+        </div>
+      </div>
+      <div class="kinfo-row">
+        <div class="kinfo-icon"><img src="tagespflege-custom-icons/telefon.tagespflege.svg" alt="Telefon"></div>
+        <div class="kinfo-body">
+          <strong>Telefon</strong>
+          <span class="big">07191 9063558</span>
+        </div>
+      </div>
+      <div class="kinfo-row">
+        <div class="kinfo-icon"><img src="tagespflege-custom-icons/fax.tagespflege.svg" alt="Fax"></div>
+        <div class="kinfo-body">
+          <strong>Fax</strong>
+          <span>07191 1877578</span>
+        </div>
+      </div>
+      <div class="kinfo-row">
+        <div class="kinfo-icon"><img src="tagespflege-custom-icons/email.tagespflege.svg" alt="E-Mail"></div>
+        <div class="kinfo-body">
+          <strong>E-Mail</strong>
+          <span class="big">info@frontida-tagespflege.de</span>
+        </div>
+      </div>
+      <div class="kinfo-row">
+        <div class="kinfo-icon"><img src="tagespflege-custom-icons/time.tagespflege.svg" alt="Erreichbarkeit"></div>
+        <div class="kinfo-body">
+          <strong>Erreichbarkeit</strong>
+          <span>Montag – Freitag<br>08:00 – 16:00 Uhr</span>
+        </div>
+      </div>
+    </div>
+    <div class="kontakt-form-box">
+      <h3>Nachricht senden</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="kontakt-vorname">Vorname</label>
+          <input type="text" id="kontakt-vorname" placeholder="Vorname">
+        </div>
+        <div class="form-group">
+          <label for="kontakt-nachname">Nachname</label>
+          <input type="text" id="kontakt-nachname" placeholder="Nachname">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="kontakt-telefon">Telefon</label>
+        <input type="tel" id="kontakt-telefon" placeholder="Ihre Telefonnummer">
+      </div>
+      <div class="form-group">
+        <label for="kontakt-email">E-Mail</label>
+        <input type="email" id="kontakt-email" placeholder="Ihre E-Mail-Adresse">
+      </div>
+      <div class="form-group">
+        <label for="kontakt-anliegen">Ihr Anliegen</label>
+        <select class="custom-select-hidden" id="kontakt-anliegen" style="display:none">
+          <option>Probetag vereinbaren</option>
+          <option>Informationen anfordern</option>
+          <option>Pflegegrad & Kosten</option>
+          <option>Fahrdienst anfragen</option>
+          <option>Sonstiges</option>
+        </select>
+        <div class="custom-select">
+          <div class="custom-select-trigger"><span>Probetag vereinbaren</span><span class="arrow">&#9660;</span></div>
+          <div class="custom-select-options">
+            <div class="custom-select-option selected" data-value="Probetag vereinbaren">Probetag vereinbaren</div>
+            <div class="custom-select-option" data-value="Informationen anfordern">Informationen anfordern</div>
+            <div class="custom-select-option" data-value="Pflegegrad & Kosten">Pflegegrad &amp; Kosten</div>
+            <div class="custom-select-option" data-value="Fahrdienst anfragen">Fahrdienst anfragen</div>
+            <div class="custom-select-option" data-value="Sonstiges">Sonstiges</div>
+          </div>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="kontakt-nachricht">Nachricht (optional)</label>
+        <textarea id="kontakt-nachricht" placeholder="Haben Sie weitere Fragen oder besondere Wünsche?"></textarea>
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-orange" type="button" id="btn-send-mail">Per E-Mail senden</button>
+        <button class="btn btn-white" type="button" id="btn-send-whatsapp">Per WhatsApp senden</button>
+      </div>
+    </div>
+  </div>
+  <div class="cx-map-card cx-map-embed" data-map-title="Standort der Tagespflege in Backnang" data-map-src="https://www.google.com/maps?q=Wilhelmstra%C3%9Fe%2033%2C%2071522%20Backnang&z=15&output=embed">
+    <div class="cx-map-placeholder">
+      <span class="cx-map-kicker">Google Maps</span>
+      <h4>Anfahrt & Standort</h4>
+      <p>Aus Datenschutzgründen wird Google Maps erst geladen, wenn Sie die Karte aktiv einschalten.</p>
+      <div class="cx-map-actions">
+        <button type="button" class="cx-map-load">Google Maps laden</button>
+        <a href="https://www.google.com/maps/search/?api=1&query=Wilhelmstra%C3%9Fe%2033%2C%2071522%20Backnang" target="_blank" class="cx-map-link">Route in Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img id="footer-brand-img" src="tagespflege-custom-icons/Frontida_TagespflegeZeichenfläche 1.png" alt="Frontida Tagespflege">
+      <p>Frontida Tagespflege – Haus der Geborgenheit.<br>Wir bieten Senioren Gemeinschaft, Sicherheit und liebevolle Betreuung in Backnang.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/people/Frontida-Pflegedienst/100051042774406/" target="_blank"><img src="tagespflege-custom-icons/fb.tagespflege.svg" alt="Facebook"></a>
+        <a href="https://www.instagram.com/frontida_pflegedienst/" target="_blank"><img src="tagespflege-custom-icons/ig.tagespflege.svg" alt="Instagram"></a>
+      </div>
+    </div>
+    
+    <div class="footer-col">
+      <h5>Anschrift & Kontakt</h5>
+      <p>Wilhelmstraße 33<br>71522 Backnang</p>
+      <p>07191 9063558<br>Fax: 07191 1877578</p>
+      <p>info@frontida-tagespflege.de</p>
+    </div>
+    
+    <div class="footer-col">
+      <h5>Navigation</h5>
+      <a href="#über">Über uns</a>
+      <a href="#aktivitaeten">Aktivitäten</a>
+      <a href="#leistungen">Leistungen</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#tagesablauf">Tagesablauf</a>
+      <a href="#versprechen">Unser Versprechen</a>
+      <a href="#kosten">Info</a>
+      <a href="frontida-karriere.html">Karriere bei Frontida</a>
+      <a href="https://frontida-pflegedienst.de">Pflegedienst</a>
+      <a href="#kontakt">Kontakt</a>
+    </div>
+  </div> 
+  
+  <div class="footer-bottom">
+    <span>© 2026 Frontida Tagespflege. Alle Rechte vorbehalten.</span>
+    <div>
+      <button type="button" class="cx-cookie-link">Cookie-Einstellungen</button>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </div>
+  </div>
+</footer>
+
+  <style>   
+/* MODAL / POPUP STYLES */
+.modal-overlay {
+  display: none; /* Bleibt standardmäßig versteckt */
+  opacity: 0; /* NEU: Startet komplett unsichtbar */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  box-sizing: border-box;
+  transition: opacity 0.3s ease; /* NEU: Weiches Einblenden des dunklen Hintergrunds */
+}
+
+/* NEU: Diese Klasse wird per JavaScript hinzugefügt, um die Animation zu starten */
+.modal-overlay.show {
+  opacity: 1; 
+}
+
+.modal-box {
+  background: #ffffff;
+  width: 100%;
+  max-width: 800px; /* GRÖSSER GEMACHT (vorher 600px) */
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 3rem; /* Etwas mehr Innenabstand für das größere Fenster */
+  border-radius: 16px;
+  position: relative;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+  line-height: 1.6;
+  font-family: 'Open Sans', sans-serif;
+  color: #333;
+  
+  /* NEU: Startposition der Box (etwas kleiner und weiter unten) */
+  transform: scale(0.95) translateY(20px);
+  transition: transform 0.3s ease; /* NEU: Weiche Zoom- und Schiebe-Animation */
+}
+
+/* NEU: Endposition der Box, wenn das Modal geöffnet ist */
+.modal-overlay.show .modal-box {
+  transform: scale(1) translateY(0);
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #999;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.modal-close:hover {
+  color: #E87722;
+}
+
+/* =========================================
+   GOOGLE MAPS DATENSCHUTZ-PLATZHALTER
+   ========================================= */
+
+/* 1. Der äußere Rahmen (deutet die Karte an) */
+.cx-map-card {
+  background: linear-gradient(135deg, #e8f5e9 0%, #dcedc8 100%);
+  border-radius: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  min-height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  margin-top: 3rem;
+  text-align: center;
+}
+
+/* 2. Die weiße Info-Box in der Mitte */
+.cx-map-placeholder {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  max-width: 675px;
+  width: 100%;
+}
+
+/* 3. Der kleine "Google Maps" Hinweis oben drüber */
+.cx-map-kicker {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #E87722; /* Frontida Orange */
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+
+/* 4. Überschrift und Text */
+.cx-map-placeholder h4 {
+  font-size: 1.4rem;
+  color: #1a1a1a;
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+}
+
+.cx-map-placeholder p {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 1.8rem;
+}
+
+/* 5. Der Bereich für die Buttons */
+.cx-map-actions {
+  display: flex;
+  flex-direction: column; /* Buttons stehen untereinander für bessere Klickbarkeit */
+  gap: 0.8rem;
+}
+
+/* 6. Der grüne "Laden"-Button (Hauptaktion) */
+.cx-map-load {
+  background: #2d6a1f; /* Frontida Grün */
+  color: #ffffff;
+  border: none;
+  padding: 0.9rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Open Sans', sans-serif;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.cx-map-load:hover {
+  background: #1e4a15; /* Etwas dunkler beim Rüberfahren */
+  transform: translateY(-2px);
+}
+
+/* 7. Der Link direkt zu Google Maps (SekundäraktioN) */
+.cx-map-link {
+  background: transparent;
+  color: #2d6a1f;
+  border: 2px solid #2d6a1f;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.cx-map-link:hover {
+  background: rgba(45, 106, 31, 0.05);
+  color: #E87722;
+  border-color: #E87722;
+}
+
+/* Responsive Anpassung für größere Bildschirme */
+@media (min-width: 600px) {
+  .cx-map-actions {
+    flex-direction: row; /* Buttons stehen auf PCs nebeneinander */
+    justify-content: center;
+  }
+  .cx-map-load, .cx-map-link {
+    width: auto;
+  }
+}
+</style>
+
+<a href="https://wa.me/4915204317808" target="_blank" class="wa-float" title="WhatsApp">
+<svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<style>
+.wa-float{position:fixed;bottom:1.6rem;right:1.6rem;z-index:500;width:56px;height:56px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.45);transition:transform 0.2s;text-decoration:none;}
+.wa-float svg{width:30px;height:30px;}
+.wa-float:hover{transform:scale(1.1);}
+</style>
+
+<!-- COOKIE BANNER -->
+<div id="cookie-banner" style="display:none;">
+  <div id="cookie-box">
+    <div id="cookie-text">
+        <strong>Diese Website verwendet Cookies</strong>
+      <p>Wir verwenden ausschließlich notwendige Cookies für Ihre Auswahl. Externe Inhalte wie Google Maps laden wir zusätzlich nur dann, wenn Sie die Karte aktiv anklicken.</p>
+    </div>
+    <div id="cookie-btns">
+      <button id="btn-accept">Akzeptieren</button>
+      <button id="btn-reject" type="button">Ablehnen</button>
+      <a href="impressum.html" class="cookie-link">Impressum</a>
+      <a href="datenschutz.html" id="btn-more">Datenschutz</a>
+    </div>
+  </div>
+</div>
+
+<style>
+  #cookie-banner {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    z-index: 9999;
+    background: rgba(15, 25, 40, 0.97);
+    backdrop-filter: blur(8px);
+    padding: 1.2rem 5%;
+    box-shadow: 0 -4px 24px rgba(0,0,0,0.25);
+    animation: slideUp 0.4s ease;
+  }
+  @keyframes slideUp {
+    from { transform: translateY(100%); opacity: 0; }
+    to   { transform: translateY(0);   opacity: 1; }
+  }
+  #cookie-box {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+  #cookie-text { flex: 1; min-width: 260px; }
+  #cookie-text strong {
+    display: block;
+    color: #fff;
+    font-size: 0.95rem;
+    margin-bottom: 0.35rem;
+    font-family: 'Open Sans', sans-serif;
+  }
+  #cookie-text p {
+    color: #a8c4e0;
+    font-size: 0.82rem;
+    line-height: 1.6;
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 300;
+  }
+  #cookie-btns {
+    display: flex;
+    gap: 0.8rem;
+    align-items: center;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+  }
+  #btn-accept {
+    background: #E87722;
+    color: white;
+    border: none;
+    padding: 0.7rem 1.6rem;
+    border-radius: 7px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: 'Open Sans', sans-serif;
+    transition: background 0.2s;
+    white-space: nowrap;
+  }
+  #btn-accept:hover { background: #C4601A; }
+  
+  /* NEU: Ein schickes Design für den Ablehnen-Button (transparent mit hellem Rand) */
+  #btn-reject {
+    background: transparent;
+    color: #a8c4e0;
+    border: 1px solid #a8c4e0;
+    padding: 0.65rem 1.5rem;
+    border-radius: 7px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Open Sans', sans-serif;
+    transition: all 0.2s;
+    white-space: nowrap;
+  }
+  #btn-reject:hover { 
+    background: rgba(168, 196, 224, 0.1); 
+    color: white; 
+    border-color: white; 
+  }
+
+  /* GEÄNDERT: Farbe auf a8c4e0 gesetzt, damit man es auf dunkelblau lesen kann */
+  #btn-more, .cookie-link {
+    color: #a8c4e0;
+    font-size: 0.82rem;
+    text-decoration: underline;
+    white-space: nowrap;
+    font-family: 'Open Sans', sans-serif;
+    margin-left: 0.5rem;
+  }
+  #btn-more:hover, .cookie-link:hover { color: white; }
+
+  @media(max-width:600px) {
+    #cookie-box { flex-direction: column; gap: 1rem; }
+    #cookie-btns { justify-content: center; width: 100%; }
+    #btn-accept { width: 100%; text-align: center; }
+    #btn-reject { width: 100%; text-align: center; }
+    #btn-more, .cookie-link { margin-left: 0; margin-top: 0.5rem; }
+  }
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('.cx-map-load').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var card = btn.closest('.cx-map-embed');
+      if (!card) return;
+      var src = card.getAttribute('data-map-src');
+      var title = card.getAttribute('data-map-title') || 'Google Maps';
+      var placeholder = card.querySelector('.cx-map-placeholder');
+      var iframe = document.createElement('iframe');
+      iframe.src = src;
+      iframe.title = title;
+      iframe.width = '100%';
+      iframe.height = '420';
+      iframe.style.border = '0';
+      iframe.style.borderRadius = '12px';
+      iframe.allowFullscreen = true;
+      iframe.loading = 'lazy';
+      iframe.referrerPolicy = 'no-referrer-when-downgrade';
+      if (placeholder) placeholder.style.display = 'none';
+      card.appendChild(iframe);
+    });
+  });
+
+  // Button event listeners (moved from inline onclick attributes)
+  document.getElementById('btn-accept').addEventListener('click', acceptCookies);
+  document.getElementById('btn-reject').addEventListener('click', rejectCookies);
+  document.querySelectorAll('.cx-cookie-link').forEach(function(btn) {
+    btn.addEventListener('click', openCookieSettings);
+  });
+
+  // Image error handlers (moved from inline onerror attributes)
+  var navImg = document.getElementById('nav-logo-img');
+  if (navImg) {
+    navImg.addEventListener('error', function() {
+      this.style.display = 'none';
+      var logoText = document.querySelector('.nav-logo-text');
+      if (logoText) logoText.style.display = 'block';
+    });
+    if (navImg.complete && navImg.naturalWidth === 0) navImg.dispatchEvent(new Event('error'));
+  }
+  var footerImg = document.getElementById('footer-brand-img');
+  if (footerImg) {
+    footerImg.addEventListener('error', function() { this.style.display = 'none'; });
+    if (footerImg.complete && footerImg.naturalWidth === 0) footerImg.dispatchEvent(new Event('error'));
+  }
+});
+</script>
+
+<script>
+// ==========================================
+// COOKIE BANNER FUNKTIONEN
+// ==========================================
+
+function openCookieSettings() {
+  const banner = document.getElementById('cookie-banner');
+  if (banner) banner.style.display = 'flex';
+}
+
+function acceptCookies() {
+  const banner = document.getElementById('cookie-banner');
+  if (banner) banner.style.display = 'none';
+  localStorage.setItem('cookie-consent', 'accepted');
+}
+
+function rejectCookies() {
+  const banner = document.getElementById('cookie-banner');
+  if (banner) banner.style.display = 'none';
+  localStorage.setItem('cookie-consent', 'rejected');
+}
+
+window.addEventListener('load', function() {
+  if (!localStorage.getItem('cookie-consent')) {
+    setTimeout(function() {
+      document.getElementById('cookie-banner').style.display = 'flex';
+    }, 1000);
+  }
+});
+</script>
+
+<script>
+(function(){
+  var burger = document.querySelector('.burger');
+  var nav = document.querySelector('.nav-links');
+  if (!burger || !nav) return;
+  var overlay = null;
+
+  function openMenu(){
+    nav.classList.add('open');
+    document.body.classList.add('menu-open');
+    burger.setAttribute('aria-expanded', 'true');
+    burger.innerHTML = '&times;';
+    document.body.style.overflow = 'hidden';
+    if (!overlay) {
+      overlay = document.createElement('div');
+      overlay.className = 'nav-overlay';
+      overlay.addEventListener('click', closeMenu);
+      document.body.appendChild(overlay);
+    }
+  }
+  function closeMenu(){
+    nav.classList.remove('open');
+    document.body.classList.remove('menu-open');
+    burger.setAttribute('aria-expanded', 'false');
+    burger.innerHTML = '&#9776;';
+    document.body.style.overflow = '';
+    if (overlay) {
+      overlay.remove();
+      overlay = null;
+    }
+  }
+
+  burger.addEventListener('click', function(){
+    if (nav.classList.contains('open')) closeMenu();
+    else openMenu();
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', closeMenu);
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('open')) closeMenu();
+  });
+})();
+
+// Funktion zum Öffnen (mit weicher Animation)
+  function openModal(event, modalId) {
+    event.preventDefault(); 
+    let modal = document.getElementById(modalId);
+    
+    modal.style.display = 'flex'; // Macht das Fenster im Hintergrund aktiv
+    
+    // Ein winziger Timeout (10 Millisekunden), damit die CSS-Animation starten kann
+    setTimeout(function() {
+      modal.classList.add('show');
+    }, 10);
+  }
+
+  // Funktion zum Schließen (mit weicher Animation)
+  function closeModal(modalId) {
+    let modal = document.getElementById(modalId);
+    
+    modal.classList.remove('show'); // Startet die Ausblend-Animation
+    
+    // Wartet 300 Millisekunden (Dauer der Animation), bevor es komplett versteckt wird
+    setTimeout(function() {
+      modal.style.display = 'none';
+    }, 300);
+  }
+
+  // Schließt das Fenster, wenn man in den dunklen Hintergrund klickt
+  window.addEventListener('click', function(event) {
+    let modal = document.getElementById('impressumModal');
+    if (event.target == modal) {
+      closeModal('impressumModal');
+    }
+  });
+
+</script>
+
+<script>
+// ==========================================
+// SCROLL-SPION (IntersectionObserver)
+// ==========================================
+(function () {
+  var sectionIds = ['über', 'aktivitaeten', 'leistungen', 'galerie', 'tagesablauf', 'versprechen', 'kosten', 'fahrdienst', 'faq'];
+  // 'fahrdienst' and 'faq' map to #kosten (the "Info" nav link href)
+  var navAlias = { 'fahrdienst': 'kosten', 'faq': 'kosten' };
+  var sections = sectionIds.map(function (id) { return document.getElementById(id); }).filter(Boolean);
+  var navLinks = Array.from(document.querySelectorAll('.nav-links a')).filter(function (a) {
+    // SCHUTZ: Die farbigen Buttons (Kontakt, Pflegedienst) nicht verändern
+    return !a.classList.contains('nav-cta');
+  });
+
+  // Speichert, welche Sections aktuell sichtbar sind
+  var intersecting = {};
+  sectionIds.forEach(function (id) { intersecting[id] = false; });
+
+  function updateActive() {
+    // Erste sichtbare Section in DOM-Reihenfolge gewinnt
+    var activeId = null;
+    for (var i = 0; i < sections.length; i++) {
+      if (intersecting[sections[i].id]) {
+        activeId = sections[i].id;
+        break;
+      }
+    }
+    if (activeId && navAlias[activeId]) activeId = navAlias[activeId];
+    navLinks.forEach(function (link) {
+      var href = link.getAttribute('href');
+      link.classList.toggle('active', activeId !== null && href === '#' + activeId);
+    });
+  }
+
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      intersecting[entry.target.id] = entry.isIntersecting;
+    });
+    updateActive();
+  }, {
+    // Zone: unterhalb der Sticky-Nav (100px) bis zur Mitte des Viewports
+    rootMargin: '-100px 0px -50% 0px',
+    threshold: 0
+  });
+
+  sections.forEach(function (section) { observer.observe(section); });
+})();
+
+/* Custom Dropdown */
+(function() {
+  document.querySelectorAll('.custom-select').forEach(function(select) {
+    var trigger = select.querySelector('.custom-select-trigger');
+    var options = select.querySelectorAll('.custom-select-option');
+    var hidden = select.parentElement.querySelector('.custom-select-hidden');
+
+    trigger.addEventListener('click', function(e) {
+      e.stopPropagation();
+      document.querySelectorAll('.custom-select.open').forEach(function(s) {
+        if (s !== select) s.classList.remove('open');
+      });
+      select.classList.toggle('open');
+    });
+
+    options.forEach(function(option) {
+      option.addEventListener('click', function() {
+        options.forEach(function(o) { o.classList.remove('selected'); });
+        option.classList.add('selected');
+        trigger.querySelector('span:first-child').textContent = option.getAttribute('data-value');
+        if (hidden) hidden.value = option.getAttribute('data-value');
+        select.classList.remove('open');
+      });
+    });
+  });
+
+  document.addEventListener('click', function() {
+    document.querySelectorAll('.custom-select.open').forEach(function(s) {
+      s.classList.remove('open');
+    });
+  });
+})();
+
+/* Kontaktformular: Mail / WhatsApp */
+(function() {
+  function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; }
+
+  function buildContactMessage() {
+    return [
+      'Anfrage Frontida Tagespflege',
+      '',
+      'Vorname: ' + (val('kontakt-vorname') || '-'),
+      'Nachname: ' + (val('kontakt-nachname') || '-'),
+      'Telefon: ' + (val('kontakt-telefon') || '-'),
+      'E-Mail: ' + (val('kontakt-email') || '-'),
+      'Anliegen: ' + (val('kontakt-anliegen') || '-'),
+      '',
+      'Nachricht:',
+      val('kontakt-nachricht') || '-'
+    ].join('\n');
+  }
+
+  function checkRequired() {
+    if (!val('kontakt-vorname') || !val('kontakt-telefon')) {
+      alert("Bitte füllen Sie mindestens Ihren Vornamen und Ihre Telefonnummer aus, damit wir Sie erreichen können.");
+      return false;
+    }
+    return true;
+  }
+
+  function sendMail() {
+    if (!checkRequired()) return;
+    var subject = encodeURIComponent('Anfrage - Frontida Tagespflege');
+    var body = encodeURIComponent(buildContactMessage());
+    window.location.href = 'mailto:info@frontida-tagespflege.de?subject=' + subject + '&body=' + body;
+  }
+
+  function sendWhatsApp() {
+    if (!checkRequired()) return;
+    var message = encodeURIComponent(buildContactMessage());
+    window.open('https://wa.me/4971911877577?text=' + message, '_blank', 'noopener');
+  }
+
+  var mailBtn = document.getElementById('btn-send-mail');
+  var waBtn = document.getElementById('btn-send-whatsapp');
+  if (mailBtn) mailBtn.addEventListener('click', sendMail);
+  if (waBtn) waBtn.addEventListener('click', sendWhatsApp);
+})();
+
+// FAQ ACCORDION
+(function () {
+  document.querySelectorAll('.faq-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.faq-item');
+      var body = item.querySelector('.faq-body');
+      var isOpen = item.classList.contains('open');
+      // Close all
+      document.querySelectorAll('.faq-item').forEach(function (el) {
+        el.classList.remove('open');
+        el.querySelector('.faq-body').style.height = '0';
+        el.querySelector('.faq-btn').setAttribute('aria-expanded', 'false');
+      });
+      // Open if was closed
+      if (!isOpen) {
+        item.classList.add('open');
+        body.style.height = body.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
+
